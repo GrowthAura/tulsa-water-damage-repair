@@ -1,0 +1,353 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Water Mitigation Services in Tulsa, OK | 24/7 Response';
+const description = 'Water mitigation in Tulsa: stop the damage, dry the structure and keep a clear record for your insurance claim. Calls answered 24/7. (918) 395-9320.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/services/water-mitigation';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.tulsawaterdamagerepair.com/services" },
+        { "@type": "ListItem", "position": 3, "name": "Water Mitigation", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-mitigation.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Water Mitigation",
+      "serviceType": "Water Mitigation",
+      "description": "Water mitigation in Tulsa: stop the damage, dry the structure and keep a clear record for your insurance claim.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Broken Arrow" },
+        { "@type": "City", "name": "Owasso" },
+        { "@type": "City", "name": "Jenks" },
+        { "@type": "City", "name": "Bixby" }
+      ],
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-mitigation.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-mitigation.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do I have to use the company my insurance suggests?", "acceptedAnswer": { "@type": "Answer", "text": "A suggestion is not the same as a requirement. Read your policy and ask your insurer directly, \"Am I required to use them?\" Get the answer in writing before you decide." } },
+        { "@type": "Question", "name": "Should I wait for the adjuster before work starts?", "acceptedAnswer": { "@type": "Answer", "text": "Ask your insurer, but don't leave water sitting while you wait. Photograph everything first, start reasonable protection, and keep removed items or samples if the insurer asks for them." } },
+        { "@type": "Question", "name": "How much does water mitigation cost in Tulsa?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on how far the water went, how clean it was, what has to be removed, how many drying machines are needed and for how long. A wet laundry room and a flooded ground floor are very different jobs. Ask how charges are worked out before you approve anything." } },
+        { "@type": "Question", "name": "Who pays the mitigation bill?", "acceptedAnswer": { "@type": "Answer", "text": "You are usually the customer on the work order. Insurance may pay some or all of it, depending on the cause and your policy. Your deductible and anything not covered are normally yours." } },
+        { "@type": "Question", "name": "How long does water mitigation take?", "acceptedAnswer": { "@type": "Answer", "text": "Removing water can take hours. Drying often takes several days, longer for hardwood, plaster or concrete. Readings decide when it's finished, not the calendar." } },
+        { "@type": "Question", "name": "Can I turn the fans and dehumidifiers off at night?", "acceptedAnswer": { "@type": "Answer", "text": "Please don't without asking. Switching them off stalls drying and can add days. If noise or heat is a problem, call and we'll talk about placement." } },
+        { "@type": "Question", "name": "What's the difference between mitigation, restoration and remediation?", "acceptedAnswer": { "@type": "Answer", "text": "Mitigation stops further damage and dries the property. Restoration puts it back together. Remediation usually means dealing with mold or contamination." } },
+        { "@type": "Question", "name": "Can I handle mitigation myself?", "acceptedAnswer": { "@type": "Answer", "text": "A small, clean spill on a hard floor that you caught right away, yes. Call for help if water reached carpet pad, walls or under the floor, if it's dirty, or if it has been sitting more than a day." } },
+        { "@type": "Question", "name": "Do you take mitigation calls at night?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Calls are answered 24 hours a day, 7 days a week." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/services/water-mitigation" ogImage="/images/hero-mitigation.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Water Mitigation</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Stop the damage, dry the structure</p>
+      <h1>Water <span class="accent-serif">Mitigation</span> in Tulsa, OK</h1>
+      <p class="hero-intro">Water is still spreading and your insurer says to "mitigate the damage." That's our job. We stop it moving, pull it out, dry what can be saved and write down what we found. Call Tulsa Water Damage Repair day or night, and hear the plan before work starts.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>Calls answered 24/7, weekends and holidays included</li>
+        <li>You approve the work before it begins</li>
+        <li>Photos and moisture readings you can hand to your adjuster</li>
+        <li>Plain answers about what stays, what goes and why</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-mitigation.webp" alt="A kitchen floor covered in standing water, with white cabinets and a fridge" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IS WATER MITIGATION -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What is water mitigation, and who does it in Tulsa?</h2>
+    </div>
+    <p>Water mitigation is the first stage after a leak or flood: stopping the water from causing more damage. It covers shutting down the source, extracting standing water, removing material that can't be saved, protecting what can, and drying the structure. Tulsa Water Damage Repair provides water mitigation services for homes and businesses in Tulsa and nearby towns.</p>
+    <p>Mitigation is not the rebuild. New drywall, new flooring, paint and trim come afterwards, and that stage is usually called repair or restoration. Ask for the two to be written up separately, so you and your adjuster can see which is which.</p>
+    <h3>Do these while you wait</h3>
+    <ol class="steps">
+      <li><strong>Close the main water valve</strong> if a pipe or appliance is leaking and you can reach it safely.</li>
+      <li><strong>Stay out of wet areas</strong> near outlets, cords or the breaker panel. Never stand in water to switch off power.</li>
+      <li><strong>Photograph and film everything</strong> before you move it.</li>
+      <li><strong>Lift small items, rugs and documents</strong> off the wet floor.</li>
+      <li><strong>Don't use a household vacuum</strong> on water.</li>
+      <li><strong>Keep broken parts,</strong> such as a split hose or fitting. Your insurer may ask to see them.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- OUR WATER DAMAGE MITIGATION SERVICES -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Our water damage mitigation services</h2>
+    </div>
+    <div class="dry-list">
+      <div>
+        <h3>Emergency water mitigation</h3>
+        <p>First priority is stopping the spread. We find where the water came from and how far it has travelled. If it's still standing, <a href="/services/emergency-water-damage-restoration">emergency water removal</a> comes before anything else.</p>
+      </div>
+      <div>
+        <h3>Moisture detection and mapping</h3>
+        <p>A floor can feel dry while the pad or wall behind it is soaked. We check with moisture meters and mark what is wet. Not sure there's a problem at all? Start with a <a href="/water-damage-inspection">water damage inspection</a>.</p>
+      </div>
+      <div>
+        <h3>Removing what can't be saved</h3>
+        <p>Soaked pad, swollen trim and drywall that has lost its strength usually come out. We tell you why before we cut, and we photograph it before it leaves.</p>
+      </div>
+      <div>
+        <h3>Protecting your belongings</h3>
+        <p>Furniture gets blocked up or moved out of the wet area. Damaged items are listed rather than quietly thrown away.</p>
+      </div>
+      <div>
+        <h3>Structural drying</h3>
+        <p>Air movers and dehumidifiers run while readings are taken, and equipment is adjusted as materials dry. See how <a href="/drying-dehumidification">drying and dehumidification</a> works.</p>
+      </div>
+      <div>
+        <h3>Cleaning and mold prevention</h3>
+        <p>Affected surfaces are cleaned for the type of water involved. If growth is already visible, that becomes <a href="/services/mold-remediation">mold remediation</a>, a separate job.</p>
+      </div>
+      <div>
+        <h3>Sewage and outside floodwater</h3>
+        <p>Dirty water changes what can be kept. Don't touch it. See <a href="/sewage-backup-cleanup">sewage backup cleanup</a> or <a href="/services/flood-damage-restoration">flood damage restoration</a>.</p>
+      </div>
+      <div>
+        <h3>Commercial properties</h3>
+        <p>Shops, offices and rentals need work planned around tenants and opening hours. See <a href="/services/commercial-water-damage">commercial water damage</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSURANCE CLAIM -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Water mitigation and your insurance claim</h2>
+    </div>
+    <p>Most homeowner policies expect you to take reasonable steps to stop further damage. Waiting a week for an adjuster while carpet sits wet can create an argument you don't need. Report the loss early, ask what your policy covers, and keep every receipt. Your insurer decides coverage. We don't, and no contractor can promise it for them.</p>
+    <h3>What your file should hold</h3>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Record</th><th>Why it matters</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Photos and video before work</td><td>Shows the damage as it was</td></tr>
+          <tr><td>Source of the water</td><td>Coverage often depends on it</td></tr>
+          <tr><td>Moisture readings, start to finish</td><td>Shows why equipment stayed or left</td></tr>
+          <tr><td>List of removed materials</td><td>Supports the rebuild estimate</td></tr>
+          <tr><td>Equipment on site, by date</td><td>Lets you check the bill against what you saw</td></tr>
+          <tr><td>Damaged belongings</td><td>Starts your contents list</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- READ THIS BEFORE YOU SIGN -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Read this before you sign anything</h2>
+    </div>
+    <p>People often sign on a wet floor, tired, at night. Take five minutes anyway.</p>
+    <ul class="check-list">
+      <li>Who pays if insurance pays less than the bill, or denies it? Often it's you. Get the answer in writing.</li>
+      <li>Is this an assignment of benefits? That form can hand your claim payment rights to the contractor. Don't sign one you don't understand.</li>
+      <li>What exactly is authorised? Mitigation only, or the rebuild too?</li>
+      <li>How are charges worked out? Ask about equipment per day and after-hours work.</li>
+      <li>Can you stop or change contractors? Look for cancellation fees.</li>
+      <li>Is there any mention of a lien? Ask what would trigger it.</li>
+    </ul>
+    <p>Ask us the same six questions. A company that won't answer them clearly is telling you something.</p>
+  </div>
+</section>
+
+<!-- HOW WATER GETS INTO TULSA HOMES -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How water gets into Tulsa homes</h2>
+    </div>
+    <ul class="check-list">
+      <li>A hard freeze, then a thaw. Pipes in attics, garages and outside walls split, and you find out when they thaw. See <a href="/burst-pipe-water-damage">burst pipe water damage</a>.</li>
+      <li>Spring storms. Wind-driven rain comes in through roofs, windows and doors, often at night.</li>
+      <li>Slab homes in much of South Tulsa and Broken Arrow. A leak under or onto the slab can show up as a warm spot, a damp baseboard or lifting floor.</li>
+      <li>Older homes with crawl spaces around Midtown and Brookside. Water goes under the floor where nobody looks.</li>
+      <li>Wood floors. Cupped boards need attention early. See <a href="/hardwood-floor-drying">hardwood floor drying</a>.</li>
+    </ul>
+    <h3>Water mitigation services near you</h3>
+    <p>We take water mitigation calls from Midtown, Brookside, South Tulsa and downtown, plus Broken Arrow, Owasso, Jenks, Bixby, Sand Springs and Sapulpa. Tell us your cross streets when you call.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Water mitigation questions Tulsa homeowners ask</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Do I have to use the company my insurance suggests?</summary>
+        <p>A suggestion is not the same as a requirement. Read your policy and ask your insurer directly, "Am I required to use them?" Get the answer in writing before you decide.</p>
+      </details>
+      <details open>
+        <summary>Should I wait for the adjuster before work starts?</summary>
+        <p>Ask your insurer, but don't leave water sitting while you wait. Photograph everything first, start reasonable protection, and keep removed items or samples if the insurer asks for them.</p>
+      </details>
+      <details open>
+        <summary>How much does water mitigation cost in Tulsa?</summary>
+        <p>It depends on how far the water went, how clean it was, what has to be removed, how many drying machines are needed and for how long. A wet laundry room and a flooded ground floor are very different jobs. Ask how charges are worked out before you approve anything.</p>
+      </details>
+      <details open>
+        <summary>Who pays the mitigation bill?</summary>
+        <p>You are usually the customer on the work order. Insurance may pay some or all of it, depending on the cause and your policy. Your deductible and anything not covered are normally yours.</p>
+      </details>
+      <details open>
+        <summary>How long does water mitigation take?</summary>
+        <p>Removing water can take hours. Drying often takes several days, longer for hardwood, plaster or concrete. Readings decide when it's finished, not the calendar.</p>
+      </details>
+      <details open>
+        <summary>Can I turn the fans and dehumidifiers off at night?</summary>
+        <p>Please don't without asking. Switching them off stalls drying and can add days. If noise or heat is a problem, call and we'll talk about placement.</p>
+      </details>
+      <details open>
+        <summary>What's the difference between mitigation, restoration and remediation?</summary>
+        <p>Mitigation stops further damage and dries the property. Restoration puts it back together. Remediation usually means dealing with mold or contamination.</p>
+      </details>
+      <details open>
+        <summary>Can I handle mitigation myself?</summary>
+        <p>A small, clean spill on a hard floor that you caught right away, yes. Call for help if water reached carpet pad, walls or under the floor, if it's dirty, or if it has been sitting more than a day.</p>
+      </details>
+      <details open>
+        <summary>Do you take mitigation calls at night?</summary>
+        <p>Yes. Calls are answered 24 hours a day, 7 days a week.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Water still spreading? Call now</h2>
+    <p>Tell us three things: where the water is coming from, which rooms are wet and whether it's still running. We'll tell you what to do right away and what happens next.</p>
+    <p>Call <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a> · <a href="/contact">Send us the details</a></p>
+  </div>
+</section>
+
+</Base>

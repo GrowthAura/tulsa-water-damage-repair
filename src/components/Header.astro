@@ -1,0 +1,133 @@
+---
+// Header — Everett style: sticky white bar, logo left, nav center/right,
+// mint phone pill right. Services dropdown uses the URL plan: 7 indexed
+// services keep /services/ hrefs; 11 unindexed services use new direct
+// root hrefs. Areas: 15 in header (4 directional Tulsa areas are footer-only,
+// per the Nov 2026 order). /service-areas does not exist, so its summary is
+// plain text (a dropdown toggle), not a link.
+const PHONE = '(918) 395-9320';
+const PHONE_HREF = 'tel:+19183959320';
+
+const SERVICE_GROUPS = [
+  {
+    label: 'Water is getting in now',
+    items: [
+      ['Emergency Water Removal', '/services/emergency-water-damage-restoration'],
+      ['Burst Pipe Damage', '/burst-pipe-water-damage'],
+      ['Appliance Leak Cleanup', '/appliance-leak-water-damage'],
+      ['Roof and Ceiling Leaks', '/roof-leak-water-damage'],
+      ['Storm Damage Repair', '/services/storm-damage-repair'],
+      ['Sewage Backup Cleanup', '/sewage-backup-cleanup'],
+      ['Ceiling Water Damage', '/ceiling-water-damage'],
+      ['Slab Leak Water Damage', '/slab-leak-water-damage'],
+      ['Water Heater Leak Cleanup', '/water-heater-leak-cleanup'],
+      ['AC Drain Line Overflow Cleanup', '/ac-drain-line-overflow-cleanup'],
+    ],
+  },
+  {
+    label: 'Flooding and hidden moisture',
+    items: [
+      ['Flood Damage Restoration', '/services/flood-damage-restoration'],
+      ['Flooded Basement Cleanup', '/flooded-basement-cleanup'],
+      ['Water Mitigation', '/services/water-mitigation'],
+      ['Hardwood Floor Drying', '/hardwood-floor-drying'],
+    ],
+  },
+  {
+    label: 'Mold, fire and business',
+    items: [
+      ['Mold Remediation', '/services/mold-remediation'],
+      ['Fire and Water Damage', '/services/fire-damage-restoration'],
+      ['Commercial Water Damage', '/services/commercial-water-damage'],
+      ['Smoke & Soot Damage Cleanup', '/smoke-soot-damage-cleanup'],
+    ],
+  },
+];
+
+const HEADER_AREAS = [
+  ['Midtown Tulsa', '/service-areas/midtown-tulsa'],
+  ['Brookside', '/service-areas/brookside-tulsa'],
+  ['Cherry Street', '/service-areas/cherry-street-tulsa'],
+  ['Broken Arrow', '/service-areas/broken-arrow-ok'],
+  ['Owasso', '/service-areas/owasso-ok'],
+  ['Bixby', '/service-areas/bixby-ok'],
+  ['Jenks', '/service-areas/jenks-ok'],
+  ['Sand Springs', '/service-areas/sand-springs-ok'],
+  ['Glenpool', '/service-areas/glenpool-ok'],
+  ['Claremore', '/service-areas/claremore-ok'],
+  ['Catoosa', '/service-areas/catoosa-ok'],
+  ['Collinsville', '/service-areas/collinsville-ok'],
+  ['Skiatook', '/service-areas/skiatook-ok'],
+  ['Coweta', '/service-areas/coweta-ok'],
+  ['Sapulpa', '/service-areas/sapulpa-ok'],
+];
+---
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Tulsa Water Damage Repair home page">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
+          <path d="M12 1.9c0 0-7.4 8.7-7.4 13.7a7.4 7.4 0 0 0 14.9 0c0-5-7.4-13.7-7.4-13.7Z" fill="#3ee88a" />
+          <circle cx="9.0" cy="16.4" r="1.95" fill="#0b2018" />
+        </svg>
+      </span>
+      <span>
+        <span class="brand-name">Tulsa Water Damage Repair</span>
+        <span class="brand-place">Tulsa, Oklahoma</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <details>
+        <summary><a href="/services">Services</a><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="nav-drop nav-drop-wide">
+          {SERVICE_GROUPS.map((g) => (
+            <div class="nav-drop-group">
+              <div class="nav-drop-label">{g.label}</div>
+              {g.items.map(([name, href]) => (
+                <a href={href}>{name}</a>
+              ))}
+            </div>
+          ))}
+          <a class="nav-drop-more" href="/services">View every service →</a>
+        </div>
+      </details>
+      <details>
+        <summary>Service Areas<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="nav-drop">
+          {HEADER_AREAS.map(([name, href]) => (
+            <a href={href}>{name}</a>
+          ))}
+          <a class="nav-drop-more" href="/service-areas">View all areas →</a>
+        </div>
+      </details>
+      <a href="/about-us">About Us</a>
+      <a href="/resources">Blog</a>
+      <a href="/contact">Contact</a>
+    </nav>
+
+    <a class="btn btn-mint btn-sm header-cta" href={PHONE_HREF} aria-label={`Call ${PHONE}`}>{PHONE}</a>
+
+    <details class="mobile-menu">
+      <summary class="nav-toggle" aria-label="Open menu"><span aria-hidden="true">☰</span><span class="toggle-label">&nbsp;Menu</span></summary>
+      <nav class="mobile-nav-panel" aria-label="Mobile">
+        <a href="/">Home</a>
+        <div class="mobile-group">Services</div>
+        {SERVICE_GROUPS.flatMap((g) => g.items).map(([name, href]) => (
+          <a class="mobile-sub" href={href}>{name}</a>
+        ))}
+        <a href="/services">View every service →</a>
+        <div class="mobile-group">Service Areas</div>
+        {HEADER_AREAS.map(([name, href]) => (
+          <a class="mobile-sub" href={href}>{name}</a>
+        ))}
+        <a href="/about-us">About Us</a>
+        <a href="/resources">Blog</a>
+        <a href="/contact">Contact</a>
+        <a href={PHONE_HREF}>Call {PHONE}</a>
+      </nav>
+    </details>
+  </div>
+</header>

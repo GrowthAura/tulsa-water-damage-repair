@@ -1,0 +1,397 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = 'Sewage Cleanup & Sewer Backup in Tulsa, OK | 24/7';
+const description = 'Sewage backing up in your Tulsa home? Stop using water, keep people out and call (918) 395-9320. Sewer backup cleanup, drying and repair, 24/7.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Sewage Backup Cleanup", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-sewage.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Sewage Backup Cleanup",
+      "serviceType": "Sewage Backup Cleanup",
+      "description": "Sewer backup cleanup, drying and repair in Tulsa, OK.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Broken Arrow" },
+        { "@type": "City", "name": "Owasso" },
+        { "@type": "City", "name": "Jenks" },
+        { "@type": "City", "name": "Bixby" }
+      ],
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-sewage.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-sewage.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Can I clean up sewage myself?", "acceptedAnswer": { "@type": "Answer", "text": "A tiny spill on a hard floor, with gloves and care, perhaps. A backup that reached carpet, walls, vents or more than one room needs help." } },
+        { "@type": "Question", "name": "Is sewage backup dangerous?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It can carry germs that make people sick. Keep out, wash any skin that touched it and speak with a doctor if anyone feels unwell." } },
+        { "@type": "Question", "name": "How long does cleanup take?", "acceptedAnswer": { "@type": "Answer", "text": "Removing and cleaning may take a day or two for a small area. Drying and repair take longer." } },
+        { "@type": "Question", "name": "Can I stay in the house?", "acceptedAnswer": { "@type": "Answer", "text": "Only if the area can be sealed off and you have a working toilet and water that is safe to use." } },
+        { "@type": "Question", "name": "What does sewage cleanup cost?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on how far it spread, what it soaked into and what has to be rebuilt. Ask how charges are worked out before you approve." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/sewage-backup-cleanup" ogImage="/images/hero-sewage.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Sewage Backup Cleanup</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Sewage backing up in your Tulsa home? Stop using water, keep people out and call.</p>
+      <h1><span class="accent-serif">Sewage</span> Cleanup and Sewer Backup Help in Tulsa, OK</h1>
+      <p class="hero-intro">Stop flushing, stop running water and shut the door. Sewage isn't a mop-and-bleach job. Tulsa Water Damage Repair removes it, takes out what it soaked into, cleans and dries the area, and records the damage for your claim.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>Calls answered 24/7</li>
+        <li>Contaminated area closed off first</li>
+        <li>You approve what gets thrown out</li>
+        <li>Photos and a written list for your claim</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-sewage.webp" alt="A broken concrete sewer pipe in a trench" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- WHO DO I CALL FOR A SEWER BACKUP IN TULSA? -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Who do I call for a sewer backup in Tulsa?</h2>
+    </div>
+    <p>Inside Tulsa city limits, call the City's 24-hour sewer emergency line at (918) 586-6999 so a crew can check the public line. For a blockage in your own line, call a plumber. For cleaning up the sewage inside your home or business, call Tulsa Water Damage Repair at <a href="tel:+19183959320">(918) 395-9320</a>. Outside the city, call your town's utility.</p>
+    <h3>Right now</h3>
+    <ol class="steps steps-stack">
+      <li>Stop using toilets, sinks, showers and the washer.</li>
+      <li>Keep children and pets out.</li>
+      <li>Turn off the AC or heat if sewage is near vents or the unit.</li>
+      <li>Don't walk into it if it is near outlets or appliances.</li>
+      <li>Photograph it from the doorway.</li>
+      <li>Make the calls above.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- IS IT MY SEWER LINE OR THE CITY'S? -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Is it my sewer line or the city's?</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>What you see</th><th>Often points to</th><th>Start with</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>One toilet or sink overflowing</td><td>A clog at that fixture</td><td>Plumber</td></tr>
+          <tr><td>Tub or shower fills when you flush</td><td>Your main drain or sewer line</td><td>Plumber and City line</td></tr>
+          <tr><td>Water up through the floor drain in heavy rain</td><td>Overloaded or blocked sewer</td><td>City line</td></tr>
+          <tr><td>Neighbors have it too</td><td>The public line</td><td>City line</td></tr>
+          <tr><td>Wet, smelly patch in the yard</td><td>A damaged lateral</td><td>Plumber</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The line from your house to the city main is often the owner's to maintain. A plumber's camera can show where the trouble is. Keep that video and report.</p>
+  </div>
+</section>
+
+<!-- IF THE CITY'S LINE CAUSED THE DAMAGE -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>If the city's line caused the damage</h2>
+    </div>
+    <p>You can file a property damage claim with the City of Tulsa. The City's claim form says it must reach the City Clerk within one year of the incident, at 175 East Second Street, Suite 260, Tulsa, OK 74103. Download the City's Notice of Tort Claim form.</p>
+    <p>Filing doesn't mean the City will pay. Save these:</p>
+    <ul class="check-list">
+      <li>The date and time you called the sewer line, and any reference number</li>
+      <li>Photos and video before cleanup</li>
+      <li>The plumber's report</li>
+      <li>Our written list of damage and removed items</li>
+      <li>Receipts and estimates</li>
+    </ul>
+    <p>Tell your own insurer too, without waiting for the City. This is general information, not legal advice.</p>
+  </div>
+</section>
+
+<!-- OUR SEWAGE CLEANUP SERVICES -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Our sewage cleanup services</h2>
+    </div>
+    <div class="dry-list">
+      <div>
+        <h3>Sewage removal and extraction</h3>
+        <p>Waste water and solids are removed and the area is closed off from clean rooms.</p>
+      </div>
+      <div>
+        <h3>Removal of soaked materials</h3>
+        <p>Carpet, pad, drywall, insulation and other porous items that took in sewage usually have to go.</p>
+      </div>
+      <div>
+        <h3>Cleaning and disinfecting</h3>
+        <p>Hard surfaces are cleaned first, then disinfected.</p>
+      </div>
+      <div>
+        <h3>Odor removal</h3>
+        <p>Smell that stays often means something dirty or wet was left behind.</p>
+      </div>
+      <div>
+        <h3>Drying</h3>
+        <p>The structure is dried and checked before it is closed up. See <a href="/drying-dehumidification">drying and dehumidification</a>.</p>
+      </div>
+      <div>
+        <h3>Repair</h3>
+        <p>Drywall, trim and flooring are replaced once the area is clean and dry.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE IS THE SEWAGE? (split: items + photo) -->
+<section class="section reveal">
+  <div class="container">
+    <div class="split">
+      <div>
+        <div class="section-head">
+          <h2>Where is the sewage?</h2>
+        </div>
+        <div class="dry-list">
+          <div>
+            <h3>Toilet overflow</h3>
+            <p>Shut the small valve behind the toilet. Clean water from the tank is one thing. Water with waste, or from a backed-up bowl, needs proper cleanup, especially if it reached the floor below.</p>
+          </div>
+          <div>
+            <h3>Bathtub or shower backup</h3>
+            <p>Don't try to plunge it down while it is rising. Stop all water use first.</p>
+          </div>
+          <div>
+            <h3>Basement floor drain</h3>
+            <p>See <a href="/flooded-basement-cleanup">flooded basement cleanup</a>.</p>
+          </div>
+          <div>
+            <h3>Under the house</h3>
+            <p>A broken drain over a crawl space can leak for weeks before the smell reaches you. See <a href="/crawl-space-mold-removal">crawl space cleanup</a>.</p>
+          </div>
+          <div>
+            <h3>Street or creek water inside</h3>
+            <p>Treat it like sewage. See <a href="/services/flood-damage-restoration">flood damage restoration</a>.</p>
+          </div>
+          <div>
+            <h3>Restaurants, shops and rentals</h3>
+            <p>Close the area and keep staff and tenants out. See <a href="/services/commercial-water-damage">commercial water damage</a>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="split-media">
+        <img src="/images/sewage-gushing-water.webp" alt="Murky wastewater pouring from a large rusted pipe into a ditch" width="1120" height="630" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT CAN BE SAVED AFTER A SEWAGE BACKUP? -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What can be saved after a sewage backup?</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Item</th><th>Usual advice</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Carpet and pad</td><td>Throw out</td></tr>
+          <tr><td>Mattresses and upholstered furniture</td><td>Throw out</td></tr>
+          <tr><td>Drywall and insulation it reached</td><td>Cut out and replace</td></tr>
+          <tr><td>Tile, concrete, metal</td><td>Clean and disinfect</td></tr>
+          <tr><td>Solid wood</td><td>May be saved, needs a close look</td></tr>
+          <tr><td>Children's soft toys, pillows</td><td>Throw out</td></tr>
+          <tr><td>Food, medicine, cosmetics it touched</td><td>Throw out</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- DOES HOMEOWNERS INSURANCE COVER SEWER BACKUP? -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Does homeowners insurance cover sewer backup?</h2>
+    </div>
+    <p>Often only if you added sewer or drain backup coverage. Look for those words in your policy and ask your agent. Take photos before anything is thrown out.</p>
+    <h3>Lower the chance of it happening again</h3>
+    <ul class="check-list">
+      <li>Don't pour grease down drains</li>
+      <li>Don't flush wipes, even "flushable" ones</li>
+      <li>Have a plumber check for tree roots if backups repeat</li>
+      <li>Ask a plumber whether a backwater valve suits your house</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SEWAGE CLEANUP NEAR YOU -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Sewage cleanup near you</h2>
+    </div>
+    <p>We take calls from Midtown, Brookside, Maple Ridge and other older neighborhoods where tree roots and aging lines cause trouble, from South Tulsa and the east side, and from Broken Arrow, Owasso, Jenks, Bixby, Sand Springs and Sapulpa.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Sewer backup questions</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Can I clean up sewage myself?</summary>
+        <p>A tiny spill on a hard floor, with gloves and care, perhaps. A backup that reached carpet, walls, vents or more than one room needs help.</p>
+      </details>
+      <details open>
+        <summary>Is sewage backup dangerous?</summary>
+        <p>Yes. It can carry germs that make people sick. Keep out, wash any skin that touched it and speak with a doctor if anyone feels unwell.</p>
+      </details>
+      <details open>
+        <summary>How long does cleanup take?</summary>
+        <p>Removing and cleaning may take a day or two for a small area. Drying and repair take longer.</p>
+      </details>
+      <details open>
+        <summary>Can I stay in the house?</summary>
+        <p>Only if the area can be sealed off and you have a working toilet and water that is safe to use.</p>
+      </details>
+      <details open>
+        <summary>What does sewage cleanup cost?</summary>
+        <p>It depends on how far it spread, what it soaked into and what has to be rebuilt. Ask how charges are worked out before you approve.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Sewage in the house now?</h2>
+    <p>Stop the water, close the door and call.</p>
+    <p>Call <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a> · <a href="/contact">Send details</a></p>
+  </div>
+</section>
+
+</Base>

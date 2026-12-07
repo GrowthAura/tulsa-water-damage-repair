@@ -1,0 +1,338 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Fire Damage Restoration Tulsa | Smoke, Soot & Water 24/7';
+const description = 'House fire in Tulsa? Get help with firefighting water, soot and smoke odor, plus a clear first-day plan. Call (918) 395-9320, answered 24/7.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.tulsawaterdamagerepair.com/services" },
+        { "@type": "ListItem", "position": 3, "name": "Fire Damage Restoration", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-fire.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Fire Damage Restoration",
+      "serviceType": "Fire Damage Restoration",
+      "description": "Fire damage restoration, soot and smoke residue cleaning, smoke odor removal and firefighting water drying in Tulsa, OK.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Broken Arrow" },
+        { "@type": "City", "name": "Owasso" },
+        { "@type": "City", "name": "Jenks" },
+        { "@type": "City", "name": "Bixby" }
+      ],
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-fire.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-fire.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Can I sleep in the house after a small fire?", "acceptedAnswer": { "@type": "Answer", "text": "Ask the fire department first. Even if it's structurally fine, soot and smoke can irritate lungs, so be careful with children, older people and anyone with breathing trouble." } },
+        { "@type": "Question", "name": "How do I get smoke smell out after a kitchen fire?", "acceptedAnswer": { "@type": "Answer", "text": "Air the house out if it's safe and keep the heating and cooling off. If the smell stays or soot is visible beyond the stove area, get it looked at." } },
+        { "@type": "Question", "name": "Is the water damage part of the fire claim?", "acceptedAnswer": { "@type": "Answer", "text": "Water used to put out a fire is usually handled with the fire loss, but your policy decides. Ask your insurer." } },
+        { "@type": "Question", "name": "Do I have to use the company my insurer suggests?", "acceptedAnswer": { "@type": "Answer", "text": "Ask your insurer and read your policy. You can also ask any company for a written scope before you agree." } },
+        { "@type": "Question", "name": "Do you rebuild the burned areas?", "acceptedAnswer": { "@type": "Answer", "text": "We focus on cleanup, drying and removing what's ruined. Rebuilding may need a contractor, and we'll tell you where our part ends." } },
+        { "@type": "Question", "name": "I rent. What should I do?", "acceptedAnswer": { "@type": "Answer", "text": "Tell your landlord, call your renter's insurer if you have one and photograph your own belongings. The building itself is usually the owner's side." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/services/fire-damage-restoration" ogImage="/images/hero-fire.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Fire Damage Restoration</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> House fire in Tulsa? Get help with firefighting water, soot and smoke odor.</p>
+      <h1><span class="accent-serif">Fire damage</span> restoration in Tulsa, from soot to soaked floors</h1>
+      <p class="hero-intro">The fire is out, but your home smells of smoke, soot is on everything and the water used to save it is soaking in. You don't have to work out the next step alone. Call us, tell us what happened, and we'll start with what gets worse by waiting.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>Calls answered 24/7, including the night of the fire</li>
+        <li>Water, soot and odor looked at together</li>
+        <li>Photos and a written room list for your claim</li>
+        <li>Honest answers on what can be saved and what can't</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-fire.webp" alt="A house fully engulfed in flames with the roof structure burning" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- WHAT TO DO AFTER A HOUSE FIRE IN TULSA -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What to do after a house fire in Tulsa</h2>
+    </div>
+    <p>Don't go back in until the fire department says it's safe. Call your insurer, ask about a place to stay, and leave power and gas off until they've been checked. Then call a restoration team, because soot and trapped water keep doing damage after the flames are gone.</p>
+    <h3>Your first 24 hours</h3>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>When</th><th>Do this</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Before firefighters leave</td><td>Ask if it's safe to enter, whether utilities are off and how to get the incident report</td></tr>
+          <tr><td>Right away</td><td>Call your insurer and write down the claim number</td></tr>
+          <tr><td>Tonight</td><td>Need shelter, clothes or medicine? Call the American Red Cross at 1-800-733-2767</td></tr>
+          <tr><td>As soon as you may enter</td><td>Take IDs, medicines, glasses, phones, chargers and key papers</td></tr>
+          <tr><td>Same day</td><td>Ask your insurer about securing broken windows and roof openings</td></tr>
+          <tr><td>Same day</td><td>Call us about water, soot and odor: (918) 395-9320</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Leave these alone:</p>
+    <ul class="check-list">
+      <li>Don't switch on appliances or electronics that got hot, wet or sooty</li>
+      <li>Don't eat food or use medicine exposed to heat, smoke or water without checking</li>
+      <li>Don't throw damaged belongings away before your insurer agrees</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SOOT ON THE WALLS? DON'T WIPE IT YET -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Soot on the walls? Don't wipe it yet</h2>
+    </div>
+    <p>A wet rag or household spray can smear soot and push it into paint, fabric and wood. Stop, photograph it and get advice first. Walk gently so you don't grind residue into carpet, and keep sooty clothes out of your own washer until you know how they should be cleaned.</p>
+    <div class="dry-list">
+      <div>
+        <h3>Only a small kitchen fire?</h3>
+        <p>Smoke can travel well past the stove, into cabinets, closets, bedrooms and ductwork. If the smell is in rooms the fire never reached, have those checked too. Keep the heating and cooling off until you know whether soot got into the system.</p>
+      </div>
+      <div>
+        <h3>Why the smell keeps coming back</h3>
+        <p>Smoke settles into soft and porous things. Spraying air freshener covers it for a while. Getting rid of it means finding what is still holding it.</p>
+      </div>
+      <div>
+        <h3>The water from the firefighting</h3>
+        <p>This is the part people miss. Water used on a fire runs down into floors, walls and the rooms below. Wet drywall, insulation and flooring need to be removed or dried, even in rooms with no burn marks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRE AND WATER DAMAGE RESTORATION SERVICES (split: items + photo) -->
+<section class="section reveal">
+  <div class="container">
+    <div class="split">
+      <div>
+        <div class="section-head">
+          <h2>Fire and water damage restoration services</h2>
+        </div>
+        <div class="dry-list">
+          <div>
+            <h3>Firefighting water removal</h3>
+            <p>Standing and trapped water comes out first.</p>
+          </div>
+          <div>
+            <h3>Structural drying</h3>
+            <p>Walls, framing and subfloors get <a href="/drying-dehumidification">drying and dehumidification</a>. Wood floors may be worth a try at <a href="/hardwood-floor-drying">hardwood floor drying</a>.</p>
+          </div>
+          <div>
+            <h3>Soot and smoke residue cleaning</h3>
+            <p>Surfaces are cleaned with methods matched to the material and the type of residue.</p>
+          </div>
+          <div>
+            <h3>Smoke odor removal</h3>
+            <p>We look for what is holding the smell, not just a way to cover it.</p>
+          </div>
+          <div>
+            <h3>Removal of burned and ruined materials</h3>
+            <p>Drywall, insulation and flooring that can't be saved come out, after we explain why.</p>
+          </div>
+          <div>
+            <h3>Damp left behind</h3>
+            <p>Wet materials left closed up can grow mold. See <a href="/services/mold-remediation">mold remediation</a>. For a business or rental building, see <a href="/services/commercial-water-damage">commercial water damage</a>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="split-media">
+        <img src="/images/fire-charred-beams.webp" alt="Charred wooden roof beams and soot-blackened walls inside a fire-damaged house" width="1120" height="630" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD YOUR FIRE CLAIM LIST ROOM BY ROOM -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Build your fire claim list room by room</h2>
+    </div>
+    <ol class="steps steps-stack">
+      <li>Photograph each room from every corner before things move.</li>
+      <li>Open drawers and closets and photograph what's inside.</li>
+      <li>List damaged items with age and rough value.</li>
+      <li>Keep receipts for hotel, food and clothing.</li>
+      <li>Request the fire incident report.</li>
+    </ol>
+    <p>Copy into your phone notes:</p>
+    <p>Fire date: . Incident number: . Claim number: . Adjuster: . Rooms affected: . Where we're staying: .</p>
+  </div>
+</section>
+
+<!-- FIRE DAMAGE HELP IN TULSA AND NEARBY TOWNS -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Fire damage help in Tulsa and nearby towns</h2>
+    </div>
+    <p>We take calls from Midtown, Brookside, Maple Ridge, South Tulsa and East Tulsa, and from Broken Arrow, Owasso and Sapulpa. In Jenks, Bixby, Glenpool or Sand Springs? Tell us your cross streets.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Questions people ask after a house fire</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Can I sleep in the house after a small fire?</summary>
+        <p>Ask the fire department first. Even if it's structurally fine, soot and smoke can irritate lungs, so be careful with children, older people and anyone with breathing trouble.</p>
+      </details>
+      <details open>
+        <summary>How do I get smoke smell out after a kitchen fire?</summary>
+        <p>Air the house out if it's safe and keep the heating and cooling off. If the smell stays or soot is visible beyond the stove area, get it looked at.</p>
+      </details>
+      <details open>
+        <summary>Is the water damage part of the fire claim?</summary>
+        <p>Water used to put out a fire is usually handled with the fire loss, but your policy decides. Ask your insurer.</p>
+      </details>
+      <details open>
+        <summary>Do I have to use the company my insurer suggests?</summary>
+        <p>Ask your insurer and read your policy. You can also ask any company for a written scope before you agree.</p>
+      </details>
+      <details open>
+        <summary>Do you rebuild the burned areas?</summary>
+        <p>We focus on cleanup, drying and removing what's ruined. Rebuilding may need a contractor, and we'll tell you where our part ends.</p>
+      </details>
+      <details open>
+        <summary>I rent. What should I do?</summary>
+        <p>Tell your landlord, call your renter's insurer if you have one and photograph your own belongings. The building itself is usually the owner's side.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Start with one call</h2>
+    <p>Tell us what burned, where the water went and whether you can get inside.</p>
+    <p>Call <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>, answered 24/7. You can also <a href="/contact">send photos</a> once it's safe.</p>
+  </div>
+</section>
+
+</Base>

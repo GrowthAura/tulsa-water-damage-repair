@@ -1,0 +1,346 @@
+---
+import Base from '../layouts/Base.astro';
+
+// Services hub — content verbatim from content/services-2026-12-07.md (0 words changed).
+// URL stays EXACTLY /services (indexed page, no change, no redirect).
+// Link plan: 7 indexed services keep /services/ hrefs; 5 unindexed services
+// linked here use NEW direct hrefs; Hardwood already direct in the paste.
+// Drying and Dehumidification, Water Damage Inspection, Crawl Space Mold
+// Removal have no page yet — plain text. "Check the towns we cover
+// (/service-areas)" — /service-areas does not exist — plain text.
+
+const PHONE = '(918) 395-9320';
+const PHONE_HREF = 'tel:+19183959320';
+
+const title = 'Water Damage Services in Tulsa, OK | 24/7 Help';
+const description =
+  'Leak, flood, sewage or mold? See every water damage service we offer in Tulsa and pick the one that matches your problem. Call 24/7.';
+
+const SERVICES_18 = [
+  ['Emergency Water Removal', '/services/emergency-water-damage-restoration'],
+  ['Burst Pipe Damage', '/burst-pipe-water-damage'],
+  ['Appliance Leak Cleanup', '/appliance-leak-water-damage'],
+  ['Roof and Ceiling Leaks', '/roof-leak-water-damage'],
+  ['Storm Damage Repair', '/services/storm-damage-repair'],
+  ['Sewage Backup Cleanup', '/sewage-backup-cleanup'],
+  ['Flood Damage Restoration', '/services/flood-damage-restoration'],
+  ['Flooded Basement Cleanup', '/flooded-basement-cleanup'],
+  ['Water Mitigation', '/services/water-mitigation'],
+  ['Hardwood Floor Drying', '/hardwood-floor-drying'],
+  ['Mold Remediation', '/services/mold-remediation'],
+  ['Fire and Water Damage', '/services/fire-damage-restoration'],
+  ['Commercial Water Damage', '/services/commercial-water-damage'],
+  ['Ceiling Water Damage', '/ceiling-water-damage'],
+  ['Slab Leak Water Damage', '/slab-leak-water-damage'],
+  ['Water Heater Leak Cleanup', '/water-heater-leak-cleanup'],
+  ['AC Drain Line Overflow Cleanup', '/ac-drain-line-overflow-cleanup'],
+  ['Smoke & Soot Damage Cleanup', '/smoke-soot-damage-cleanup'],
+];
+
+const AREA_SERVED = [
+  { '@type': 'City', name: 'Tulsa' },
+  { '@type': 'City', name: 'Broken Arrow', postalCode: ['74011', '74012', '74014'] },
+  { '@type': 'City', name: 'Bixby', postalCode: '74008' },
+  { '@type': 'City', name: 'Catoosa', postalCode: '74015' },
+  { '@type': 'City', name: 'Claremore', postalCode: ['74017', '74019'] },
+  { '@type': 'City', name: 'Collinsville', postalCode: '74021' },
+  { '@type': 'City', name: 'Coweta', postalCode: '74429' },
+  { '@type': 'City', name: 'Glenpool', postalCode: '74033' },
+  { '@type': 'City', name: 'Jenks', postalCode: '74037' },
+  { '@type': 'City', name: 'Owasso', postalCode: '74055' },
+  { '@type': 'City', name: 'Sand Springs', postalCode: '74063' },
+  { '@type': 'City', name: 'Sapulpa', postalCode: '74066' },
+  { '@type': 'City', name: 'Skiatook', postalCode: '74070' },
+  { '@type': 'Place', name: 'Midtown Tulsa', postalCode: ['74103', '74104', '74105', '74110', '74114', '74119', '74120'] },
+  { '@type': 'Place', name: 'Brookside, Tulsa', postalCode: '74105' },
+  { '@type': 'Place', name: 'South Tulsa', postalCode: ['74133', '74135', '74136', '74137', '74145'] },
+  { '@type': 'Place', name: 'West Tulsa', postalCode: ['74107', '74127'] },
+  { '@type': 'Place', name: 'North Tulsa', postalCode: ['74106', '74110', '74126', '74127', '74130'] },
+  { '@type': 'Place', name: 'East Tulsa', postalCode: ['74112', '74115', '74116', '74128', '74129', '74134', '74145', '74146'] },
+  { '@type': 'Place', name: 'Cherry Street & the Pearl District', postalCode: ['74104', '74120'] },
+];
+
+const FAQS = [
+  [
+    'What if I pick the wrong service?',
+    'Nothing happens. You describe the problem, we look, and the plan follows what we find.',
+  ],
+  [
+    'Do you only dry, or repair too?',
+    'Both. We rebuild what the water damaged.',
+  ],
+  [
+    'Do you help businesses as well as homes?',
+    'Yes. We plan commercial work around opening hours and tenants.',
+  ],
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://www.tulsawaterdamagerepair.com/#website',
+      url: 'https://www.tulsawaterdamagerepair.com/',
+      name: 'Tulsa Water Damage Repair',
+      inLanguage: 'en-US',
+      publisher: { '@id': 'https://www.tulsawaterdamagerepair.com/#business' },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://www.tulsawaterdamagerepair.com/services#breadcrumb',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.tulsawaterdamagerepair.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.tulsawaterdamagerepair.com/services' },
+      ],
+    },
+    {
+      '@type': 'HomeAndConstructionBusiness',
+      '@id': 'https://www.tulsawaterdamagerepair.com/#business',
+      name: 'Tulsa Water Damage Repair',
+      description: "We're a water damage restoration team based at 10027 E 44th Pl in Tulsa, OK 74146.",
+      telephone: PHONE,
+      url: 'https://www.tulsawaterdamagerepair.com/',
+      image: 'https://www.tulsawaterdamagerepair.com/images/hero-services.webp',
+      logo: 'https://www.tulsawaterdamagerepair.com/favicon-512x512.png',
+      contactPoint: {
+        '@type': 'ContactPoint',
+        telephone: PHONE,
+        contactType: 'customer service',
+        availableLanguage: 'English',
+      },
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '10027 E 44th Pl',
+        addressLocality: 'Tulsa',
+        addressRegion: 'OK',
+        postalCode: '74146',
+        addressCountry: 'US',
+      },
+      geo: { '@type': 'GeoCoordinates', latitude: 36.098823, longitude: -95.865032 },
+      hasMap: 'https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146',
+      areaServed: AREA_SERVED,
+      knowsAbout: SERVICES_18.map(([name]) => name),
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Water Damage Services',
+        itemListElement: SERVICES_18.map(([name, href]) => ({
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name,
+            url: 'https://www.tulsawaterdamagerepair.com' + href,
+            areaServed: AREA_SERVED,
+          },
+        })),
+      },
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.tulsawaterdamagerepair.com/services#webpage',
+      url: 'https://www.tulsawaterdamagerepair.com/services',
+      name: title,
+      description,
+      inLanguage: 'en-US',
+      isPartOf: { '@id': 'https://www.tulsawaterdamagerepair.com/#website' },
+      about: { '@id': 'https://www.tulsawaterdamagerepair.com/#business' },
+      primaryImageOfPage: 'https://www.tulsawaterdamagerepair.com/images/hero-services.webp',
+      breadcrumb: { '@id': 'https://www.tulsawaterdamagerepair.com/services#breadcrumb' },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://www.tulsawaterdamagerepair.com/services#faq',
+      mainEntity: FAQS.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+};
+---
+
+<Base title={title} description={description} canonicalPath="/services" ogImage="/images/hero-services.webp" schema={schema}>
+  <!-- ================= HERO (short) ================= -->
+  <section class="hero hero-short">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <nav class="hero-crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Services</span>
+          </nav>
+          <p class="eyebrow">Leak, flood, sewage or mold?</p>
+          <h1>Water Damage Services in Tulsa, OK</h1>
+          <p class="lede">
+            Not sure what you need? Most people aren't. A wet ceiling, a flooded hallway and a musty
+            crawl space are very different jobs. Find the one that looks like yours below, or call
+            <a href={PHONE_HREF}>{PHONE}</a> any hour and describe it. We'll tell you where to start.
+          </p>
+          <div class="hero-cta-row">
+            <span class="hero-note">Call 24/7:</span>
+            <a class="btn btn-mint" href={PHONE_HREF}>{PHONE}</a>
+          </div>
+          <ul class="hero-points">
+            <li><span class="tick" aria-hidden="true">✓</span>One call for all of it. Removal, drying, mold and repair.</li>
+            <li><span class="tick" aria-hidden="true">✓</span>Plain words. No jargon you have to decode.</li>
+            <li><span class="tick" aria-hidden="true">✓</span>Plan before work. You read it and agree first.</li>
+            <li><span class="tick" aria-hidden="true">✓</span>Only what you need. A small job stays small.</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <img
+            src="/images/hero-services.webp"
+            alt="Professional drying equipment, a dehumidifier and air mover, running in a room being dried after water damage"
+            width="1040"
+            height="585"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHICH SERVICE ================= -->
+  <section class="section">
+    <div class="container">
+      <h2>Which water damage service do you need?</h2>
+      <p class="lede">
+        If water is still arriving, start with the first group. If it has stopped but things are damp, look
+        at the second. If you can smell it, see it growing or run a business, go to the third.
+      </p>
+      <div class="service-groups">
+        <div class="service-group">
+          <h3>Stop the water</h3>
+          <div class="service-grid">
+            <article class="service-card">
+              <h3><a href="/services/emergency-water-damage-restoration">Emergency Water Removal</a></h3>
+              <p>Pumps and extractors for water that is standing or spreading.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/services/water-mitigation">Water Mitigation</a></h3>
+              <p>The first moves that keep a bad day from becoming a rebuild.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/burst-pipe-water-damage">Burst Pipe Damage</a></h3>
+              <p>For frozen, split or slab line leaks and the rooms they soaked.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/appliance-leak-water-damage">Appliance Leak Cleanup</a></h3>
+              <p>For water heaters, washers, dishwashers and AC drains.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/roof-leak-water-damage">Roof and Ceiling Leaks</a></h3>
+              <p>For stains, drips and drywall that has started to bulge.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/services/storm-damage-repair">Storm Damage Repair</a></h3>
+              <p>For rain that got in through wind or hail damage.</p>
+            </article>
+          </div>
+        </div>
+        <div class="service-group">
+          <h3>Dry and recover</h3>
+          <div class="service-grid">
+            <article class="service-card">
+              <h3><a href="/services/flood-damage-restoration">Flood Damage Restoration</a></h3>
+              <p>Outside water, mud and the rebuild afterwards.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/flooded-basement-cleanup">Flooded Basement Cleanup</a></h3>
+              <p>Emptying and drying the room water always finds first.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/sewage-backup-cleanup">Sewage Backup Cleanup</a></h3>
+              <p>Contaminated water is not a mop job.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/drying-dehumidification">Drying and Dehumidification</a></h3>
+              <p>For walls, carpet and framing that are still holding water.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/hardwood-floor-drying">Hardwood Floor Drying</a></h3>
+              <p>A chance to keep your floor before anyone tears it out.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/water-damage-inspection">Water Damage Inspection</a></h3>
+              <p>For when you know something is wrong but can't find it.</p>
+            </article>
+          </div>
+        </div>
+        <div class="service-group">
+          <h3>Mold, fire and business</h3>
+          <div class="service-grid">
+            <article class="service-card">
+              <h3><a href="/services/mold-remediation">Mold Remediation</a></h3>
+              <p>Containing and removing growth on walls, ceilings and cabinets.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/crawl-space-mold-removal">Crawl Space Mold Removal</a></h3>
+              <p>For the damp, closed space under the house that nobody checks.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/services/fire-damage-restoration">Fire and Water Damage</a></h3>
+              <p>Soot, smoke odor and the water used to put the fire out.</p>
+            </article>
+            <article class="service-card">
+              <h3><a href="/services/commercial-water-damage">Commercial Water Damage</a></h3>
+              <p>For offices, stores and rentals that can't sit closed.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOMETIMES IT'S MORE THAN ONE ================= -->
+  <section class="section section-soft reveal">
+    <div class="container">
+      <div class="prose">
+        <h2>Sometimes it's more than one</h2>
+        <p>
+          A burst pipe can need removal today, drying this week and new drywall after that. You don't have
+          to book three things. Tell us what happened once, and we'll put the steps in order. Working
+          outside the city? Check the towns we cover.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= QUICK QUESTIONS (always open) ================= -->
+  <section class="section reveal">
+    <div class="container">
+      <h2>Quick questions about our services</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>What if I pick the wrong service?</h3>
+          <p>Nothing happens. You describe the problem, we look, and the plan follows what we find.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Do you only dry, or repair too?</h3>
+          <p>Both. We rebuild what the water damaged.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Do you help businesses as well as homes?</h3>
+          <p>Yes. We plan commercial work around opening hours and tenants.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="final-cta">
+        <h2>Tell us what you're looking at</h2>
+        <p>
+          Call <a href={PHONE_HREF}>{PHONE}</a>, day or night, or send photos through our
+          <a href="/contact">contact page</a>.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-mint" href={PHONE_HREF}>{PHONE}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

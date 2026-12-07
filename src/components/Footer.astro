@@ -1,0 +1,130 @@
+---
+// Footer — Everett style: dark green-black, 4 columns (brand, services,
+// service areas, emergency). Services use the URL plan (7 indexed keep
+// /services/, 3 unindexed use new direct hrefs). Areas: 16 (12 suburbs +
+// 4 directional Tulsa areas, per the Nov 2026 order). Resources: all 10.
+// No social links (no profiles exist). No map image (Everett-clean footer).
+const PHONE = '(918) 395-9320';
+const PHONE_HREF = 'tel:+19183959320';
+const ADDRESS = '10027 E 44th Pl, Tulsa, OK 74146, USA';
+
+const FOOTER_SERVICES = [
+  ['Emergency Water Damage Restoration', '/services/emergency-water-damage-restoration'],
+  ['Water Mitigation', '/services/water-mitigation'],
+  ['Flood Damage Restoration', '/services/flood-damage-restoration'],
+  ['Mold Remediation', '/services/mold-remediation'],
+  ['Burst Pipe Damage', '/burst-pipe-water-damage'],
+  ['Sewage Backup Cleanup', '/sewage-backup-cleanup'],
+  ['Storm Damage Repair', '/services/storm-damage-repair'],
+  ['Hardwood Floor Drying', '/hardwood-floor-drying'],
+  ['Commercial Water Damage', '/services/commercial-water-damage'],
+];
+
+const FOOTER_AREAS = [
+  ['Broken Arrow', '/service-areas/broken-arrow-ok'],
+  ['Owasso', '/service-areas/owasso-ok'],
+  ['Bixby', '/service-areas/bixby-ok'],
+  ['Jenks', '/service-areas/jenks-ok'],
+  ['Sand Springs', '/service-areas/sand-springs-ok'],
+  ['Glenpool', '/service-areas/glenpool-ok'],
+  ['Claremore', '/service-areas/claremore-ok'],
+  ['Catoosa', '/service-areas/catoosa-ok'],
+  ['Collinsville', '/service-areas/collinsville-ok'],
+  ['Skiatook', '/service-areas/skiatook-ok'],
+  ['Coweta', '/service-areas/coweta-ok'],
+  ['Sapulpa', '/service-areas/sapulpa-ok'],
+  ['South Tulsa', '/service-areas/south-tulsa'],
+  ['West Tulsa', '/service-areas/west-tulsa'],
+  ['North Tulsa', '/service-areas/north-tulsa'],
+  ['East Tulsa', '/service-areas/east-tulsa'],
+];
+
+const RESOURCE_LINKS = [
+  ['Water Damage Restoration Cost in Tulsa', '/resources/water-damage-restoration-cost-tulsa'],
+  ['Mold After Water Damage', '/resources/mold-after-water-damage-tulsa'],
+  ['How to File an Insurance Claim', '/resources/how-to-file-water-damage-insurance-claim-tulsa'],
+  ['First 24 Hours After Water Damage', '/resources/first-24-hours-after-water-damage'],
+  ['Oklahoma Insurance Guide', '/resources/oklahoma-water-damage-insurance-guide'],
+  ['How Long Does Water Damage Take to Dry', '/resources/how-long-does-water-damage-take-to-dry'],
+  ['How to Prevent Frozen Pipes', '/resources/how-to-prevent-frozen-pipes-tulsa'],
+  ['Water Damage vs. Flood Damage Insurance', '/resources/water-damage-vs-flood-damage-insurance-oklahoma'],
+  ['Water Damage Categories and Classes', '/resources/water-damage-categories-and-classes-explained'],
+  ['Signs of Hidden Water Damage', '/resources/signs-of-hidden-water-damage'],
+];
+
+const YEAR = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
+              <path d="M12 1.9c0 0-7.4 8.7-7.4 13.7a7.4 7.4 0 0 0 14.9 0c0-5-7.4-13.7-7.4-13.7Z" fill="#3ee88a" />
+              <circle cx="9.0" cy="16.4" r="1.95" fill="#0b2018" />
+            </svg>
+          </span>
+          <span>
+            <span class="brand-name">Tulsa Water Damage Repair</span>
+            <span class="brand-place">Tulsa, Oklahoma</span>
+          </span>
+        </div>
+        <p>Water damage restoration across Tulsa County, day or night. We extract water, dry the structure to measured targets and document everything for your insurance claim.</p>
+        <p class="footer-hours">Crews Standing By 24/7</p>
+        <p class="footer-address">
+          {ADDRESS}
+          <br />
+          <a href={PHONE_HREF}>{PHONE}</a>
+        </p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          {FOOTER_SERVICES.map(([name, href]) => (
+            <li><a href={href}>{name}</a></li>
+          ))}
+          <li><a class="footer-more" href="/services">View all services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service Areas</h3>
+        <ul>
+          {FOOTER_AREAS.map(([name, href]) => (
+            <li><a href={href}>{name}</a></li>
+          ))}
+          <li><a class="footer-more" href="/service-areas">View all areas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Emergency Help</h3>
+        <div class="footer-emergency">
+          <p>Speak with Tulsa Water Damage Repair about your restoration needs.</p>
+          <a class="btn btn-mint btn-sm" href={PHONE_HREF}>{PHONE}</a>
+          <br /><br />
+          <a class="btn btn-ghost-light btn-sm" href="/contact">Request Emergency Service</a>
+        </div>
+        <h3 style="margin-top: 28px;">Resources</h3>
+        <ul>
+          {RESOURCE_LINKS.slice(0, 5).map(([name, href]) => (
+            <li><a href={href}>{name}</a></li>
+          ))}
+          <li><a class="footer-more" href="/resources">View all guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© {YEAR} Tulsa Water Damage Repair. All rights reserved. Serving Tulsa, OK.</span>
+      <span>
+        <a href="/about-us">About Us</a>
+        {' · '}
+        <a href="/resources">Blog</a>
+        {' · '}
+        <a href="/contact">Contact</a>
+        {' · '}
+        <a href="/sitemap.xml">Sitemap</a>
+      </span>
+    </div>
+  </div>
+</footer>

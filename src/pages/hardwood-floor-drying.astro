@@ -1,0 +1,421 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = 'Hardwood Floor Water Damage Repair & Drying in Tulsa, OK';
+const description = "Cupped or wet wood floor in Tulsa? Don't sand or rip it out yet. We dry, measure and tell you what can be saved. Call (918) 395-9320.";
+const canonical = 'https://www.tulsawaterdamagerepair.com/hardwood-floor-drying';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Hardwood Floor Drying", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-hardwood.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Hardwood Floor Drying",
+      "serviceType": "Hardwood Floor Drying",
+      "description": "Cupped or wet wood floor in Tulsa? Don't sand or rip it out yet. We dry, measure and tell you what can be saved.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Jenks" },
+        { "@type": "City", "name": "Bixby" },
+        { "@type": "City", "name": "Glenpool" },
+        { "@type": "City", "name": "Sand Springs" }
+      ],
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-hardwood.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-hardwood.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "How long does it take hardwood floors to dry after water damage?", "acceptedAnswer": { "@type": "Answer", "text": "Longer than most people expect. It depends on how much water got underneath, the wood and what it sits on. We update you as the readings move." } },
+        { "@type": "Question", "name": "Will cupped floors flatten on their own?", "acceptedAnswer": { "@type": "Answer", "text": "Mild cupping can, once the water source is fixed and the floor dries fully. Deep cupping may need sanding or board replacement later." } },
+        { "@type": "Question", "name": "How much does it cost to repair a water damaged hardwood floor?", "acceptedAnswer": { "@type": "Answer", "text": "It turns on the size of the wet area, the type of wood and whether you need drying, boards or a full refinish. We look first and put the work in writing." } },
+        { "@type": "Question", "name": "Can I just run fans?", "acceptedAnswer": { "@type": "Answer", "text": "Fans dry the top. Water under the boards or in the subfloor can stay, and that is what causes later damage." } },
+        { "@type": "Question", "name": "Do you have to replace the whole room?", "acceptedAnswer": { "@type": "Answer", "text": "Not always. Single boards can often be replaced, though a wider area may need sanding so the color matches." } },
+        { "@type": "Question", "name": "Is there mold under my floor?", "acceptedAnswer": { "@type": "Answer", "text": "It is possible if water sat there. A musty smell or dark edges are reasons to check. See mold remediation." } },
+        { "@type": "Question", "name": "How do you remove water damage from hardwood floors?", "acceptedAnswer": { "@type": "Answer", "text": "In order: stop the water, soak up what is on top, dry the boards and subfloor until readings match a dry area, then repair. Surface marks can often be sanded out. Warped, separated or deeply stained boards are replaced." } },
+        { "@type": "Question", "name": "Who repairs water damaged hardwood floors in Tulsa?", "acceptedAnswer": { "@type": "Answer", "text": "Tulsa Water Damage Repair handles wet wood floors in Tulsa and nearby towns, starting with drying and moisture checks. Call (918) 395-9320 at any hour. If your floor is already dry and only needs a new finish, a flooring contractor can do that." } },
+        { "@type": "Question", "name": "Should I turn up the heat or open the windows?", "acceptedAnswer": { "@type": "Answer", "text": "Neither is a safe shortcut. High heat can crack and warp boards, and humid outdoor air can add moisture. Keep the temperature normal and let dehumidifiers do the work." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/hardwood-floor-drying" ogImage="/images/hero-hardwood.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Hardwood Floor Drying</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Cupped or wet wood floor in Tulsa?</p>
+      <h1><span class="accent-serif">Hardwood</span> Floor Water Damage Repair in Tulsa, OK</h1>
+      <p class="hero-intro">Those raised edges under your feet are wood telling you it drank too much. Do not sand it and do not tear it out yet. We dry the floor and what sits under it, measure as we go and tell you honestly what can be saved.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+        <span class="btn-sep">or</span>
+        <a class="btn btn-ghost" href="sms:+19183959320">Text us a photo taken low across the floor</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>24/7 phone. Every hour of water is harder on wood.</li>
+        <li>Measured, not guessed. Boards and subfloor both get checked.</li>
+        <li>Save before replace. A new floor is the last answer, not the first.</li>
+        <li>Photos and readings. Useful for you and your insurance claim.</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-hardwood.webp" alt="Floor drying mats with yellow hoses laid on a wood floor, with an air mover behind them" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- WHO DO YOU CALL FIRST -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Hardwood floor drying in Tulsa: who do you call first?</h2>
+    </div>
+    <p>If the floor is still wet, call a water damage company first. If it is dry and only needs sanding or new finish, a flooring contractor is the right call. Refinishing over trapped moisture can ruin the work, so the order matters: stop the water, dry, measure, then repair.</p>
+  </div>
+</section>
+
+<!-- QUICK ANSWERS (table) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Quick answers</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <tbody>
+          <tr><th scope="row">Service</th><td>Water damaged hardwood floor drying and repair</td></tr>
+          <tr><th scope="row">Where</th><td>Tulsa, OK and nearby towns</td></tr>
+          <tr><th scope="row">When to call</th><td>As soon as the floor gets wet, any hour</td></tr>
+          <tr><th scope="row">What happens first</th><td>Stop the source, remove water, measure boards and subfloor</td></tr>
+          <tr><th scope="row">Phone</th><td>(918) 395-9320</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU SEE (table) -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What you see, and what to do now</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>What you see</th><th>What to do now</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Water sitting on the boards</td><td>Mop it up, shut off the source and call</td></tr>
+          <tr><td>Edges raised, floor feels rippled</td><td>Do not sand. Have the floor and underside measured</td></tr>
+          <tr><td>Boards lifting or tented</td><td>Stay off that spot and call</td></tr>
+          <tr><td>Black lines or dark patches</td><td>Ask for a moisture and mold check</td></tr>
+          <tr><td>Floor is dry but still uneven</td><td>Get readings first, then talk about sanding</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- THE FIRST HOUR -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>The first hour, before anyone arrives</h2>
+    </div>
+    <ul class="check-list">
+      <li>Shut off the water if you can reach the valve safely</li>
+      <li>Mop and blot standing water. Do not leave towels sitting on the wood</li>
+      <li>Lift rugs, mats and anything with a rubber or colored backing</li>
+      <li>Put foil or plastic under furniture legs so they do not stain</li>
+      <li>Take photos now, including a low angle that shows raised edges</li>
+      <li>Keep heaters and hair dryers off the boards</li>
+      <li>Stay off the floor if it moves, and never go near wet outlets</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CAN IT BE SAVED -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Can water damaged hardwood floors be saved?</h2>
+    </div>
+    <p>Often, yes, when the water was clean and drying starts quickly. What you see on top gives the first clue.</p>
+    <div class="dry-list">
+      <div>
+        <h3>Cupping</h3>
+        <p>Board edges sit higher than the middle. It usually means moisture is coming from below. Mild cupping often relaxes as the floor dries.</p>
+      </div>
+      <div>
+        <h3>Crowning</h3>
+        <p>The middle of the board sits higher than the edges. It can follow water on top, or sanding a cupped floor too soon.</p>
+      </div>
+      <div>
+        <h3>Buckling</h3>
+        <p>Boards lift off the subfloor. This is serious. Some boards will likely need replacing.</p>
+      </div>
+      <div>
+        <h3>Dark stains or black lines</h3>
+        <p>Water has been there a while. Sanding may not reach it, and mold should be checked for.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IT DEPENDS ON THE FLOOR (table) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>It depends on the floor you have</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Floor</th><th>What to expect</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Solid hardwood</td><td>Best chance of recovery, and can often be sanded once dry</td></tr>
+          <tr><td>Engineered wood</td><td>Depends on the layers. If they separate, plan on replacement</td></tr>
+          <tr><td>Laminate</td><td>Swollen edges rarely go back down</td></tr>
+          <tr><td>Wood over a crawl space</td><td>Check underneath, or the moisture keeps coming</td></tr>
+          <tr><td>Wood over a concrete slab</td><td>Water can sit under the boards where fans cannot reach</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>In many older Midtown and Brookside homes, wood floors sit over a crawl space. If your boards cup with no spill in sight, look below: <a href="/crawl-space-mold-removal">crawl space water damage</a>.</p>
+  </div>
+</section>
+
+<!-- HOW WE DRY AND REPAIR (split with photo) -->
+<section class="section reveal">
+  <div class="container">
+    <div class="split">
+      <div class="split-copy">
+        <div class="section-head">
+          <h2>How we dry and repair a wet hardwood floor</h2>
+        </div>
+        <ol class="steps-stack">
+          <li><strong>Find the source.</strong> A <a href="/water-damage-inspection">water damage inspection</a> shows where the water came from and how far it went.</li>
+          <li><strong>Remove surface water.</strong> Extraction first, so drying has less to do.</li>
+          <li><strong>Dry from the right side.</strong> Floor drying mats can pull moisture up through the boards. Air movers and <a href="/drying-dehumidification">dehumidifiers</a> work the room and, where possible, the underside.</li>
+          <li><strong>Track the readings.</strong> Wet boards are compared with a dry part of your home.</li>
+          <li><strong>Wait for the wood.</strong> Boards keep settling after they look flat. Repair too early and gaps or crowning can follow.</li>
+          <li><strong>Repair what needs it.</strong> Replace damaged boards, then sand and finish so the patch blends in.</li>
+        </ol>
+      </div>
+      <div class="split-media">
+        <img src="/images/hardwood-restored.webp" alt="A restored parquet wood floor, shiny and finished" width="1120" height="630" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIVE MISTAKES -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Five mistakes that cost people their floor</h2>
+    </div>
+    <ul class="check-list">
+      <li>Sanding while the boards are still cupped</li>
+      <li>Running the heat high to rush it</li>
+      <li>Drying the top and ignoring the subfloor</li>
+      <li>Covering the floor with plastic or putting rugs back early</li>
+      <li>Pulling up everything before anyone has taken a reading</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHERE FLOOR WATER USUALLY COMES FROM -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Where floor water usually comes from</h2>
+    </div>
+    <p>Dishwashers, fridge water lines, washers and water heaters are common. See <a href="/appliance-leak-water-damage">appliance leak damage</a> or <a href="/burst-pipe-water-damage">burst pipe water damage</a>. Water from outside is handled differently: <a href="/services/flood-damage-restoration">flood damage restoration</a>.</p>
+  </div>
+</section>
+
+<!-- HELP NEAR TULSA -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Water damaged wood floor help near Tulsa</h2>
+    </div>
+    <p>We come out across Tulsa and to <a href="/service-areas/jenks-ok">Jenks</a>, <a href="/service-areas/bixby-ok">Bixby</a>, <a href="/service-areas/glenpool-ok">Glenpool</a>, <a href="/service-areas/sand-springs-ok">Sand Springs</a>, Sapulpa, Coweta, Claremore and the other towns we serve.</p>
+  </div>
+</section>
+
+<!-- INSURANCE -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Will insurance cover a water damaged floor?</h2>
+    </div>
+    <p>It depends on your policy and the cause. A sudden leak is often treated differently from one that dripped for months, and flood water usually needs flood coverage. Call your insurer early. Keep photos, readings and one removed board if any come out.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Hardwood floor water damage FAQs</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>How long does it take hardwood floors to dry after water damage?</summary>
+        <p>Longer than most people expect. It depends on how much water got underneath, the wood and what it sits on. We update you as the readings move.</p>
+      </details>
+      <details open>
+        <summary>Will cupped floors flatten on their own?</summary>
+        <p>Mild cupping can, once the water source is fixed and the floor dries fully. Deep cupping may need sanding or board replacement later.</p>
+      </details>
+      <details open>
+        <summary>How much does it cost to repair a water damaged hardwood floor?</summary>
+        <p>It turns on the size of the wet area, the type of wood and whether you need drying, boards or a full refinish. We look first and put the work in writing.</p>
+      </details>
+      <details open>
+        <summary>Can I just run fans?</summary>
+        <p>Fans dry the top. Water under the boards or in the subfloor can stay, and that is what causes later damage.</p>
+      </details>
+      <details open>
+        <summary>Do you have to replace the whole room?</summary>
+        <p>Not always. Single boards can often be replaced, though a wider area may need sanding so the color matches.</p>
+      </details>
+      <details open>
+        <summary>Is there mold under my floor?</summary>
+        <p>It is possible if water sat there. A musty smell or dark edges are reasons to check. See <a href="/services/mold-remediation">mold remediation</a>.</p>
+      </details>
+      <details open>
+        <summary>How do you remove water damage from hardwood floors?</summary>
+        <p>In order: stop the water, soak up what is on top, dry the boards and subfloor until readings match a dry area, then repair. Surface marks can often be sanded out. Warped, separated or deeply stained boards are replaced.</p>
+      </details>
+      <details open>
+        <summary>Who repairs water damaged hardwood floors in Tulsa?</summary>
+        <p>Tulsa Water Damage Repair handles wet wood floors in Tulsa and nearby towns, starting with drying and moisture checks. Call (918) 395-9320 at any hour. If your floor is already dry and only needs a new finish, a flooring contractor can do that.</p>
+      </details>
+      <details open>
+        <summary>Should I turn up the heat or open the windows?</summary>
+        <p>Neither is a safe shortcut. High heat can crack and warp boards, and humid outdoor air can add moisture. Keep the temperature normal and let dehumidifiers do the work.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Save the floor while you still can</h2>
+    <p>Call <a href="tel:+19183959320">(918) 395-9320</a>, day or night, or send us <a href="/contact">photos and details</a>.</p>
+    <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+  </div>
+</section>
+
+</Base>

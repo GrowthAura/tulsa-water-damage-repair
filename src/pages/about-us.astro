@@ -1,0 +1,310 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = 'About Tulsa Water Damage Repair | Water Damage Company';
+const description = "Meet Tulsa Water Damage Repair: how we work in your home, what we promise and what we won't do. Calls answered 24/7 at (918) 395-9320.";
+const canonical = 'https://www.tulsawaterdamagerepair.com/about-us';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "About Us", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-about.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "AboutPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-about.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do you work on homes and businesses?", "acceptedAnswer": { "@type": "Answer", "text": "Both. Tell us which when you call, and whether anyone needs to keep using the space." } },
+        { "@type": "Question", "name": "Will I know what's happening before you start?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You hear the plan and approve it first." } },
+        { "@type": "Question", "name": "Do you work with insurance?", "acceptedAnswer": { "@type": "Answer", "text": "We can give you photos, readings and a written record for your claim. Your insurer decides what is covered." } },
+        { "@type": "Question", "name": "Can I reach someone at night?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Calls are answered 24 hours a day, 7 days a week." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/about-us" ogImage="/images/hero-about.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">About Us</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Meet Tulsa Water Damage Repair</p>
+      <h1>About <span class="accent-serif">Tulsa</span> Water Damage Repair</h1>
+      <p class="hero-intro">Letting a stranger into a wet, torn-up house takes trust. Here is how we try to earn it. Tulsa Water Damage Repair helps homes and businesses stop water damage, dry out and rebuild, with plain explanations, photos of what we find and no work you haven't approved.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>A phone answered 24/7</li>
+        <li>Your approval first, before anything is removed</li>
+        <li>Proof you can see: photos and moisture readings</li>
+        <li>Honest calls on what can be saved</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-about.webp" alt="A wall with the baseboard removed, showing water damage and spots on the drywall behind it" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- A WATER DAMAGE COMPANY FOR TULSA -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>A water damage company for Tulsa homes and businesses</h2>
+    </div>
+    <p>Tulsa Water Damage Repair handles water removal, drying, cleanup, mold remediation and repair in Tulsa, OK and nearby towns. People usually find us on a bad day: a split pipe, a flooded room, a stain spreading across the ceiling. Our job is to make the next step clear. See <a href="/services">all our services</a>.</p>
+    <h3>At a glance</h3>
+    <div class="table-wrap">
+      <table class="data-table">
+        <tbody>
+          <tr><th scope="row">Business name</th><td>Tulsa Water Damage Repair</td></tr>
+          <tr><th scope="row">What we do</th><td>Water damage mitigation, restoration and repair</td></tr>
+          <tr><th scope="row">Who we help</th><td>Homeowners, landlords and businesses</td></tr>
+          <tr><th scope="row">Area served</th><td>Tulsa, Oklahoma and nearby towns</td></tr>
+          <tr><th scope="row">Phone</th><td>(918) 395-9320</td></tr>
+          <tr><th scope="row">Hours</th><td>24 hours a day, 7 days a week</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK IN YOUR HOME -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How we work in your home</h2>
+    </div>
+    <div class="dry-list">
+      <div>
+        <h3>We listen first</h3>
+        <p>You know your house. Where you noticed the water, what it smells like and when it started all help us find the real edge of the damage.</p>
+      </div>
+      <div>
+        <h3>We check before we cut</h3>
+        <p>We look and take readings. If something has to come out, you hear why first.</p>
+      </div>
+      <div>
+        <h3>We keep you informed</h3>
+        <p>You should know what is running in your home, what changed since the last visit and what happens next.</p>
+      </div>
+      <div>
+        <h3>We respect the house</h3>
+        <p>Wet work is messy. We aim to protect dry rooms, keep walkways usable and tell you what to keep children and pets away from.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FROM YOUR FIRST CALL TO THE LAST VISIT -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>From your first call to the last visit</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>You call.</strong> We ask what's wet, where it came from and whether it's still running, and tell you what to do right now.</li>
+      <li><strong>We look.</strong> We find how far the water went, including behind and under what you can see.</li>
+      <li><strong>You decide.</strong> We explain the plan and the charges. Nothing starts until you agree.</li>
+      <li><strong>We work and report.</strong> Water out, damaged material removed, drying checked with readings.</li>
+      <li><strong>We finish properly.</strong> We show you the final readings and go through what still needs repair.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- WHAT YOU CAN ASK US FOR IN WRITING -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What you can ask us for in writing</h2>
+    </div>
+    <ul class="check-list">
+      <li>The work you approved</li>
+      <li>How charges are worked out</li>
+      <li>Photos before and after</li>
+      <li>Moisture readings</li>
+      <li>A list of what was removed and why</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHAT WE PROMISE -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What we promise</h2>
+    </div>
+    <ul class="check-list">
+      <li>A straight answer, even when it is "that can't be saved."</li>
+      <li>No removal or repair without your approval.</li>
+      <li>Charges explained before you agree to them.</li>
+      <li>No guessing what your insurer will pay. That decision is theirs.</li>
+      <li>If a job needs a different trade, such as a plumber, electrician or roofer, we tell you.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHERE WE WORK -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Where we work</h2>
+    </div>
+    <p>We take calls across Tulsa, from Midtown and Brookside to South Tulsa and the east side, and from nearby towns including Broken Arrow, Owasso, Jenks, Bixby, Sand Springs and Sapulpa. See <a href="/service-areas">service areas</a>.</p>
+  </div>
+</section>
+
+<!-- HOW TO CHECK ANY RESTORATION COMPANY -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How to check any restoration company, including us</h2>
+    </div>
+    <p>A wet house makes people rush. Ask these first, whoever you call.</p>
+    <ul class="check-list">
+      <li>Who exactly will be in my home? Get the company name and a contact person.</li>
+      <li>Can I see proof of insurance?</li>
+      <li>What am I signing? Mitigation only, or the rebuild too?</li>
+      <li>What if my insurer pays less than the bill?</li>
+      <li>How do I cancel?</li>
+    </ul>
+    <p>If the answers are vague, keep looking.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Questions people ask before they call</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Do you work on homes and businesses?</summary>
+        <p>Both. Tell us which when you call, and whether anyone needs to keep using the space.</p>
+      </details>
+      <details open>
+        <summary>Will I know what's happening before you start?</summary>
+        <p>Yes. You hear the plan and approve it first.</p>
+      </details>
+      <details open>
+        <summary>Do you work with insurance?</summary>
+        <p>We can give you photos, readings and a written record for your claim. Your insurer decides what is covered.</p>
+      </details>
+      <details open>
+        <summary>Can I reach someone at night?</summary>
+        <p>Yes. Calls are answered 24 hours a day, 7 days a week.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Tell us what happened</h2>
+    <p>You don't need the right words. Say what you see and we'll take it from there.</p>
+    <p>Call <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a> · <a href="/contact">Contact us</a></p>
+  </div>
+</section>
+
+</Base>
