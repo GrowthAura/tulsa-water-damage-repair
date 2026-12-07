@@ -1,0 +1,406 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Mold Remediation & Mold Removal in Tulsa, OK | 24/7';
+const description = "Mold on a wall or a musty smell you can't place? Tulsa mold remediation that finds the water behind it, contains the area and removes it. (918) 395-9320.";
+const canonical = 'https://www.tulsawaterdamagerepair.com/services/mold-remediation';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.tulsawaterdamagerepair.com/services" },
+        { "@type": "ListItem", "position": 3, "name": "Mold Remediation", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-mold.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "serviceType": "Mold Remediation",
+      "name": "Mold Remediation and Mold Removal in Tulsa, OK",
+      "description": "Tulsa mold remediation that finds the water behind it, contains the area and removes it.",
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": { "@type": "City", "name": "Tulsa", "containedIn": { "@type": "State", "name": "Oklahoma" } },
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-mold.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-mold.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Can black mold really be removed?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Dark mold is dealt with the same way as other mold: contain it, take out what it has grown into, clean the rest and stop the water. Color alone doesn't tell you the species." } },
+        { "@type": "Question", "name": "Do I need a mold test first?", "acceptedAnswer": { "@type": "Answer", "text": "Not always. If you can see it, the money is often better spent finding the water. Testing helps when you smell it but can't find it, when health or a property sale is involved, or to check the work afterwards." } },
+        { "@type": "Question", "name": "Why does the smell stay after cleaning?", "acceptedAnswer": { "@type": "Answer", "text": "Usually something is still damp or still growing out of sight, inside a wall, under a floor or in ductwork. Report it. Don't cover it with fragrance." } },
+        { "@type": "Question", "name": "How much does mold remediation cost in Tulsa?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the size of the area, what the mold is growing in, how hard it is to reach and what has to be rebuilt. Ask for the scope in writing before you compare prices." } },
+        { "@type": "Question", "name": "Can I stay home during the work?", "acceptedAnswer": { "@type": "Answer", "text": "Often, if the area can be sealed off. Plan to stay elsewhere if the job is large, involves the AC system, or someone at home has breathing problems." } },
+        { "@type": "Question", "name": "How long does it take?", "acceptedAnswer": { "@type": "Answer", "text": "A small, contained area may take a day or two. Larger jobs take longer, especially when materials need time to dry." } },
+        { "@type": "Question", "name": "Does homeowners insurance cover mold?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on your policy and what caused the water. Mold from a sudden leak may be treated differently from long-term dampness. Ask your insurer and photograph everything." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/services/mold-remediation" ogImage="/images/hero-mold.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Mold Remediation</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Mold on a wall or a musty smell you can't place?</p>
+      <h1><span class="accent-serif">Mold</span> Remediation and Mold Removal in Tulsa, OK</h1>
+      <p class="hero-intro">That musty smell isn't going away, and wiping the spot didn't work. Mold comes back when the water feeding it stays. Tulsa Water Damage Repair finds the moisture, seals off the area, removes the mold and damaged material, and shows you the result.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>We look for the water, not just the stain</li>
+        <li>Work area sealed off to protect clean rooms</li>
+        <li>You approve before anything is cut out</li>
+        <li>Photos before and after</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-mold.webp" alt="A bathroom wall cut open, showing dark mold spots on the drywall with exposed pipes behind it" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- WHO DOES MOLD REMEDIATION -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Who does mold remediation in Tulsa, and what does it include?</h2>
+    </div>
+    <p>Tulsa Water Damage Repair provides mold remediation for homes and businesses in Tulsa, OK and nearby towns. A proper job has five parts: find the moisture source, contain the area, remove mold-damaged material, clean what can stay, and dry everything before it is closed up. Skip the first part and the other four don't last.</p>
+    <p>Removal or remediation? People say mold removal. Mold spores are always around, so no one can remove every last one from a house. Remediation means getting the growth out, bringing the area back to normal and fixing the reason it grew.</p>
+  </div>
+</section>
+
+<!-- WHAT ARE YOU NOTICING? -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What are you noticing?</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th scope="col">What you notice</th><th scope="col">Where it may be coming from</th><th scope="col">What to do</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Musty smell, nothing visible</td><td>Behind drywall, under flooring, crawl space</td><td>Have it checked before cutting anything</td></tr>
+          <tr><td>Black or green spots on a wall</td><td>A leak or condensation behind them</td><td>Don't scrub or paint over</td></tr>
+          <tr><td>Spots on a ceiling</td><td>Roof leak or attic moisture</td><td>Check above before treating below</td></tr>
+          <tr><td>Smell when the AC runs</td><td>Ducts, drain pan or the unit itself</td><td>Turn it off and have it looked at</td></tr>
+          <tr><td>Mold along baseboards after a leak</td><td>Water trapped in the wall</td><td>Dry the cavity, not just the surface</td></tr>
+          <tr><td>Mold that returns after cleaning</td><td>The water source is still there</td><td>Find the source first</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Can't tell where it starts? A <a href="/water-damage-inspection">water damage inspection</a> traces the moisture.</p>
+  </div>
+</section>
+
+<!-- OUR MOLD REMEDIATION SERVICES -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Our mold remediation services</h2>
+    </div>
+    <div class="dry-list">
+      <div>
+        <h3>Mold inspection</h3>
+        <p>We check what you can see and what you can't: moisture readings in walls, floors and ceilings, and a look at the likely source. You hear what we found and how far it goes.</p>
+      </div>
+      <div>
+        <h3>Black mold removal</h3>
+        <p>Dark growth gets people frightened. We treat it with containment and care, whatever the species turns out to be.</p>
+      </div>
+      <div>
+        <h3>Water damage mold cleanup</h3>
+        <p>Mold after a leak or flood means something is still wet. We pair the cleanup with <a href="/services/water-mitigation">water mitigation</a> and <a href="/drying-dehumidification">drying and dehumidification</a>.</p>
+      </div>
+      <div>
+        <h3>Drywall, insulation and flooring removal</h3>
+        <p>Porous material with growth inside usually can't be cleaned well. It is bagged and taken out, and we photograph what was behind it.</p>
+      </div>
+      <div>
+        <h3>Attic mold removal</h3>
+        <p>Look for dark roof decking, damp insulation or a smell upstairs. The leak or airflow problem needs fixing too, which may take a roofer or HVAC technician.</p>
+      </div>
+      <div>
+        <h3>Crawl space mold</h3>
+        <p>A smell that rises through the floor often starts underneath. See <a href="/crawl-space-mold-removal">crawl space mold removal</a>.</p>
+      </div>
+      <div>
+        <h3>Mold in businesses and rentals</h3>
+        <p>Offices, shops and rental units need work planned around the people using them. See <a href="/services/commercial-water-damage">commercial water damage</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE TULSA HOMEOWNERS USUALLY FIND MOLD -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Where Tulsa homeowners usually find mold</h2>
+    </div>
+    <div class="dry-list">
+      <div>
+        <h3>Mold under the kitchen or bathroom sink</h3>
+        <p>Check the supply lines, the drain trap and the cabinet floor. A swollen base or soft back panel means water got further than the spot you see. Empty the cabinet, take a photo and don't paint over it.</p>
+      </div>
+      <div>
+        <h3>Mold behind a shower wall</h3>
+        <p>Loose tile, soft drywall beside the tub or a stain in the next room can point to a leak inside the wall. Caulking over it traps the water. The leak has to be fixed and the wet material behind it checked.</p>
+      </div>
+      <div>
+        <h3>Mold in AC vents or the air handler</h3>
+        <p>Switch the system off so it doesn't push spores around. Dark spots on a vent cover may be surface dirt, or may be growth from further in. An HVAC technician may be needed for the unit and drain line.</p>
+      </div>
+      <div>
+        <h3>Mold after a water heater or washer leak</h3>
+        <p>The floor dries first. The wall, pad and cabinet base stay wet. See <a href="/appliance-leak-water-damage">appliance leak cleanup</a>.</p>
+      </div>
+      <div>
+        <h3>Mold found before buying or selling a house</h3>
+        <p>You are working against a closing date, so call as soon as the inspection report arrives. Send us the report and photos. Ask for a written scope, photos of the finished work and an independent clearance test that the other side can read.</p>
+      </div>
+      <div>
+        <h3>Emergency mold removal</h3>
+        <p>Call right away if mold follows sewage or floodwater, if a ceiling or wall is soft, or if someone at home is having trouble breathing. For breathing trouble, call a doctor or 911 first.</p>
+      </div>
+    </div>
+    <p>Not sure which one is yours? Call (918) 395-9320 and describe what you see.</p>
+  </div>
+</section>
+
+<!-- HOW THE JOB RUNS -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How the job runs</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>Find the water.</strong> Pipe, roof, appliance, humidity or ground water.</li>
+      <li><strong>Agree the scope.</strong> Which rooms, what comes out, what stays, in writing.</li>
+      <li><strong>Contain.</strong> Plastic barriers and filtered air keep dust and spores from travelling.</li>
+      <li><strong>Remove.</strong> Damaged porous material is bagged before it leaves.</li>
+      <li><strong>Clean.</strong> Surfaces that stay are HEPA vacuumed and cleaned.</li>
+      <li><strong>Dry.</strong> Readings are checked before anything is closed up.</li>
+      <li><strong>Walk through.</strong> You see the opened areas before repairs cover them.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- HOW DO YOU KNOW THE MOLD IS REALLY GONE? -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How do you know the mold is really gone?</h2>
+    </div>
+    <p>Don't rely on a fresh smell or fresh paint. Check these before you pay the final bill or close the wall.</p>
+    <ul class="check-list">
+      <li>No visible growth left in the work area</li>
+      <li>No musty odor once the area has dried</li>
+      <li>Moisture readings back to normal</li>
+      <li>The water source actually repaired</li>
+      <li>Photos of the cleaned cavity</li>
+      <li>A clearance test, if one was agreed</li>
+    </ul>
+    <p>Want proof from someone else? Hire an independent mold tester for the clearance check. A tester who didn't do the work has no reason to pass it.</p>
+  </div>
+</section>
+
+<!-- CLEAN IT YOURSELF, OR CALL? -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Clean it yourself, or call?</h2>
+    </div>
+    <p>You can often handle it when the patch is small, on a hard surface such as tile or glass, and you know where the moisture came from. Wear gloves and a mask, and open a window.</p>
+    <p>Call for help when it covers a large area, is inside drywall, carpet or insulation, came from sewage or floodwater, is in the AC system, or keeps returning. Also call if someone at home has asthma, allergies or a weak immune system, and speak with a doctor about health worries.</p>
+    <p>Please don't blow a fan across it, sand it, paint over it or pour bleach into a wall. Moving air spreads spores, and paint only hides the problem for a while.</p>
+  </div>
+</section>
+
+<!-- HOW TO AVOID A BAD MOLD COMPANY -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How to avoid a bad mold company</h2>
+    </div>
+    <ul class="check-list">
+      <li>Be careful with anyone who quotes a whole-house job without looking behind anything.</li>
+      <li>Fogging or spraying alone, with damaged material left in place, is not remediation.</li>
+      <li>Ask where the water is coming from. A company with no answer isn't finished looking.</li>
+      <li>Get the scope in writing: rooms, materials, containment and how success is checked.</li>
+      <li>Don't be rushed by scary talk about black mold.</li>
+    </ul>
+    <p>Put those same questions to us.</p>
+  </div>
+</section>
+
+<!-- WHY MOLD STARTS IN TULSA HOMES -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Why mold starts in Tulsa homes</h2>
+    </div>
+    <ul class="check-list">
+      <li>Sticky summers. Humid air meets cold ducts and AC lines, and condensation does the rest.</li>
+      <li>AC drain lines that clog, often in an attic or closet where nobody looks.</li>
+      <li>Spring storms that let water in around roofs and windows.</li>
+      <li>Pipes that split in a freeze and soak walls from the inside.</li>
+      <li>Older homes in Midtown, Brookside and Maple Ridge with crawl spaces or basements that hold damp.</li>
+      <li>Slab homes in South Tulsa and Broken Arrow where a hidden leak shows up first at the baseboard.</li>
+    </ul>
+    <h3>Mold remediation near you</h3>
+    <p>We take calls from across Tulsa and from Broken Arrow, Owasso, Jenks, Bixby, Sand Springs and Sapulpa.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Mold questions Tulsa homeowners ask</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Can black mold really be removed?</summary>
+        <p>Yes. Dark mold is dealt with the same way as other mold: contain it, take out what it has grown into, clean the rest and stop the water. Color alone doesn't tell you the species.</p>
+      </details>
+      <details open>
+        <summary>Do I need a mold test first?</summary>
+        <p>Not always. If you can see it, the money is often better spent finding the water. Testing helps when you smell it but can't find it, when health or a property sale is involved, or to check the work afterwards.</p>
+      </details>
+      <details open>
+        <summary>Why does the smell stay after cleaning?</summary>
+        <p>Usually something is still damp or still growing out of sight, inside a wall, under a floor or in ductwork. Report it. Don't cover it with fragrance.</p>
+      </details>
+      <details open>
+        <summary>How much does mold remediation cost in Tulsa?</summary>
+        <p>It depends on the size of the area, what the mold is growing in, how hard it is to reach and what has to be rebuilt. Ask for the scope in writing before you compare prices.</p>
+      </details>
+      <details open>
+        <summary>Can I stay home during the work?</summary>
+        <p>Often, if the area can be sealed off. Plan to stay elsewhere if the job is large, involves the AC system, or someone at home has breathing problems.</p>
+      </details>
+      <details open>
+        <summary>How long does it take?</summary>
+        <p>A small, contained area may take a day or two. Larger jobs take longer, especially when materials need time to dry.</p>
+      </details>
+      <details open>
+        <summary>Does homeowners insurance cover mold?</summary>
+        <p>It depends on your policy and what caused the water. Mold from a sudden leak may be treated differently from long-term dampness. Ask your insurer and photograph everything.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Found mold? Tell us where</h2>
+    <p>Say which room, what you see or smell and whether there has been a leak.</p>
+    <p>Call <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a> · <a href="/contact">Send photos</a></p>
+  </div>
+</section>
+
+</Base>

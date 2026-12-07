@@ -1,9 +1,7 @@
 node_modules/
+dist/
+.astro/
+qa/
 .next/
-out/
 qa-*/
-.env*
-.DS_Store
-tmp-chrome/
-__pycache__/
-*.pyc
+out/

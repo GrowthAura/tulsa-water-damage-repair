@@ -1,1 +1,14 @@
-{"dependencies":{"next":"14.2.35","react":"18.3.1","react-dom":"18.3.1"},"name":"tulsa-water-damage-repair","private":true,"scripts":{"build":"next build","dev":"next dev","export":"next build && node tools/post_export.js","vercel-build":"npm run export"},"version":"1.0.0"}
+{
+  "name": "tulsa-water-damage-repair-astro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.0.0"
+  }
+}

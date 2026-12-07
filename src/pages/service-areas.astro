@@ -1,0 +1,249 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = 'Service Areas | Water Damage Help Around Tulsa, OK';
+const description = 'Water damage in Tulsa or a nearby town? See where we take calls, from Jenks and Bixby to Sand Springs and Claremore. Call (918) 395-9320, 24/7.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/service-areas';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-service-areas.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-service-areas.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do you come outside Tulsa city limits?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, to the towns listed above. If you're on a rural road between them, call and give us the address." } },
+        { "@type": "Question", "name": "Do you handle businesses in these towns?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. See commercial water damage." } },
+        { "@type": "Question", "name": "How soon can someone get to me?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on where you are, the time and the weather. We'll give you an honest idea on the phone." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/service-areas" ogImage="/images/hero-service-areas.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Service Areas</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Water damage in Tulsa or a nearby town?</p>
+      <h1><span class="accent-serif">Water damage</span> service areas around Tulsa</h1>
+      <p class="hero-intro">Wet floors don't care which side of the county line you're on. We take water damage calls in Tulsa and the towns around it. Find yours below, or just call and tell us your cross streets.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>Calls answered 24/7</li>
+        <li>Homes and businesses</li>
+        <li>Photos and moisture readings for your claim</li>
+        <li>One number for every town</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-service-areas.webp" alt="A suburban Tulsa-area home with a front porch and a large tree in the yard" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- WHERE WE HANDLE WATER DAMAGE NEAR TULSA -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Where we handle water damage near Tulsa</h2>
+    </div>
+    <p>We take calls from Tulsa, Jenks, Bixby, Glenpool, Sand Springs, Sapulpa and the towns listed here. For <a href="/">Tulsa itself</a>, start at the home page.</p>
+    <h3>South and southwest of Tulsa</h3>
+    <ul class="check-list">
+      <li>Water damage restoration in Jenks</li>
+      <li>Water damage restoration in Bixby</li>
+      <li>Water damage restoration in Glenpool</li>
+      <li>Water damage restoration in Sapulpa</li>
+    </ul>
+    <h3>West</h3>
+    <ul class="check-list">
+      <li>Water damage restoration in Sand Springs</li>
+      <li>Water damage restoration in Mannford</li>
+    </ul>
+    <h3>North</h3>
+    <ul class="check-list">
+      <li>Water damage restoration in Collinsville</li>
+      <li>Water damage restoration in Skiatook</li>
+    </ul>
+    <h3>East and northeast</h3>
+    <ul class="check-list">
+      <li>Water damage restoration in Catoosa</li>
+      <li>Water damage restoration in Verdigris</li>
+      <li>Water damage restoration in Claremore</li>
+    </ul>
+    <h3>Southeast</h3>
+    <ul class="check-list">
+      <li>Water damage restoration in Coweta</li>
+      <li>Water damage restoration in Wagoner</li>
+    </ul>
+    <p>Also taking calls from: Broken Arrow and Owasso.</p>
+    <p>Don't see your town? Call and ask. We'll tell you straight whether we can get to you.</p>
+  </div>
+</section>
+
+<!-- WHAT WE HELP WITH IN EVERY AREA -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What we help with in every area</h2>
+    </div>
+    <ul class="check-list">
+      <li>Water coming in now: <a href="/services/emergency-water-damage-restoration">emergency water removal</a></li>
+      <li>Rising water: <a href="/services/flood-damage-restoration">flood damage</a> and <a href="/flooded-basement-cleanup">flooded basements</a></li>
+      <li>Leaks: <a href="/burst-pipe-water-damage">burst pipes</a>, <a href="/appliance-leak-water-damage">appliances</a> and <a href="/roof-leak-water-damage">roof leaks</a></li>
+      <li>Dirty water: <a href="/sewage-backup-cleanup">sewage backup cleanup</a></li>
+      <li>After the water: <a href="/services/mold-remediation">mold remediation</a></li>
+    </ul>
+    <p><a href="/services">See all services</a>.</p>
+  </div>
+</section>
+
+<!-- WHAT TO TELL US WHEN YOU CALL -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What to tell us when you call</h2>
+    </div>
+    <ol class="steps steps-stack">
+      <li>Your town and nearest cross streets.</li>
+      <li>Where the water is coming from, if you know.</li>
+      <li>Whether it has stopped.</li>
+      <li>Which rooms are wet.</li>
+      <li>Whether the power is on near the water.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Service area questions</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Do you come outside Tulsa city limits?</summary>
+        <p>Yes, to the towns listed above. If you're on a rural road between them, call and give us the address.</p>
+      </details>
+      <details open>
+        <summary>Do you handle businesses in these towns?</summary>
+        <p>Yes. See <a href="/services/commercial-water-damage">commercial water damage</a>.</p>
+      </details>
+      <details open>
+        <summary>How soon can someone get to me?</summary>
+        <p>It depends on where you are, the time and the weather. We'll give you an honest idea on the phone.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <p>Call <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a> or <a href="/contact">send photos</a>.</p>
+  </div>
+</section>
+
+</Base>

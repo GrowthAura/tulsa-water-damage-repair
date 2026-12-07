@@ -1,0 +1,374 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = 'Water Damage Inspection & Moisture Mapping in Tulsa, OK';
+const description = 'Stain, smell or a high water bill? Water damage inspection and moisture mapping in Tulsa, with photos and readings. Call (918) 395-9320.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/water-damage-inspection';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Water Damage Inspection", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-inspection.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Damage Inspection", "url": "https://www.tulsawaterdamagerepair.com/water-damage-inspection" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Water Damage Inspection",
+      "serviceType": "Water Damage Inspection",
+      "description": "Stain, smell or a high water bill? Water damage inspection and moisture mapping in Tulsa, with photos and readings.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Jenks" },
+        { "@type": "City", "name": "Bixby" }
+      ],
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-inspection.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-inspection.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do you check for water damage behind a wall?", "acceptedAnswer": { "@type": "Answer", "text": "We start with a thermal camera and a moisture meter. If the readings point inside the wall, a small opening may be needed to confirm it. We ask you first." } },
+        { "@type": "Question", "name": "Can a thermal camera find every leak?", "acceptedAnswer": { "@type": "Answer", "text": "No. It shows temperature differences. A meter reading is what confirms moisture." } },
+        { "@type": "Question", "name": "How much does a water damage inspection cost in Tulsa?", "acceptedAnswer": { "@type": "Answer", "text": "Call and tell us what you see. You will hear any inspection charge before we come out." } },
+        { "@type": "Question", "name": "Is this the same as a mold test?", "acceptedAnswer": { "@type": "Answer", "text": "No. We find moisture and visible signs of growth. Identifying mold types takes lab sampling by a mold tester." } },
+        { "@type": "Question", "name": "Should I get an inspection before buying a house?", "acceptedAnswer": { "@type": "Answer", "text": "If you see stains, fresh patches or smell mustiness, yes. A general home inspection covers the whole house. Ours goes after the moisture." } },
+        { "@type": "Question", "name": "The leak is fixed. Do I still need a check?", "acceptedAnswer": { "@type": "Answer", "text": "Fixing the pipe stops new water. It does not dry what already got wet." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/water-damage-inspection" ogImage="/images/hero-inspection.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Water Damage Inspection</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Stain, smell or a high water bill?</p>
+      <h1>Water Damage <span class="accent-serif">Inspection</span> in Tulsa, OK</h1>
+      <p class="hero-intro">A brown ring on the ceiling. A smell nobody can place. A floor that was flat last month. Before you cut a wall or sign anything, find out where the water is, how far it spread and whether it is still coming. We check, map it and show you.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+        <span class="btn-sep">or</span>
+        <a class="btn btn-ghost" href="sms:+19183959320">Text us a photo of the spot</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>Readings you can see. We show you the numbers, spot by spot.</li>
+        <li>Source before repair. Paint over an active leak and the stain returns.</li>
+        <li>Photos and a room map. Something to hand your insurer, landlord or seller.</li>
+        <li>"It is dry" is an answer too. If you do not need work, we tell you.</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-inspection.webp" alt="A ceiling with large brown water stains and a ceiling fan" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- MOISTURE MAPPING -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Looking for a moisture mapping company near you in Tulsa?</h2>
+    </div>
+    <p>A water damage inspection finds wet materials you cannot see and records how far the water travelled. Moisture mapping is that record: each room, the wet spots, the readings and photos. You need one when there is a stain, smell or leak and nobody can say how far it goes.</p>
+  </div>
+</section>
+
+<!-- WHO CALLS US FOR AN INSPECTION -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Who calls us for an inspection</h2>
+    </div>
+    <div class="dry-list">
+      <div>
+        <h3>Homeowners with a mystery stain or smell</h3>
+        <p>You can see a symptom but not the cause.</p>
+      </div>
+      <div>
+        <h3>Home buyers</h3>
+        <p>Fresh paint on one ceiling, a musty closet, a soft spot by the tub. Check it before your inspection deadline passes.</p>
+      </div>
+      <div>
+        <h3>Sellers</h3>
+        <p>Had a leak last year? A current set of readings helps you answer the buyer's questions honestly.</p>
+      </div>
+      <div>
+        <h3>Landlords and renters</h3>
+        <p>A dated record of what is wet, and where, keeps the conversation about facts.</p>
+      </div>
+      <div>
+        <h3>After someone else dried it</h3>
+        <p>Want a second look before the walls are closed or painted? We take fresh readings.</p>
+      </div>
+      <div>
+        <h3>Businesses</h3>
+        <p>Check ceilings, walls and floors after a leak without guessing which areas to close. See <a href="/services/commercial-water-damage">commercial water damage</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE INSPECT -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How we inspect for water damage</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>Listen first.</strong> When you noticed it, what is above or beside it, what has changed.</li>
+      <li><strong>Look.</strong> Stains, swelling, lifted flooring, soft drywall, the attic and under the house where we can get in safely.</li>
+      <li><strong>Scan.</strong> A thermal camera shows cooler or odd patches worth checking. It does not see water by itself.</li>
+      <li><strong>Measure.</strong> A moisture meter confirms what is actually wet and compares it with a dry area of your home.</li>
+      <li><strong>Map and explain.</strong> Wet areas, likely source and next step, in plain words.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- WHAT YOU WALK AWAY WITH (table) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What you walk away with</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>In your inspection record</th><th>What you can use it for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Room by room sketch of wet areas</td><td>Know what is affected and what is not</td></tr>
+          <tr><td>Moisture readings with locations</td><td>Compare later to see if it dried</td></tr>
+          <tr><td>Dated photos</td><td>Insurance, landlord or sale paperwork</td></tr>
+          <tr><td>Likely water source</td><td>Know whether to call a plumber or roofer</td></tr>
+          <tr><td>Recommended next step</td><td>Dry, repair, test for mold or leave it alone</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CHECK THESE YOURSELF -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Check these yourself before you call</h2>
+    </div>
+    <ul class="check-list">
+      <li>Water meter test. Turn off every tap and appliance that uses water, then watch your meter. If it keeps moving, water is going somewhere.</li>
+      <li>Ceiling stain. Trace its edge lightly with pencil and write the date. If it grows past the line, it is active.</li>
+      <li>Toilets. Put a few drops of food coloring in the tank and wait without flushing. Color in the bowl means it is leaking.</li>
+      <li>Under sinks and behind the fridge. Look for swelling, rust and white crust.</li>
+      <li>After rain. Note whether the spot changes only when it storms.</li>
+    </ul>
+    <p>Do not touch a wet outlet, and stay out from under a sagging ceiling.</p>
+  </div>
+</section>
+
+<!-- WHO SHOULD YOU CALL (table) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Who should you call?</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>What you need</th><th>Who does it</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Find what is wet and how far it spread</td><td>Water damage inspection</td></tr>
+          <tr><td>Fix a leaking pipe or fixture</td><td>Plumber</td></tr>
+          <tr><td>Stop water coming through the roof</td><td>Roofer</td></tr>
+          <tr><td>Know what type of mold is in the air</td><td>Independent mold tester</td></tr>
+          <tr><td>Check the whole house before buying</td><td>General home inspector</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Not sure which one you need? Call and describe it. We will point you the right way.</p>
+  </div>
+</section>
+
+<!-- COMMON FINDS -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Common finds, and where to go next</h2>
+    </div>
+    <ul class="check-list">
+      <li>Water from a supply line: <a href="/burst-pipe-water-damage">burst pipe water damage</a></li>
+      <li>Washer, water heater or AC drain: <a href="/appliance-leak-water-damage">appliance leak damage</a></li>
+      <li>Ceiling stain after a storm: <a href="/roof-leak-water-damage">roof leak water damage</a></li>
+      <li>Damp under the house: <a href="/crawl-space-mold-removal">crawl space mold removal</a></li>
+      <li>Cupped wood boards: <a href="/hardwood-floor-drying">hardwood floor drying</a></li>
+      <li>Wet materials that can be saved: <a href="/drying-dehumidification">drying and dehumidification</a></li>
+      <li>Growth you can see: <a href="/services/mold-remediation">mold remediation</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- INSPECTIONS ACROSS TULSA -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Water damage inspections across Tulsa and nearby towns</h2>
+    </div>
+    <p>We check older Midtown and Brookside homes with crawl spaces, slab houses in south Tulsa, and homes in <a href="/service-areas/jenks-ok">Jenks</a>, <a href="/service-areas/bixby-ok">Bixby</a>, Glenpool, Sand Springs, Sapulpa and the other towns we serve. If the water is coming from the street or a public line, call the City of Tulsa or your town's water department as well.</p>
+  </div>
+</section>
+
+<!-- INSURANCE -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Inspection and your insurance claim</h2>
+    </div>
+    <p>Your insurer decides what is covered. What helps you is a clear, dated record taken early: where the water came from, what it reached and what it looked like before anyone changed it. Call your insurer promptly and keep every receipt.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Water damage inspection FAQs</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>How do you check for water damage behind a wall?</summary>
+        <p>We start with a thermal camera and a moisture meter. If the readings point inside the wall, a small opening may be needed to confirm it. We ask you first.</p>
+      </details>
+      <details open>
+        <summary>Can a thermal camera find every leak?</summary>
+        <p>No. It shows temperature differences. A meter reading is what confirms moisture.</p>
+      </details>
+      <details open>
+        <summary>How much does a water damage inspection cost in Tulsa?</summary>
+        <p>Call and tell us what you see. You will hear any inspection charge before we come out.</p>
+      </details>
+      <details open>
+        <summary>Is this the same as a mold test?</summary>
+        <p>No. We find moisture and visible signs of growth. Identifying mold types takes lab sampling by a mold tester.</p>
+      </details>
+      <details open>
+        <summary>Should I get an inspection before buying a house?</summary>
+        <p>If you see stains, fresh patches or smell mustiness, yes. A general home inspection covers the whole house. Ours goes after the moisture.</p>
+      </details>
+      <details open>
+        <summary>The leak is fixed. Do I still need a check?</summary>
+        <p>Fixing the pipe stops new water. It does not dry what already got wet.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Find out what is really behind that stain</h2>
+    <p>Call <a href="tel:+19183959320">(918) 395-9320</a> or send us <a href="/contact">the details</a>. Water running right now? Call at any hour.</p>
+    <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+  </div>
+</section>
+
+</Base>

@@ -1,0 +1,385 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Flood Damage Restoration & Repair Tulsa, OK | 24/7';
+const description = 'Flood water in your Tulsa home? Pump-out, cleanup, drying and flood repair from one company. Call 24/7 before you touch the soaked stuff.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.tulsawaterdamagerepair.com/services" },
+        { "@type": "ListItem", "position": 3, "name": "Flood Damage Restoration", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-flood.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Flood Damage Restoration",
+      "serviceType": "Flood Damage Restoration",
+      "description": "Flood water in your Tulsa home? Pump-out, cleanup, drying and flood repair from one company.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Jenks" },
+        { "@type": "City", "name": "Bixby" },
+        { "@type": "City", "name": "Sand Springs" },
+        { "@type": "City", "name": "Catoosa" }
+      ],
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-flood.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-flood.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Can a flooded house be repaired?", "acceptedAnswer": { "@type": "Answer", "text": "Usually, yes. What matters is how deep the water was, how long it stayed and how quickly drying starts." } },
+        { "@type": "Question", "name": "Should I wait for the adjuster before cleaning up?", "acceptedAnswer": { "@type": "Answer", "text": "Call your insurer first and ask. In general, stopping further damage is sensible, as long as you photograph everything before it moves." } },
+        { "@type": "Question", "name": "How soon should flood water come out?", "acceptedAnswer": { "@type": "Answer", "text": "As soon as it's safe to go in. Every hour it sits, it climbs further into walls and furniture." } },
+        { "@type": "Question", "name": "Can I clean up flood water myself?", "acceptedAnswer": { "@type": "Answer", "text": "We'd advise against it beyond very small areas. The water may carry sewage or chemicals, and wet wiring is a real risk." } },
+        { "@type": "Question", "name": "Will my floors need replacing?", "acceptedAnswer": { "@type": "Answer", "text": "Carpet and pad usually do. Tile often stays. Wood depends on how long it sat." } },
+        { "@type": "Question", "name": "How do I start the flood restoration process?", "acceptedAnswer": { "@type": "Answer", "text": "Call and tell us where the water came from, how high it got and whether the power is on. Send photos if you can. That's enough to begin." } },
+        { "@type": "Question", "name": "When can we move back into the house?", "acceptedAnswer": { "@type": "Answer", "text": "When the hazards are gone, the structure reads dry and the rooms you need are usable. After a small flood some families stay in part of the home. After a deep one, plan to be elsewhere for a while." } },
+        { "@type": "Question", "name": "What does flood damage repair cost?", "acceptedAnswer": { "@type": "Answer", "text": "No honest company can price it without seeing it. Depth, how long the water stayed, the materials in your home and how much must be rebuilt decide it." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/services/flood-damage-restoration" ogImage="/images/hero-flood.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Flood Damage Restoration</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Flood water in your Tulsa home?</p>
+      <h1><span class="accent-serif">Flood</span> Damage Restoration and Repair in Tulsa, OK</h1>
+      <p class="hero-intro">The water came in from outside, left a brown line on the wall, and now the whole house smells like a creek bed. Call <a href="tel:+19183959320">(918) 395-9320</a>, day or night. We pump it out, strip what it ruined, clean, dry and rebuild. Don't start hauling carpet yet.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call 24/7:</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+        <a class="btn btn-ghost" href="sms:+19183959320">Text us photos of the water line</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>Safety first. We check the hazards before the mess.</li>
+        <li>Photos before removal. Your claim needs proof of what was there.</li>
+        <li>Dried, then closed up. No new drywall over wet framing.</li>
+        <li>Cleanup to rebuild. You don't have to find a second crew.</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-flood.webp" alt="Flood water covering a residential street in Tulsa, houses and a street lamp standing in the water" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Flood repair company near you in Tulsa: what we do</h2>
+    </div>
+    <p>Tulsa Water Damage Repair handles flood damage restoration for homes and businesses in Tulsa, OK. That means removing flood water and mud, taking out materials that can't be cleaned, disinfecting, drying the structure and repairing the rooms. If your water came from a pipe or appliance, our <a href="/">water damage restoration in Tulsa</a> page is the better place to start.</p>
+  </div>
+</section>
+
+<!-- BEFORE YOU STEP BACK INSIDE -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Before you step back inside</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>Ask about the power.</strong> If water reached outlets or the panel, stay out until it's confirmed off.</li>
+      <li><strong>Smell for gas.</strong> If you smell it, leave and call your gas company from outside.</li>
+      <li><strong>Treat the water as dirty.</strong> Boots and gloves, no kids, no pets.</li>
+      <li><strong>Don't use a household vacuum.</strong> It isn't made for water and can shock you.</li>
+      <li><strong>Photograph the water line.</strong> On walls, cabinets and furniture, before it fades or gets wiped.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- CLEANUP, STEP BY STEP (split: steps + photo) -->
+<section class="section reveal">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2>How flood damage cleanup goes, step by step</h2>
+        <ol class="steps steps-stack">
+          <li><strong>Walk-through.</strong> We find out how high the water got and what's unsafe.</li>
+          <li><strong>Pump-out.</strong> Standing water goes first.</li>
+          <li><strong>Muck-out.</strong> Mud, debris, soaked pad and ruined materials leave the house.</li>
+          <li><strong>Clean and disinfect.</strong> Hard surfaces and framing get scrubbed and treated.</li>
+          <li><strong>Dry.</strong> Air movers and dehumidifiers run until the meter agrees.</li>
+          <li><strong>Repair.</strong> Drywall, insulation, flooring, trim and paint.</li>
+        </ol>
+        <p>The order matters. Rebuilding before the framing is dry traps the problem inside the wall.</p>
+      </div>
+      <div>
+        <img src="/images/flood-bathroom.webp" alt="Dirty flood water covering a bathroom floor, with a water line on the wall" width="1120" height="630" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEEP IT, CLEAN IT OR LET IT GO (table) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Keep it, clean it or let it go</h2>
+    </div>
+    <p>Flood water is harder on a house than a leak. Here is how we usually call it.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Item</th><th>Usual call</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Carpet and pad</td><td>Let it go</td><td>They soak up whatever the water carried</td></tr>
+          <tr><td>Drywall below the water line</td><td>Cut out</td><td>It wicks water upward and holds it</td></tr>
+          <tr><td>Wet insulation</td><td>Let it go</td><td>It slumps and stays damp</td></tr>
+          <tr><td>Solid wood furniture</td><td>Often cleanable</td><td>Depends on swelling and joints</td></tr>
+          <tr><td>Mattresses and soft sofas</td><td>Let them go</td><td>Hard to clean all the way through</td></tr>
+          <tr><td>Tile floor</td><td>Often stays</td><td>We check what's under it</td></tr>
+          <tr><td>Photos and papers</td><td>Set aside</td><td>Some can be dried, so don't bin them yet</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT KIND OF FLOODING -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What kind of flooding do you have?</h2>
+    </div>
+    <ul class="check-list">
+      <li>Only the lowest room. See <a href="/flooded-basement-cleanup">flooded basement cleanup</a>.</li>
+      <li>It came up through a drain or toilet. That is a <a href="/sewage-backup-cleanup">sewage backup cleanup</a> job.</li>
+      <li>Rain came through the roof or a broken window. Look at <a href="/services/storm-damage-repair">storm damage repair</a>.</li>
+      <li>A shop, office or rental flooded. We handle <a href="/services/commercial-water-damage">commercial water damage</a> around your hours.</li>
+      <li>The water is gone but you're unsure what's wet. Book a <a href="/water-damage-inspection">water damage inspection</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- THE PART PEOPLE MISS -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>The part people miss after a flood</h2>
+    </div>
+    <p>The floor looks fine and the fans have been on. Behind the baseboard, it can still be wet. That's where the smell comes from a few weeks later. Our <a href="/services/water-mitigation">water mitigation</a> and <a href="/drying-dehumidification">structural drying</a> are checked by readings, not by touch. If spots or a musty smell have already shown up, you need <a href="/services/mold-remediation">mold remediation</a> too. Wood floors get their own plan through <a href="/hardwood-floor-drying">hardwood floor drying</a>.</p>
+  </div>
+</section>
+
+<!-- SIGNS A CLEANUP WASN'T FINISHED -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Signs a flood cleanup wasn't finished</h2>
+    </div>
+    <p>Maybe you've already had it pumped out, or a neighbor helped you with fans. Look for these:</p>
+    <ul class="check-list">
+      <li>A smell that comes back every time the house is closed up.</li>
+      <li>Baseboards pulling away or swelling.</li>
+      <li>Paint that bubbles or peels low on the wall.</li>
+      <li>Floorboards that lift, cup or squeak where they didn't before.</li>
+      <li>New spots behind furniture or inside closets.</li>
+    </ul>
+    <p>Seeing even one? Have it checked before you paint over it.</p>
+  </div>
+</section>
+
+<!-- WHAT HAPPENS TO YOUR THINGS -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What happens to your things</h2>
+    </div>
+    <p>The house can be rebuilt. The box of photos can't. Tell us what matters most and we'll look for it first. We separate what's dry, what can be cleaned and what has to go, and nothing goes in the trash without being photographed. Medicine, food and baby items that touched flood water should be thrown out.</p>
+  </div>
+</section>
+
+<!-- HOW LONG -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>How long does flood damage repair take?</h2>
+    </div>
+    <p>It happens in three stages, and each one has to finish before the next.</p>
+    <ol class="steps">
+      <li><strong>Water and debris out.</strong> Usually the fastest part.</li>
+      <li><strong>Cleaning and drying.</strong> Often several days, longer for wood and thick walls.</li>
+      <li><strong>Rebuilding.</strong> Depends on how much was removed and which materials you choose.</li>
+    </ol>
+    <p>We give you our best estimate of time after seeing it, and tell you when it changes.</p>
+  </div>
+</section>
+
+<!-- RIVER TOWNS -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Flood cleanup in Tulsa and the river towns</h2>
+    </div>
+    <p>In Tulsa we hear from people near Mingo, Joe, Haikey and Fred Creek, from streets close to the Arkansas River, and from anyone whose drive turned into a stream during a hard spring storm. We also cover <a href="/service-areas/jenks-ok">Jenks</a>, <a href="/service-areas/bixby-ok">Bixby</a>, <a href="/service-areas/sand-springs-ok">Sand Springs</a>, <a href="/service-areas/catoosa-ok">Catoosa</a> and the rest of our service areas.</p>
+  </div>
+</section>
+
+<!-- INSURANCE -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Flood damage and your insurance</h2>
+    </div>
+    <p>Water that rises from outside is usually handled by flood insurance, which is often separate from a homeowners policy. Check which one you have before assuming. Call your insurer early, keep a list of what was damaged, and hold samples of flooring until the adjuster has seen them. We provide photos, readings and a written scope.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Flood repair questions</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Can a flooded house be repaired?</summary>
+        <p>Usually, yes. What matters is how deep the water was, how long it stayed and how quickly drying starts.</p>
+      </details>
+      <details open>
+        <summary>Should I wait for the adjuster before cleaning up?</summary>
+        <p>Call your insurer first and ask. In general, stopping further damage is sensible, as long as you photograph everything before it moves.</p>
+      </details>
+      <details open>
+        <summary>How soon should flood water come out?</summary>
+        <p>As soon as it's safe to go in. Every hour it sits, it climbs further into walls and furniture.</p>
+      </details>
+      <details open>
+        <summary>Can I clean up flood water myself?</summary>
+        <p>We'd advise against it beyond very small areas. The water may carry sewage or chemicals, and wet wiring is a real risk.</p>
+      </details>
+      <details open>
+        <summary>Will my floors need replacing?</summary>
+        <p>Carpet and pad usually do. Tile often stays. Wood depends on how long it sat.</p>
+      </details>
+      <details open>
+        <summary>How do I start the flood restoration process?</summary>
+        <p>Call and tell us where the water came from, how high it got and whether the power is on. Send photos if you can. That's enough to begin.</p>
+      </details>
+      <details open>
+        <summary>When can we move back into the house?</summary>
+        <p>When the hazards are gone, the structure reads dry and the rooms you need are usable. After a small flood some families stay in part of the home. After a deep one, plan to be elsewhere for a while.</p>
+      </details>
+      <details open>
+        <summary>What does flood damage repair cost?</summary>
+        <p>No honest company can price it without seeing it. Depth, how long the water stayed, the materials in your home and how much must be rebuilt decide it.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>The water won't fix itself</h2>
+    <p>Call <a href="tel:+19183959320">(918) 395-9320</a> now, or send your address and photos through our <a href="/contact">contact page</a>.</p>
+    <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+  </div>
+</section>
+
+</Base>

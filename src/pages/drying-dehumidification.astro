@@ -1,0 +1,344 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = 'Drying & Dehumidification Services in Tulsa, OK';
+const description = 'Water gone but the house still feels damp? Structural drying with moisture checks in Tulsa. Call (918) 395-9320, 24/7.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/drying-dehumidification';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Drying and Dehumidification", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-drying.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Drying and Dehumidification",
+      "serviceType": "Drying and Dehumidification",
+      "description": "Water gone but the house still feels damp? Structural drying with moisture checks in Tulsa.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Glenpool" },
+        { "@type": "City", "name": "Sand Springs" }
+      ],
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-drying.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "primaryImageOfPage": "https://www.tulsawaterdamagerepair.com/images/hero-drying.webp",
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "How long does it take to dry a house after water damage?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on how much water there was, what it soaked into and how long it sat. We give you an expectation after the first readings and update it as the numbers move." } },
+        { "@type": "Question", "name": "Can I just rent a dehumidifier?", "acceptedAnswer": { "@type": "Answer", "text": "For a damp room with no soaked materials, it can help. It will not tell you whether the wall cavity or subfloor is still wet." } },
+        { "@type": "Question", "name": "Will drying stop mold?", "acceptedAnswer": { "@type": "Answer", "text": "Quick, complete drying lowers the risk a great deal. It does not remove mold that has already grown. That needs mold remediation." } },
+        { "@type": "Question", "name": "My carpet feels dry. Can the equipment go?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet if the pad or subfloor still reads wet. The surface dries first." } },
+        { "@type": "Question", "name": "Do you need to cut my walls?", "acceptedAnswer": { "@type": "Answer", "text": "Sometimes a small opening or removing a baseboard lets air reach a wet cavity. We explain why before we do it." } },
+        { "@type": "Question", "name": "Does insurance pay for drying?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on your policy and the cause of the water. Call your insurer early and keep photos and the drying record." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/drying-dehumidification" ogImage="/images/hero-drying.webp" schema={schema}>
+
+<!-- HERO (short, fixed 480px) -->
+<section class="hero hero-short">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Drying and Dehumidification</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Water gone but the house still feels damp?</p>
+      <h1><span class="accent-serif">Drying</span> and Dehumidification Services in Tulsa, OK</h1>
+      <p class="hero-intro">The floor looks dry. Your socks say otherwise. Water hides in pad, drywall and wood long after the puddle is gone. We find it, set the right equipment and keep checking until the readings, not guesswork, say your home is dry.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+        <span class="btn-sep">or</span>
+        <a class="btn btn-ghost" href="sms:+19183959320">Text us photos of the wet area</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>24/7 phone. Wet materials get worse while you wait.</li>
+        <li>Readings, not touch. A dry surface can cover a wet inside.</li>
+        <li>Save first. We only recommend tearing out what cannot be dried safely.</li>
+        <li>Plain updates. You know what is drying, what is not and what comes next.</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="/images/hero-drying.webp" alt="Blue air movers drying a wood floor in a shop, with tables and merchandise around them" width="1040" height="585" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- START HERE (prose + situation table) -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Need a water drying company near you in Tulsa? Start here</h2>
+    </div>
+    <p>Household fans can handle a small, clean spill on a hard floor that you caught right away. Call a drying company when water reached carpet pad, drywall, cabinets or the space under a floor, when it sat overnight or longer, or when it was not clean water. Fans only move air. A dehumidifier takes the moisture out of it, and wet materials need both, placed correctly.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Your situation</th><th>What to do</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Small clean spill on tile or vinyl, wiped up quickly</td><td>Dry it yourself and keep an eye on the edges</td></tr>
+          <tr><td>Wet carpet, soaked baseboards or swollen cabinets</td><td>Call. Water is likely underneath</td></tr>
+          <tr><td>Ceiling stain, sagging drywall or water inside a wall</td><td>Call, and stay out from under a sagging ceiling</td></tr>
+          <tr><td>Sewage or outside flood water</td><td>Do not run fans. Call and keep clear</td></tr>
+          <tr><td>A musty smell days after you thought it was dry</td><td>Call for a moisture check</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Safety first: do not plug anything in or walk through water near outlets, cords or appliances.</p>
+  </div>
+</section>
+
+<!-- WHAT CAN BE DRIED -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What can be dried, and what has to go</h2>
+    </div>
+    <div class="dry-list">
+      <div>
+        <h3>Carpet and pad</h3>
+        <p>Carpet wet with clean water and reached quickly can often be dried and kept. Pad frequently has to be replaced. Carpet soaked by sewage comes out.</p>
+      </div>
+      <div>
+        <h3>Drywall</h3>
+        <p>Lightly damp drywall may dry in place. Drywall that is soft, crumbling or sagging is removed, usually along the bottom of the wall or the damaged section.</p>
+      </div>
+      <div>
+        <h3>Insulation</h3>
+        <p>Wet batts and blown insulation hold water against the framing. Most of it comes out so the cavity can dry.</p>
+      </div>
+      <div>
+        <h3>Cabinets and vanities</h3>
+        <p>Solid wood often recovers. Swollen particleboard usually does not. We check behind and under, where water likes to stay.</p>
+      </div>
+      <div>
+        <h3>Subfloor and framing</h3>
+        <p>Wood can usually be dried, but it takes longer than it looks. Nothing should be closed over it until readings are where they should be.</p>
+      </div>
+      <div>
+        <h3>Hardwood floors</h3>
+        <p>Wood floors need their own method. Read about <a href="/hardwood-floor-drying">hardwood floor drying</a> before anyone sands or pulls up a board.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW STRUCTURAL DRYING WORKS (split: steps + photo) -->
+<section class="section reveal">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2>How our structural drying works</h2>
+        <ol class="steps steps-stack">
+          <li><strong>Find the water.</strong> Moisture meters trace where it travelled, often past the stain you can see. Need that on record first? Start with a <a href="/water-damage-inspection">water damage inspection</a>.</li>
+          <li><strong>Take out the bulk.</strong> Extraction comes before drying. Pulling water out is far quicker than evaporating it.</li>
+          <li><strong>Set the equipment.</strong> Air movers sweep wet surfaces and dehumidifiers pull the moisture from the air, sized to the rooms.</li>
+          <li><strong>Check and adjust.</strong> We come back, take readings in the same spots and move equipment as areas dry.</li>
+          <li><strong>Confirm and pick up.</strong> Equipment leaves when wet materials read like the dry ones in your home.</li>
+        </ol>
+        <p>Drying is one part of <a href="/services/water-mitigation">water mitigation</a>, the work that stops damage from spreading.</p>
+      </div>
+      <div>
+        <img src="/images/drying-air-scrubber.webp" alt="A blue air scrubber with a plastic containment sheet, running on a carpeted floor" width="1120" height="630" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUR DRYING RECORD (table) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Your drying record: what to ask for</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>On each visit</th><th>Why it matters to you</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Rooms and spots checked</td><td>Shows nothing was skipped</td></tr>
+          <tr><td>Moisture reading at each spot</td><td>Shows whether it is actually drying</td></tr>
+          <tr><td>A dry spot for comparison</td><td>Shows what "done" looks like in your house</td></tr>
+          <tr><td>Room temperature and humidity</td><td>Shows the equipment is doing its job</td></tr>
+          <tr><td>Equipment added or removed</td><td>Explains changes on your bill</td></tr>
+          <tr><td>Photos</td><td>Helps with your insurance claim</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Ask any company for this, including us.</p>
+  </div>
+</section>
+
+<!-- LIVING WITH DRYING EQUIPMENT -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Living with drying equipment</h2>
+    </div>
+    <ul class="check-list">
+      <li>Leave it running, including overnight. Switching it off stalls the drying.</li>
+      <li>Expect noise and some heat. Air movers are loud. Tell us about babies, night shifts or pets so we can plan.</li>
+      <li>Keep windows shut unless we say otherwise. Humid outside air works against the dehumidifier.</li>
+      <li>It uses electricity. Note your meter and the equipment dates, and ask your insurer whether that cost is covered.</li>
+      <li>Do not move units. Their position is part of the plan. If one is in your way, call.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- BUILDING DRYING SERVICES IN TULSA AND NEARBY TOWNS -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Building drying services in Tulsa and nearby towns</h2>
+    </div>
+    <p>We dry homes, rentals, offices and shops. Older Midtown houses with crawl spaces and slab homes in newer south Tulsa neighborhoods hide water in different places, so we check them differently. Water under the house? See <a href="/crawl-space-mold-removal">crawl space drying and mold removal</a>. Running a business? See <a href="/services/commercial-water-damage">commercial water damage</a>.</p>
+    <p>We also come out to <a href="/service-areas/glenpool-ok">Glenpool</a>, <a href="/service-areas/sand-springs-ok">Sand Springs</a>, Jenks, Bixby, Sapulpa and the other towns we serve.</p>
+  </div>
+</section>
+
+<!-- FAQ (always open) -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Drying and dehumidification FAQs</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>How long does it take to dry a house after water damage?</summary>
+        <p>It depends on how much water there was, what it soaked into and how long it sat. We give you an expectation after the first readings and update it as the numbers move.</p>
+      </details>
+      <details open>
+        <summary>Can I just rent a dehumidifier?</summary>
+        <p>For a damp room with no soaked materials, it can help. It will not tell you whether the wall cavity or subfloor is still wet.</p>
+      </details>
+      <details open>
+        <summary>Will drying stop mold?</summary>
+        <p>Quick, complete drying lowers the risk a great deal. It does not remove mold that has already grown. That needs <a href="/services/mold-remediation">mold remediation</a>.</p>
+      </details>
+      <details open>
+        <summary>My carpet feels dry. Can the equipment go?</summary>
+        <p>Not yet if the pad or subfloor still reads wet. The surface dries first.</p>
+      </details>
+      <details open>
+        <summary>Do you need to cut my walls?</summary>
+        <p>Sometimes a small opening or removing a baseboard lets air reach a wet cavity. We explain why before we do it.</p>
+      </details>
+      <details open>
+        <summary>Does insurance pay for drying?</summary>
+        <p>It depends on your policy and the cause of the water. Call your insurer early and keep photos and the drying record.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Still damp? Do not wait for the smell</h2>
+    <p>Call <a href="tel:+19183959320">(918) 395-9320</a>, 24 hours a day, or send us <a href="/contact">the details</a>. Water still coming in? Go to <a href="/services/emergency-water-damage-restoration">emergency water damage restoration</a>.</p>
+    <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+  </div>
+</section>
+
+</Base>

@@ -1,0 +1,354 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = 'Crawl Space Water Damage & Mold Removal in Tulsa, OK';
+const description = 'Musty floors or water under your Tulsa home? We remove the water, dry the crawl space and clean up mold. Call (918) 395-9320, 24/7.';
+const canonical = 'https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tulsawaterdamagerepair.com/#website",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "name": "Tulsa Water Damage Repair",
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://www.tulsawaterdamagerepair.com/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": canonical + "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tulsawaterdamagerepair.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Crawl Space Mold Removal", "item": canonical }
+      ]
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.tulsawaterdamagerepair.com/#business",
+      "name": "Tulsa Water Damage Repair",
+      "url": "https://www.tulsawaterdamagerepair.com/",
+      "telephone": "+1-918-395-9320",
+      "image": "https://www.tulsawaterdamagerepair.com/images/hero-home.webp",
+      "logo": { "@type": "ImageObject", "url": "https://www.tulsawaterdamagerepair.com/favicon-512x512.png" },
+      "description": "Water damage restoration, emergency water removal, cleanup, drying and house repair in Tulsa, OK.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10027 E 44th Pl",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74146",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 36.098823, "longitude": -95.865032 },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa",
+        "containedIn": { "@type": "State", "name": "Oklahoma" }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-918-395-9320",
+        "contactType": "customer service",
+        "areaServed": "US-OK",
+        "availableLanguage": "English"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=10027+E+44th+Pl,+Tulsa,+OK+74146",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water damage restoration services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Water Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/emergency-water-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Mitigation", "url": "https://www.tulsawaterdamagerepair.com/services/water-mitigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipe Water Damage", "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appliance Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/roof-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storm Damage Repair", "url": "https://www.tulsawaterdamagerepair.com/services/storm-damage-repair" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/flood-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flooded Basement Cleanup", "url": "https://www.tulsawaterdamagerepair.com/flooded-basement-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sewage Backup Cleanup", "url": "https://www.tulsawaterdamagerepair.com/sewage-backup-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardwood Floor Drying", "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold Remediation", "url": "https://www.tulsawaterdamagerepair.com/services/mold-remediation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Damage Restoration", "url": "https://www.tulsawaterdamagerepair.com/services/fire-damage-restoration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Water Damage", "url": "https://www.tulsawaterdamagerepair.com/services/commercial-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Water Damage", "url": "https://www.tulsawaterdamagerepair.com/ceiling-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab Leak Water Damage", "url": "https://www.tulsawaterdamagerepair.com/slab-leak-water-damage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Heater Leak Cleanup", "url": "https://www.tulsawaterdamagerepair.com/water-heater-leak-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Drain Line Overflow Cleanup", "url": "https://www.tulsawaterdamagerepair.com/ac-drain-line-overflow-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smoke and Soot Damage Cleanup", "url": "https://www.tulsawaterdamagerepair.com/smoke-soot-damage-cleanup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Mold Removal", "url": "https://www.tulsawaterdamagerepair.com/crawl-space-mold-removal" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drying and Dehumidification", "url": "https://www.tulsawaterdamagerepair.com/drying-dehumidification" } }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": canonical + "#service",
+      "name": "Crawl Space Mold Removal",
+      "serviceType": "Crawl Space Mold Removal",
+      "description": "Musty floors or water under your Tulsa home? We remove the water, dry the crawl space and clean up mold.",
+      "url": canonical,
+      "provider": { "@id": "https://www.tulsawaterdamagerepair.com/#business" },
+      "areaServed": [
+        { "@type": "City", "name": "Tulsa" },
+        { "@type": "City", "name": "Jenks" },
+        { "@type": "City", "name": "Bixby" }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": "https://www.tulsawaterdamagerepair.com/#website" },
+      "about": { "@id": canonical + "#service" },
+      "inLanguage": "en-US",
+      "breadcrumb": { "@id": canonical + "#breadcrumb" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": canonical + "#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do I really need full encapsulation?", "acceptedAnswer": { "@type": "Answer", "text": "Not always. Encapsulation seals the crawl space against ground and outside moisture. It does not fix a leaking pipe, and it should never go over wet or moldy wood. Fix the water, dry, clean, then decide about sealing with the readings in front of you." } },
+        { "@type": "Question", "name": "Can I just run a dehumidifier?", "acceptedAnswer": { "@type": "Answer", "text": "A dehumidifier helps with damp air. It cannot keep up with a leak, standing water or rain that keeps getting in." } },
+        { "@type": "Question", "name": "One company quoted far more than another. Why?", "acceptedAnswer": { "@type": "Answer", "text": "The quotes often cover different work. Ask each one: Where is the water coming from? What gets removed? How will you know the wood is dry? Is encapsulation or foundation work included?" } },
+        { "@type": "Question", "name": "How do I know the work was done?", "acceptedAnswer": { "@type": "Answer", "text": "Ask for photos from the same spots before and after, and the moisture readings. For proof from someone with no stake in the job, hire an independent mold tester." } },
+        { "@type": "Question", "name": "Is mold in a crawl space a problem if I never go down there?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Air moves from the crawl space up into the house, and damp wood keeps weakening whether or not anyone sees it." } },
+        { "@type": "Question", "name": "Can mold in the crawl space make the house smell?", "acceptedAnswer": { "@type": "Answer", "text": "It can. A musty smell near floor vents, closets or low cabinets is a common reason people check below." } },
+        { "@type": "Question", "name": "Is white fuzz on my floor joists mold?", "acceptedAnswer": { "@type": "Answer", "text": "It can be mold or mineral deposits. A photo helps, but a close look and a moisture reading tell you more." } },
+        { "@type": "Question", "name": "Can I clean crawl space mold myself?", "acceptedAnswer": { "@type": "Answer", "text": "A small surface patch in a dry space may be manageable with proper protection. Call for help if it covers several joists, keeps returning, involves sewage, or anyone at home has breathing problems." } },
+        { "@type": "Question", "name": "Can we stay in the house during the work?", "acceptedAnswer": { "@type": "Answer", "text": "Often yes, because the work is under the floor. Tell us if anyone has asthma or a weak immune system so we can plan around it." } },
+        { "@type": "Question", "name": "How long does it take to dry a crawl space?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on how much water there was, how long it sat and the weather. We check the wood and tell you when it is ready, not just when the surface looks dry." } },
+        { "@type": "Question", "name": "Do you handle crawl space mold remediation near me?", "acceptedAnswer": { "@type": "Answer", "text": "If you are in Tulsa or one of the nearby towns above, call and give us your address. We will tell you right away." } }
+      ]
+    }
+  ]
+};
+---
+
+<Base title={title} description={description} canonicalPath="/crawl-space-mold-removal" schema={schema}>
+
+<!-- HERO (short, no photo — no crawl-space photo exists in the verified set; slot honestly empty) -->
+<section class="hero hero-short hero-no-photo">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Crawl Space Mold Removal</span>
+      </nav>
+      <p class="eyebrow"><span class="dot"></span> Musty floors or water under your Tulsa home?</p>
+      <h1><span class="accent-serif">Crawl Space</span> Mold Removal in Tulsa, OK</h1>
+      <p class="hero-intro">That musty smell coming through your floor has a source, and it is usually right under your feet. We pull the water out, dry the wood, clean up the mold and show you photos of a place you would rather not crawl into. Call day or night.</p>
+      <div class="hero-actions">
+        <span class="call-label">Call</span>
+        <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+        <span class="btn-sep">or</span>
+        <a class="btn btn-ghost" href="sms:+19183959320">Text us a photo of what you see</a>
+      </div>
+      <ul class="hero-bullets">
+        <li>Answered 24/7. Water under a house does not wait for Monday.</li>
+        <li>Photos from under your floor. You see what we see before you decide anything.</li>
+        <li>The water source comes first. Cleaning mold over a wet crawl space only buys you time.</li>
+        <li>A written plan. What we will do, in plain words, before the work starts.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL CRAWL SPACE MOLD REMOVAL -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Local crawl space mold removal for Tulsa homes</h2>
+    </div>
+    <p>If you have mold or standing water in a crawl space in Tulsa, three things have to happen in this order: stop the water, dry the space, then remove the mold. Skip the first two and the mold comes back. We handle all three, from older pier and beam homes in Midtown and Brookside to houses near the river in <a href="/service-areas/jenks-ok">Jenks</a> and <a href="/service-areas/bixby-ok">Bixby</a>.</p>
+  </div>
+</section>
+
+<!-- SIGNS YOU NOTICE UPSTAIRS (table) -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Signs you notice upstairs, before you ever look below</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>What you notice</th><th>What it can mean</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>A musty, earthy smell that returns after cleaning</td><td>Damp soil, wood or insulation under the floor</td></tr>
+          <tr><td>Cupped or lifting wood floors</td><td>Moisture rising into the boards from below</td></tr>
+          <tr><td>A floor that feels soft or bouncy</td><td>Wood that has stayed wet too long. Have it checked soon</td></tr>
+          <tr><td>Cold, clammy floors or a sticky house</td><td>Humid air coming up from the crawl space</td></tr>
+          <tr><td>A water bill that jumped for no reason</td><td>A supply line may be leaking under the house</td></tr>
+          <tr><td>White fuzz or dark spots on the joists</td><td>Possible mold growth that needs a close look</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE THE WATER USUALLY COMES FROM -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Where the water usually comes from</h2>
+    </div>
+    <ul class="check-list">
+      <li>Heavy rain running toward the house instead of away from it</li>
+      <li>A plumbing leak from a supply line, drain or <a href="/burst-pipe-water-damage">burst pipe</a></li>
+      <li>An AC condensate line dripping under the floor all summer</li>
+      <li>A sewer line problem. If it smells like sewage, stay out and read about <a href="/sewage-backup-cleanup">sewage backup cleanup</a></li>
+      <li>Rising water after a storm, which calls for <a href="/services/flood-damage-restoration">flood damage restoration</a></li>
+      <li>Humid air condensing on cooler wood, with no leak at all</li>
+    </ul>
+  </div>
+</section>
+
+<!-- BEFORE YOU OPEN THE ACCESS DOOR -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Before you open the access door</h2>
+    </div>
+    <p>Do not crawl into standing water. Wires, extension cords, a furnace or a water heater can make it live. If you smell gas, leave the house and call your gas company from outside. Take a flashlight photo from the opening and let us go in.</p>
+  </div>
+</section>
+
+<!-- STEP BY STEP -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Crawl space water damage and mold remediation, step by step</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>We look under the house.</strong> Someone goes in, finds where the water is coming from, checks moisture in the wood and photographs it. A <a href="/water-damage-inspection">water damage inspection</a> is where every job starts.</li>
+      <li><strong>We get the water out.</strong> Standing water is pumped and extracted. A leaking line has to be shut off and repaired, or the work will not hold.</li>
+      <li><strong>We remove what cannot be saved.</strong> Soaked, sagging or moldy insulation comes down. Torn ground plastic and wet debris go out in sealed bags.</li>
+      <li><strong>We dry the wood and the space.</strong> Air movers and dehumidifiers run while we track moisture readings. See how <a href="/drying-dehumidification">structural drying</a> works.</li>
+      <li><strong>We clean the mold.</strong> The work area is separated from your living space, then joists and subfloor are cleaned and treated. Larger or widespread growth is handled as a full <a href="/services/mold-remediation">mold remediation</a> job.</li>
+      <li><strong>We close it back up.</strong> Once readings show the wood is dry, new insulation and ground cover can go in. You get before and after photos.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- WHAT WE WILL TELL YOU HONESTLY -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What we will tell you honestly</h2>
+    </div>
+    <ul class="check-list">
+      <li>Spraying bleach on joists is not remediation.</li>
+      <li>Fans pointed at visible mold can spread it around the house.</li>
+      <li>New insulation over damp wood traps the problem.</li>
+      <li>If you see rot or damage to a support, you may need a foundation or structural contractor as well. We will say so.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHAT HOMEOWNERS ASK BEFORE THEY HIRE ANYONE -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>What homeowners ask before they hire anyone</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Do I really need full encapsulation?</summary>
+        <p>Not always. Encapsulation seals the crawl space against ground and outside moisture. It does not fix a leaking pipe, and it should never go over wet or moldy wood. Fix the water, dry, clean, then decide about sealing with the readings in front of you.</p>
+      </details>
+      <details open>
+        <summary>Can I just run a dehumidifier?</summary>
+        <p>A dehumidifier helps with damp air. It cannot keep up with a leak, standing water or rain that keeps getting in.</p>
+      </details>
+      <details open>
+        <summary>One company quoted far more than another. Why?</summary>
+        <p>The quotes often cover different work. Ask each one: Where is the water coming from? What gets removed? How will you know the wood is dry? Is encapsulation or foundation work included?</p>
+      </details>
+      <details open>
+        <summary>How do I know the work was done?</summary>
+        <p>Ask for photos from the same spots before and after, and the moisture readings. For proof from someone with no stake in the job, hire an independent mold tester.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CRAWL SPACE HELP IN TULSA AND NEARBY TOWNS -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Crawl space help in Tulsa and nearby towns</h2>
+    </div>
+    <p>We come out across Tulsa and to Jenks, Bixby, Glenpool, Sand Springs, Sapulpa, Claremore, Coweta, Catoosa, Collinsville and Skiatook. See all our service areas.</p>
+  </div>
+</section>
+
+<!-- WILL INSURANCE COVER -->
+<section class="section reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Will insurance cover crawl space water damage?</h2>
+    </div>
+    <p>It depends on your policy and on what caused the water. A sudden pipe break is often treated differently from a slow leak or ground water, and flood water usually needs separate flood coverage. Call your insurer early, take photos and keep your receipts. We document what we find so you have it for the claim.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-band reveal">
+  <div class="container narrow">
+    <div class="section-head">
+      <h2>Crawl space mold removal FAQs</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>Is mold in a crawl space a problem if I never go down there?</summary>
+        <p>Yes. Air moves from the crawl space up into the house, and damp wood keeps weakening whether or not anyone sees it.</p>
+      </details>
+      <details open>
+        <summary>Can mold in the crawl space make the house smell?</summary>
+        <p>It can. A musty smell near floor vents, closets or low cabinets is a common reason people check below.</p>
+      </details>
+      <details open>
+        <summary>Is white fuzz on my floor joists mold?</summary>
+        <p>It can be mold or mineral deposits. A photo helps, but a close look and a moisture reading tell you more.</p>
+      </details>
+      <details open>
+        <summary>Can I clean crawl space mold myself?</summary>
+        <p>A small surface patch in a dry space may be manageable with proper protection. Call for help if it covers several joists, keeps returning, involves sewage, or anyone at home has breathing problems.</p>
+      </details>
+      <details open>
+        <summary>Can we stay in the house during the work?</summary>
+        <p>Often yes, because the work is under the floor. Tell us if anyone has asthma or a weak immune system so we can plan around it.</p>
+      </details>
+      <details open>
+        <summary>How long does it take to dry a crawl space?</summary>
+        <p>It depends on how much water there was, how long it sat and the weather. We check the wood and tell you when it is ready, not just when the surface looks dry.</p>
+      </details>
+      <details open>
+        <summary>Do you handle crawl space mold remediation near me?</summary>
+        <p>If you are in Tulsa or one of the nearby towns above, call and give us your address. We will tell you right away.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta reveal">
+  <div class="container narrow">
+    <h2>Something wet or musty under your floor?</h2>
+    <p>You do not have to go down there. Call <a href="tel:+19183959320">(918) 395-9320</a>, 24 hours a day, or send us <a href="/contact">the details</a>.</p>
+    <a class="btn btn-mint" href="tel:+19183959320">(918) 395-9320</a>
+  </div>
+</section>
+
+</Base>
