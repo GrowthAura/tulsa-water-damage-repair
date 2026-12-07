@@ -1,1 +1,63 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","redirects":[{"destination":"/ac-drain-line-overflow-cleanup","permanent":true,"source":"/services/ac-drain-line-overflow-cleanup"},{"destination":"/appliance-leak-water-damage","permanent":true,"source":"/services/appliance-leak-water-damage"},{"destination":"/burst-pipe-water-damage","permanent":true,"source":"/services/burst-pipe-water-damage"},{"destination":"/ceiling-water-damage","permanent":true,"source":"/services/ceiling-water-damage"},{"destination":"/flooded-basement-cleanup","permanent":true,"source":"/services/flooded-basement-cleanup"},{"destination":"/hardwood-floor-drying","permanent":true,"source":"/services/hardwood-floor-drying"},{"destination":"/roof-leak-water-damage","permanent":true,"source":"/services/roof-leak-water-damage"},{"destination":"/sewage-backup-cleanup","permanent":true,"source":"/services/sewage-backup-cleanup"},{"destination":"/slab-leak-water-damage","permanent":true,"source":"/services/slab-leak-water-damage"},{"destination":"/smoke-soot-damage-cleanup","permanent":true,"source":"/services/smoke-soot-damage-cleanup"},{"destination":"/water-heater-leak-cleanup","permanent":true,"source":"/services/water-heater-leak-cleanup"}]}
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "destination": "/ac-drain-line-overflow-cleanup",
+      "permanent": true,
+      "source": "/services/ac-drain-line-overflow-cleanup"
+    },
+    {
+      "destination": "/appliance-leak-water-damage",
+      "permanent": true,
+      "source": "/services/appliance-leak-water-damage"
+    },
+    {
+      "destination": "/burst-pipe-water-damage",
+      "permanent": true,
+      "source": "/services/burst-pipe-water-damage"
+    },
+    {
+      "destination": "/ceiling-water-damage",
+      "permanent": true,
+      "source": "/services/ceiling-water-damage"
+    },
+    {
+      "destination": "/flooded-basement-cleanup",
+      "permanent": true,
+      "source": "/services/flooded-basement-cleanup"
+    },
+    {
+      "destination": "/hardwood-floor-drying",
+      "permanent": true,
+      "source": "/services/hardwood-floor-drying"
+    },
+    {
+      "destination": "/roof-leak-water-damage",
+      "permanent": true,
+      "source": "/services/roof-leak-water-damage"
+    },
+    {
+      "destination": "/sewage-backup-cleanup",
+      "permanent": true,
+      "source": "/services/sewage-backup-cleanup"
+    },
+    {
+      "destination": "/slab-leak-water-damage",
+      "permanent": true,
+      "source": "/services/slab-leak-water-damage"
+    },
+    {
+      "destination": "/smoke-soot-damage-cleanup",
+      "permanent": true,
+      "source": "/services/smoke-soot-damage-cleanup"
+    },
+    {
+      "destination": "/water-heater-leak-cleanup",
+      "permanent": true,
+      "source": "/services/water-heater-leak-cleanup"
+    }
+  ],
+  "framework": "astro",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}
