@@ -1,8 +1,10 @@
 ---
 // Footer — Everett style: dark green-black, 4 columns (brand, services,
 // service areas, emergency). Services use the URL plan (7 indexed keep
-// /services/, 3 unindexed use new direct hrefs). Areas: 16 (12 suburbs +
-// 4 directional Tulsa areas, per the Nov 2026 order). Resources: all 10.
+// /services/, 3 unindexed use new direct hrefs).
+// 2026-12-07: the individual area links and the Resources column were
+// removed for now — those pages do not exist yet. The Service Areas column
+// keeps only the "View all areas" link to the hub (which exists).
 // No social links (no profiles exist). No map image (Everett-clean footer).
 const PHONE = '(918) 395-9320';
 const PHONE_HREF = 'tel:+19183959320';
@@ -20,37 +22,9 @@ const FOOTER_SERVICES = [
   ['Commercial Water Damage', '/services/commercial-water-damage'],
 ];
 
-const FOOTER_AREAS = [
-  ['Broken Arrow', '/service-areas/broken-arrow-ok'],
-  ['Owasso', '/service-areas/owasso-ok'],
-  ['Bixby', '/service-areas/bixby-ok'],
-  ['Jenks', '/service-areas/jenks-ok'],
-  ['Sand Springs', '/service-areas/sand-springs-ok'],
-  ['Glenpool', '/service-areas/glenpool-ok'],
-  ['Claremore', '/service-areas/claremore-ok'],
-  ['Catoosa', '/service-areas/catoosa-ok'],
-  ['Collinsville', '/service-areas/collinsville-ok'],
-  ['Skiatook', '/service-areas/skiatook-ok'],
-  ['Coweta', '/service-areas/coweta-ok'],
-  ['Sapulpa', '/service-areas/sapulpa-ok'],
-  ['South Tulsa', '/service-areas/south-tulsa'],
-  ['West Tulsa', '/service-areas/west-tulsa'],
-  ['North Tulsa', '/service-areas/north-tulsa'],
-  ['East Tulsa', '/service-areas/east-tulsa'],
-];
 
-const RESOURCE_LINKS = [
-  ['Water Damage Restoration Cost in Tulsa', '/resources/water-damage-restoration-cost-tulsa'],
-  ['Mold After Water Damage', '/resources/mold-after-water-damage-tulsa'],
-  ['How to File an Insurance Claim', '/resources/how-to-file-water-damage-insurance-claim-tulsa'],
-  ['First 24 Hours After Water Damage', '/resources/first-24-hours-after-water-damage'],
-  ['Oklahoma Insurance Guide', '/resources/oklahoma-water-damage-insurance-guide'],
-  ['How Long Does Water Damage Take to Dry', '/resources/how-long-does-water-damage-take-to-dry'],
-  ['How to Prevent Frozen Pipes', '/resources/how-to-prevent-frozen-pipes-tulsa'],
-  ['Water Damage vs. Flood Damage Insurance', '/resources/water-damage-vs-flood-damage-insurance-oklahoma'],
-  ['Water Damage Categories and Classes', '/resources/water-damage-categories-and-classes-explained'],
-  ['Signs of Hidden Water Damage', '/resources/signs-of-hidden-water-damage'],
-];
+
+
 
 const YEAR = new Date().getFullYear();
 ---
@@ -91,9 +65,6 @@ const YEAR = new Date().getFullYear();
       <div>
         <h3>Service Areas</h3>
         <ul>
-          {FOOTER_AREAS.map(([name, href]) => (
-            <li><a href={href}>{name}</a></li>
-          ))}
           <li><a class="footer-more" href="/service-areas">View all areas</a></li>
         </ul>
       </div>
@@ -105,25 +76,18 @@ const YEAR = new Date().getFullYear();
           <br /><br />
           <a class="btn btn-ghost-light btn-sm" href="/contact">Request Emergency Service</a>
         </div>
-        <h3 style="margin-top: 28px;">Resources</h3>
-        <ul>
-          {RESOURCE_LINKS.slice(0, 5).map(([name, href]) => (
-            <li><a href={href}>{name}</a></li>
-          ))}
-          <li><a class="footer-more" href="/resources">View all guides</a></li>
-        </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© {YEAR} Tulsa Water Damage Repair. All rights reserved. Serving Tulsa, OK.</span>
       <span>
+        <a href="/">Home</a>
+        {' · '}
+        <a href="/services">Services</a>
+        {' · '}
         <a href="/about-us">About Us</a>
         {' · '}
-        <a href="/resources">Blog</a>
-        {' · '}
         <a href="/contact">Contact</a>
-        {' · '}
-        <a href="/sitemap.xml">Sitemap</a>
       </span>
     </div>
   </div>
