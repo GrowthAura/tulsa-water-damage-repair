@@ -290,6 +290,20 @@ p:last-child { margin-bottom: 0; }
   z-index: 70;
 }
 .nav-drop-wide { min-width: 560px; }
+/* Services dropdown scroller — the 13 services are too tall for a laptop
+   viewport, so the group list scrolls inside the dropdown while "View every
+   service" stays fixed at the bottom. */
+.nav-drop-scroll {
+  max-height: min(440px, calc(100vh - 140px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--mint-deep) var(--paper);
+  padding-right: 4px;
+}
+.nav-drop-scroll::-webkit-scrollbar { width: 6px; }
+.nav-drop-scroll::-webkit-scrollbar-track { background: var(--paper); border-radius: 3px; }
+.nav-drop-scroll::-webkit-scrollbar-thumb { background: var(--mint-deep); border-radius: 3px; }
 .nav-drop-group + .nav-drop-group {
   border-top: 1px solid var(--line-light);
   margin-top: 10px;
@@ -773,6 +787,7 @@ table.data-table td:first-child { font-weight: 700; color: var(--green-ink); whi
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
 .site-footer ul a { color: var(--body-dark-dim); text-decoration: none; font-size: 16.5px; }
 .site-footer ul a:hover { color: var(--mint-soft); }
+.site-footer ul .footer-area { color: var(--body-dark-dim); font-size: 16.5px; }
 .site-footer .footer-more { font-weight: 700; color: var(--mint-soft); }
 .footer-hours { font-weight: 700; color: var(--mint-soft); letter-spacing: 0.06em; }
 .footer-address { color: var(--body-dark); }

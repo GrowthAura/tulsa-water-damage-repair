@@ -64,14 +64,16 @@ const SERVICE_GROUPS = [
       <details>
         <summary><a href="/services">Services</a><span class="chev" aria-hidden="true">▾</span></summary>
         <div class="nav-drop nav-drop-wide">
-          {SERVICE_GROUPS.map((g) => (
-            <div class="nav-drop-group">
-              <div class="nav-drop-label">{g.label}</div>
-              {g.items.map(([name, href]) => (
-                <a href={href}>{name}</a>
-              ))}
-            </div>
-          ))}
+          <div class="nav-drop-scroll">
+            {SERVICE_GROUPS.map((g) => (
+              <div class="nav-drop-group">
+                <div class="nav-drop-label">{g.label}</div>
+                {g.items.map(([name, href]) => (
+                  <a href={href}>{name}</a>
+                ))}
+              </div>
+            ))}
+          </div>
           <a class="nav-drop-more" href="/services">View every service →</a>
         </div>
       </details>
