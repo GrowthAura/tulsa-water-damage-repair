@@ -13,9 +13,9 @@ const PHONE = '(918) 395-9320';
 const PHONE_HREF = 'tel:+19183959320';
 const SMS_HREF = 'sms:+19183959320';
 
-const title = 'Water Damage Restoration & Repair Tulsa, OK | 24/7';
+const title = 'Water Damage Repair & Restoration in Tulsa, OK | 24/7';
 const description =
-  'Water on your floor in Tulsa? Call 24/7 for emergency water removal, cleanup, drying and house repair from one local company. Text us photos.';
+  'Water on your floor in Tulsa? Our local water damage company answers 24/7 for water removal, cleanup, drying and repair. Call (918) 395-9320.';
 
 const SERVICES_18 = [
   ['Emergency Water Removal', '/services/emergency-water-damage-restoration'],
@@ -59,6 +59,10 @@ const AREA_SERVED = [
   { '@type': 'Place', name: 'North Tulsa', postalCode: ['74106', '74110', '74126', '74127', '74130'] },
   { '@type': 'Place', name: 'East Tulsa', postalCode: ['74112', '74115', '74116', '74128', '74129', '74134', '74145', '74146'] },
   { '@type': 'Place', name: 'Cherry Street & the Pearl District', postalCode: ['74104', '74120'] },
+  { '@type': 'City', name: 'Mannford' },
+  { '@type': 'City', name: 'Verdigris' },
+  { '@type': 'City', name: 'Wagoner' },
+  { '@type': 'City', name: 'Okmulgee' },
 ];
 
 const FAQS = [
@@ -73,6 +77,10 @@ const FAQS = [
   [
     'Can water damage be repaired?',
     'In most cases, yes. Materials are either dried and kept or removed and rebuilt. The sooner the water comes out, the more you keep.',
+  ],
+  [
+    'What does a water damage restoration company do?',
+    "It gets the water out, uses moisture meters to find how far it spread, dries what can be kept and removes what can't. Then it cleans the area and repairs the drywall, floors and trim. You also get photos and readings for your insurance claim.",
   ],
   [
     'How long does it take to dry a house?',
@@ -114,8 +122,14 @@ const schema = {
       '@type': 'HomeAndConstructionBusiness',
       '@id': 'https://www.tulsawaterdamagerepair.com/#business',
       name: 'Tulsa Water Damage Repair',
-      description: "We're a water damage restoration team based at 10027 E 44th Pl in Tulsa, OK 74146.",
-      telephone: PHONE,
+      description: "24/7 water damage repair, water removal, drying, mold remediation and restoration for homes and businesses in Tulsa, OK and nearby towns.",
+      telephone: '+1-918-395-9320',
+      openingHoursSpecification: {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '00:00',
+        closes: '23:59',
+      },
       url: 'https://www.tulsawaterdamagerepair.com/',
       image: 'https://www.tulsawaterdamagerepair.com/images/hero-home.webp',
       logo: 'https://www.tulsawaterdamagerepair.com/favicon-512x512.png',
@@ -370,7 +384,7 @@ const schema = {
   <section class="section section-soft reveal">
     <div class="container">
       <div class="prose">
-        <h2>What we do when water is on the floor</h2>
+        <h2>Water damage cleanup in Tulsa: what we do when water is on the floor</h2>
         <p>
           Water doesn't stay where you see it. It runs under cabinets, soaks into the carpet pad and
           climbs the drywall from the bottom. That's why mopping the middle of the room isn't enough.
@@ -385,13 +399,13 @@ const schema = {
   <section class="section section-dark reveal">
     <div class="container">
       <div class="prose">
-        <h2>Flood repair company near you in Tulsa</h2>
+        <h2>Flood restoration in Tulsa when the water comes from outside</h2>
         <p>
           A flooded house feels different from a leak. There's mud, there's a smell, and you're not
           sure what's safe to touch. Don't sort through it barehanded. We pump out, remove what the
           water ruined, clean, dry and put the rooms back. We take flood repair calls from homes near Mingo,
           Joe, Haikey and Fred Creek, along the Arkansas River and anywhere a street drain backed up toward
-          the front door.
+          the front door. The full flood process, step by step, is on our <a href="/services/flood-damage-restoration">flood damage restoration</a> page.
         </p>
       </div>
     </div>
@@ -401,7 +415,7 @@ const schema = {
   <section class="section reveal">
     <div class="container">
       <div class="prose">
-        <h2>Water damage remediation, once the puddle is gone</h2>
+        <h2>Water remediation services in Tulsa, once the puddle is gone</h2>
         <p>
           A dry floor can still leave you with a problem. Remediation means dealing with what the water left
           behind: stained and swollen material, dirt, odor and any mold that has started. A room can feel dry
@@ -577,6 +591,10 @@ const schema = {
         <article class="faq-item">
           <h3>Can water damage be repaired?</h3>
           <p>In most cases, yes. Materials are either dried and kept or removed and rebuilt. The sooner the water comes out, the more you keep.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What does a water damage restoration company do?</h3>
+          <p>It gets the water out, uses moisture meters to find how far it spread, dries what can be kept and removes what can't. Then it cleans the area and repairs the drywall, floors and trim. You also get photos and readings for your insurance claim.</p>
         </article>
         <article class="faq-item">
           <h3>How long does it take to dry a house?</h3>

@@ -55,6 +55,11 @@
       "destination": "/water-heater-leak-cleanup",
       "permanent": true,
       "source": "/services/water-heater-leak-cleanup"
+    },
+    {
+      "destination": "/services/commercial-water-damage",
+      "permanent": true,
+      "source": "/commercial"
     }
   ],
   "framework": "astro",

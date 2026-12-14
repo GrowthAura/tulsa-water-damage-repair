@@ -6,7 +6,8 @@ import { defineConfig } from 'astro/config';
 // old URLs; the 11 unindexed services move to direct root URLs with a 301
 // from each old /services/<slug> URL. Areas keep /service-areas/, resources
 // keep /resources/. This overrides the old no-redirects rule, ONLY for
-// these 11 redirects — no other redirect exists anywhere in this project.
+// these 11 redirects, plus /commercial -> /services/commercial-water-damage
+// (light-polish docx 2026-12-14). No other redirect exists in this project.
 export default defineConfig({
   site: 'https://www.tulsawaterdamagerepair.com',
   output: 'static',
@@ -28,5 +29,6 @@ export default defineConfig({
     '/services/slab-leak-water-damage': { status: 301, destination: '/slab-leak-water-damage' },
     '/services/smoke-soot-damage-cleanup': { status: 301, destination: '/smoke-soot-damage-cleanup' },
     '/services/water-heater-leak-cleanup': { status: 301, destination: '/water-heater-leak-cleanup' },
+    '/commercial': { status: 301, destination: '/services/commercial-water-damage' },
   },
 });
