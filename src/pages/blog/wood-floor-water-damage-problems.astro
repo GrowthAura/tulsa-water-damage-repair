@@ -1,0 +1,66 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageBody from '../../components/PageBody.astro';
+import data from '../../data/pages.json';
+const blocks = data.blog;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.tulsawaterdamagerepair.com/#business",
+    "name": "Tulsa Water Damage Repair",
+    "url": "https://www.tulsawaterdamagerepair.com/",
+    "telephone": "+1-918-395-9320",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 S 129th E Ave",
+      "addressLocality": "Tulsa",
+      "addressRegion": "OK",
+      "postalCode": "74108",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "areaServed": [
+      "Tulsa, OK",
+      "Owasso, OK",
+      "Bixby, OK",
+      "Broken Arrow, OK",
+      "Jenks, OK"
+    ]
+  }
+];
+const inserts = [
+  {
+    "afterProblemsIn": "What Do Black Stains, White Haze or a Musty Smell on Wood Floors Mean?",
+    "src": "/images/blog-moisture-meter.webp",
+    "alt": "Moisture meter on a wet wood floor"
+  },
+  {
+    "afterProblemsIn": "Can a Water Damaged Hardwood Floor Be Dried or Does It Need Replacing?",
+    "src": "/images/blog-drying-mats.webp",
+    "alt": "Drying mats on a hardwood floor"
+  }
+];
+---
+<Base
+  title="Wood Floor Water Damage Problems: Cupping, Leaks, Drying | Tulsa"
+  description="Cupped walnut floor? Backed up condensate line? Wet boards by the dishwasher? What each wood floor water problem means and what to do. (918) 395-9320."
+  canonical="https://www.tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems"
+  ogImage="/images/blog-cupped-boards.webp"
+  schema={schema}
+>
+  <PageBody blocks={blocks} active={["/", "/hardwood-floor-drying", "/burst-pipe-water-damage", "/appliance-leak-water-damage", "/service-areas", "/owasso", "/bixby", "/jenks", "/broken-arrow", "/blog/wood-floor-water-damage-problems", "/contact", "/about-us"]} heroImage="/images/blog-cupped-boards.webp" heroAlt="Cupped hardwood boards after a water leak" inserts={inserts} />
+</Base>

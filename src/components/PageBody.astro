@@ -1,0 +1,114 @@
+---
+import RichText from './RichText.astro';
+const { blocks, active = [], heroImage, heroAlt, inserts = [], breadcrumb = null, contactForm = false } = Astro.props;
+const h1 = blocks[0].text;
+const intro = [];
+let _i = 1;
+while (_i < blocks.length && blocks[_i].type === 'p' && intro.length < 2) { intro.push(blocks[_i]); _i++; }
+const rest = blocks.slice(_i);
+const groups = [];
+let cur = { h2: null, items: [] };
+for (const b of rest) {
+  if (b.type === 'h2') { groups.push(cur); cur = { h2: b.text, items: [] }; }
+  else cur.items.push(b);
+}
+groups.push(cur);
+const visibleGroups = groups.filter((g) => g.h2 || g.items.length);
+const insertAfter = (b, groupH2) => inserts.filter((ins) =>
+  (ins.afterText && b.text === ins.afterText) ||
+  (ins.afterTableIn && b.type === 'table' && groupH2 === ins.afterTableIn) ||
+  (ins.afterProblemsIn && b.type === 'problems' && groupH2 === ins.afterProblemsIn));
+---
+<section class="hero">
+  <div class="wrap">
+    {breadcrumb && (
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        {breadcrumb.map((c, i) => (
+          <Fragment>{i > 0 && <span aria-hidden="true"> / </span>}{c.href ? <a href={c.href}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</Fragment>
+        ))}
+      </nav>
+    )}
+    <h1>{h1}</h1>
+    <div class:list={['hero-grid', !heroImage && 'hero-grid-single']}>
+    <div class="hero-copy">
+      {intro.map((b) => <p class="hero-intro"><RichText text={b.text} active={active} /></p>)}
+      <a class="call-btn" href="tel:+19183959320">(918) 395-9320</a>
+    </div>
+    {heroImage && (
+    <figure class="hero-media">
+      <img src={heroImage} alt={heroAlt} width="1600" height="1067" fetchpriority="high" />
+    </figure>)}
+    </div>
+  </div>
+</section>
+
+{visibleGroups.map((g, gi) => (
+  <section class:list={['section', gi % 2 === 1 && 'section-alt', gi === visibleGroups.length - 1 && 'section-cta']}>
+    <div class="wrap">
+      {g.h2 && <h2>{g.h2}</h2>}
+      {g.items.map((b) => (
+        <Fragment>
+          {b.type === 'p' && <p><RichText text={b.text} active={active} /></p>}
+          {b.type === 'h3' && <h3>{b.text}</h3>}
+          {b.type === 'ul' && <ul class="check-list">{b.items.map((it) => <li><RichText text={it} active={active} /></li>)}</ul>}
+          {b.type === 'ol' && <ol class="process-list">{b.items.map((it) => <li><RichText text={it} active={active} /></li>)}</ol>}
+          {b.type === 'table' && (
+            <div class="table-wrap">
+              <table>
+                <thead><tr>{b.head.map((c) => <th scope="col"><RichText text={c} active={active} /></th>)}</tr></thead>
+                <tbody>{b.rows.map((r) => <tr>{r.map((c, ci) => ci === 0
+                  ? <th scope="row"><RichText text={c} active={active} /></th>
+                  : <td><RichText text={c} active={active} /></td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          )}
+          {b.type === 'faq' && (
+            <div class="faq-list">
+              {b.items.map((f) => (
+                <article class="faq-item">
+                  <h3>{f.q}</h3>
+                  <p><RichText text={f.a} active={active} /></p>
+                </article>
+              ))}
+            </div>
+          )}
+          {b.type === 'problems' && (
+            <div class="problem-grid">
+              {b.items.map((f) => (
+                <article class="problem-item">
+                  <span class="problem-num" aria-hidden="true"></span>
+                  <div><h3>{f.q}</h3><p><RichText text={f.a} active={active} /></p></div>
+                </article>
+              ))}
+            </div>
+          )}
+          {contactForm && g.h2 === 'Request a Water Damage Callback' && b.type === 'p' && (
+            <Fragment>
+              <p class="form-sent" id="form-sent" hidden>Thank you. We have your details. If water is still on the floor, call (918) 395-9320.</p>
+              <form class="callback-form" action="https://formsubmit.co/noorullahchhachher3@gmail.com" method="POST" enctype="multipart/form-data">
+                <input type="hidden" name="_subject" value="New callback request, Tulsa Water Damage Repair" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_next" value="https://www.tulsawaterdamagerepair.com/contact?sent=1" />
+                <label>Your name<input type="text" name="Name" required autocomplete="name" /></label>
+                <label>Phone number<input type="tel" name="Phone" required autocomplete="tel" /></label>
+                <label>City<input type="text" name="City" required /></label>
+                <label>What leaked<input type="text" name="What leaked" required /></label>
+                <label>When did it happen<input type="text" name="When" /></label>
+                <label>Photo of the floor<input type="file" name="Photo" accept="image/*" /></label>
+                <button type="submit">Send my request</button>
+              </form>
+              <script is:inline>if (new URLSearchParams(location.search).get('sent') === '1') document.getElementById('form-sent').hidden = false;</script>
+            </Fragment>
+          )}
+          {insertAfter(b, g.h2).map((ins) => (
+            <figure class:list={['body-media', ins.wide && 'body-media-wide']}>
+              <img src={ins.src} alt={ins.alt} width="1400" height="933" loading="lazy" />
+            </figure>
+          ))}
+        </Fragment>
+      ))}
+      {gi === visibleGroups.length - 1 && <a class="call-btn call-btn-light" href="tel:+19183959320">(918) 395-9320</a>}
+    </div>
+  </section>
+))}

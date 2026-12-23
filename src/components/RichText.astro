@@ -1,0 +1,57 @@
+---
+const { text, active = [] } = Astro.props;
+const ANCHORS = {
+  '/hardwood-floor-drying': ['hardwood floor drying in Tulsa','professional wood floor drying','wet hardwood floor drying','Drying wet hardwood floors','Wood floor and subfloor drying','hardwood floor drying'],
+  '/': ['hardwood floor water damage repair in Tulsa','wood floor water damage repair in Tulsa','hardwood floor water damage in Tulsa','Hardwood floor water damage repair','hardwood floor water damage repair','water damage repair in Tulsa','water damage in Tulsa','Tulsa'],
+  '/burst-pipe-water-damage': ['burst pipe water damage cleanup','Cleanup after a burst pipe','burst pipe water cleanup','burst pipe water damage','Burst pipe water cleanup','burst pipe cleanup'],
+  '/appliance-leak-water-damage': ['appliance leak water damage cleanup','washer and water heater flood cleanup','washer and water heater leak cleanup','Appliance leak water removal','after an appliance leak','appliance leak cleanup'],
+  '/owasso': ['Hardwood floor water damage in Owasso','wet floor cleanup in Owasso','water damage in Owasso','cleanup in Owasso','Owasso'],
+  '/bixby': ['Hardwood floor water damage in Bixby','water damaged floors in Bixby','Bixby'],
+  '/broken-arrow': ['Hardwood floor water damage in Broken Arrow','hardwood floor drying in Broken Arrow','Broken Arrow'],
+  '/jenks': ['Hardwood floor water damage in Jenks','wood floor water damage in Jenks','Jenks'],
+  '/service-areas': ['water damage service areas','see all areas we serve','all areas we serve','cities we serve','areas we serve'],
+  '/contact': ['Contact Tulsa Water Damage Repair','Send us the details for a quote','send us the details','send us a message','contact our team','Call us for a quote','contact us'],
+  '/about-us': ['read about our team'],
+  '/blog/wood-floor-water-damage-problems': ['wood floor water damage problems homeowners run into'],
+};
+const clean = (s) => s.replace(/ ([.,;:])/g, '$1');
+function segments(input) {
+  const out = [];
+  const re = /\s*\[(\/[^\]]*)\]/g;
+  let last = 0; let m;
+  const pushText = (t) => { if (t) out.push({ t: clean(t) }); };
+  while ((m = re.exec(input)) !== null) {
+    const before = input.slice(last, m.index);
+    const target = m[1];
+    let anchor = null; let idx = -1;
+    if (active.includes(target) && ANCHORS[target]) {
+      for (const a of ANCHORS[target]) {
+        const i = before.lastIndexOf(a);
+        if (i >= 0 && (i + a.length > idx + (anchor ? anchor.length : 0))) { anchor = a; idx = i; }
+      }
+    }
+    if (anchor) {
+      pushText(before.slice(0, idx));
+      out.push({ t: anchor, href: target });
+      pushText(before.slice(idx + anchor.length));
+    } else {
+      pushText(before);
+    }
+    last = m.index + m[0].length;
+  }
+  pushText(input.slice(last));
+  const phoneRe = /(\(918\) \d{3}-\d{4}|918-\d{3}-\d{4}|800-\d{3}-\d{4})/g;
+  const final = [];
+  for (const seg of out) {
+    if (seg.href) { final.push(seg); continue; }
+    const parts = seg.t.split(phoneRe);
+    for (const p of parts) {
+      if (/^(\(918\) \d{3}-\d{4}|918-\d{3}-\d{4}|800-\d{3}-\d{4})$/.test(p)) final.push({ t: p, href: 'tel:+1' + p.replace(/\D/g, '') });
+      else if (p) final.push({ t: p });
+    }
+  }
+  return final;
+}
+const segs = segments(text);
+---
+{segs.map((s) => s.href ? <a href={s.href}>{s.t}</a> : <Fragment>{s.t}</Fragment>)}

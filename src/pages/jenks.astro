@@ -1,0 +1,111 @@
+---
+import Base from '../layouts/Base.astro';
+import PageBody from '../components/PageBody.astro';
+import data from '../data/pages.json';
+const blocks = data.jenks;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Hardwood Floor Water Damage Repair in Jenks, OK",
+        "serviceType": "Hardwood and engineered wood floor water damage repair and drying",
+        "description": "Water extraction, moisture testing, drying and repair of water damaged wood floors in Jenks, Oklahoma 74037.",
+        "areaServed": {
+          "@type": "City",
+          "name": "Jenks, OK"
+        },
+        "url": "https://www.tulsawaterdamagerepair.com/jenks",
+        "provider": {
+          "@type": "Organization",
+          "name": "Tulsa Water Damage Repair",
+          "telephone": "+1-918-395-9320",
+          "url": "https://www.tulsawaterdamagerepair.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.tulsawaterdamagerepair.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Service Areas",
+            "item": "https://www.tulsawaterdamagerepair.com/service-areas"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Jenks",
+            "item": "https://www.tulsawaterdamagerepair.com/jenks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.tulsawaterdamagerepair.com/#business",
+    "name": "Tulsa Water Damage Repair",
+    "url": "https://www.tulsawaterdamagerepair.com/",
+    "telephone": "+1-918-395-9320",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 S 129th E Ave",
+      "addressLocality": "Tulsa",
+      "addressRegion": "OK",
+      "postalCode": "74108",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "areaServed": [
+      "Tulsa, OK",
+      "Owasso, OK",
+      "Bixby, OK",
+      "Broken Arrow, OK",
+      "Jenks, OK"
+    ]
+  }
+];
+const inserts = [
+  {
+    "afterText": "Sometimes replacing it all is the right call. Sometimes the damage stops a few rows from the leak. A reading shows where the wet area ends, so you see that line before you pay for a new floor.",
+    "src": "/images/jenks-slab-floor-moisture-test.webp",
+    "alt": "Testing moisture under a wood floor on a slab in Jenks, OK"
+  },
+  {
+    "afterText": "If the floor can stay, mats pull water out through the seams while air movers and dehumidifiers clear the room. Here is how hardwood floor drying [/hardwood-floor-drying] works.",
+    "src": "/images/jenks-kitchen-wood-floor-drying.webp",
+    "alt": "Kitchen hardwood floor drying after a water line leak in Jenks"
+  }
+];
+---
+<Base
+  title="Engineered & Hardwood Floor Water Damage Repair Jenks, OK"
+  description="Wood floor lifting after a leak in Jenks? Get it moisture tested before anyone tears it out. Extraction and drying, 24/7: (918) 395-9320."
+  canonical="https://www.tulsawaterdamagerepair.com/jenks"
+  ogImage="/images/jenks-engineered-floor-water-damage.webp"
+  schema={schema}
+>
+  <PageBody blocks={blocks} active={["/", "/hardwood-floor-drying", "/burst-pipe-water-damage", "/appliance-leak-water-damage", "/service-areas", "/owasso", "/bixby", "/jenks", "/broken-arrow", "/blog/wood-floor-water-damage-problems", "/contact", "/about-us"]} heroImage="/images/jenks-engineered-floor-water-damage.webp" heroAlt="Water damaged engineered wood floor in a Jenks home" inserts={inserts} breadcrumb={[{"name": "Home", "href": "/"}, {"name": "Service Areas", "href": "/service-areas"}, {"name": "Jenks"}]} />
+</Base>

@@ -1,0 +1,111 @@
+---
+import Base from '../layouts/Base.astro';
+import PageBody from '../components/PageBody.astro';
+import data from '../data/pages.json';
+const blocks = data.brokenarrow;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Hardwood Floor Water Damage Repair in Broken Arrow, OK",
+        "serviceType": "Hardwood floor water damage repair and drying",
+        "description": "Water extraction, moisture testing, drying and repair of water damaged hardwood floors in Broken Arrow, Oklahoma.",
+        "areaServed": {
+          "@type": "City",
+          "name": "Broken Arrow, OK"
+        },
+        "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+        "provider": {
+          "@type": "Organization",
+          "name": "Tulsa Water Damage Repair",
+          "telephone": "+1-918-395-9320",
+          "url": "https://www.tulsawaterdamagerepair.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.tulsawaterdamagerepair.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Service Areas",
+            "item": "https://www.tulsawaterdamagerepair.com/service-areas"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Broken Arrow",
+            "item": "https://www.tulsawaterdamagerepair.com/broken-arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.tulsawaterdamagerepair.com/#business",
+    "name": "Tulsa Water Damage Repair",
+    "url": "https://www.tulsawaterdamagerepair.com/",
+    "telephone": "+1-918-395-9320",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 S 129th E Ave",
+      "addressLocality": "Tulsa",
+      "addressRegion": "OK",
+      "postalCode": "74108",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "areaServed": [
+      "Tulsa, OK",
+      "Owasso, OK",
+      "Bixby, OK",
+      "Broken Arrow, OK",
+      "Jenks, OK"
+    ]
+  }
+];
+const inserts = [
+  {
+    "afterText": "Close the cold water valve on the tank, then call. A leaking tank sends water under baseboards and into the next room, often under the wood where you cannot see it. Tank water heaters usually last about 8 to 12 years, so an older one by your wood floor is worth checking. We extract the water and dry the floor, subfloor and lower walls.",
+    "src": "/images/broken-arrow-water-heater-leak-floor.webp",
+    "alt": "Water heater leak next to a wood floor in Broken Arrow, OK"
+  },
+  {
+    "afterText": "Any one of these is reason to get a moisture reading. Call (918) 395-9320.",
+    "src": "/images/broken-arrow-subfloor-moisture-reading.webp",
+    "alt": "Subfloor moisture reading under hardwood in Broken Arrow"
+  }
+];
+---
+<Base
+  title="Hardwood Floor Water Damage Repair Broken Arrow, OK | 24/7"
+  description="Wood floor wet from a pipe or water heater leak in Broken Arrow? Water extraction and hardwood drying. Call 24/7: (918) 395-9320."
+  canonical="https://www.tulsawaterdamagerepair.com/broken-arrow"
+  ogImage="/images/broken-arrow-hardwood-floor-drying.webp"
+  schema={schema}
+>
+  <PageBody blocks={blocks} active={["/", "/hardwood-floor-drying", "/burst-pipe-water-damage", "/appliance-leak-water-damage", "/service-areas", "/owasso", "/bixby", "/jenks", "/broken-arrow", "/blog/wood-floor-water-damage-problems", "/contact", "/about-us"]} heroImage="/images/broken-arrow-hardwood-floor-drying.webp" heroAlt="Hardwood floor drying after a water leak in a Broken Arrow home" inserts={inserts} breadcrumb={[{"name": "Home", "href": "/"}, {"name": "Service Areas", "href": "/service-areas"}, {"name": "Broken Arrow"}]} />
+</Base>

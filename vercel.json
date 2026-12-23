@@ -1,69 +1,40 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "redirects": [
-    {
-      "destination": "/ac-drain-line-overflow-cleanup",
-      "permanent": true,
-      "source": "/services/ac-drain-line-overflow-cleanup"
-    },
-    {
-      "destination": "/appliance-leak-water-damage",
-      "permanent": true,
-      "source": "/services/appliance-leak-water-damage"
-    },
-    {
-      "destination": "/burst-pipe-water-damage",
-      "permanent": true,
-      "source": "/services/burst-pipe-water-damage"
-    },
-    {
-      "destination": "/ceiling-water-damage",
-      "permanent": true,
-      "source": "/services/ceiling-water-damage"
-    },
-    {
-      "destination": "/flooded-basement-cleanup",
-      "permanent": true,
-      "source": "/services/flooded-basement-cleanup"
-    },
-    {
-      "destination": "/hardwood-floor-drying",
-      "permanent": true,
-      "source": "/services/hardwood-floor-drying"
-    },
-    {
-      "destination": "/roof-leak-water-damage",
-      "permanent": true,
-      "source": "/services/roof-leak-water-damage"
-    },
-    {
-      "destination": "/sewage-backup-cleanup",
-      "permanent": true,
-      "source": "/services/sewage-backup-cleanup"
-    },
-    {
-      "destination": "/slab-leak-water-damage",
-      "permanent": true,
-      "source": "/services/slab-leak-water-damage"
-    },
-    {
-      "destination": "/smoke-soot-damage-cleanup",
-      "permanent": true,
-      "source": "/services/smoke-soot-damage-cleanup"
-    },
-    {
-      "destination": "/water-heater-leak-cleanup",
-      "permanent": true,
-      "source": "/services/water-heater-leak-cleanup"
-    },
-    {
-      "destination": "/services/commercial-water-damage",
-      "permanent": true,
-      "source": "/commercial"
-    }
-  ],
   "framework": "astro",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {"source": "/services", "destination": "/", "permanent": true},
+    {"source": "/commercial", "destination": "/", "permanent": true},
+    {"source": "/services/commercial-water-damage", "destination": "/", "permanent": true},
+    {"source": "/services/flood-damage-restoration", "destination": "/", "permanent": true},
+    {"source": "/services/emergency-water-damage-restoration", "destination": "/", "permanent": true},
+    {"source": "/services/storm-damage-repair", "destination": "/", "permanent": true},
+    {"source": "/services/fire-damage-restoration", "destination": "/", "permanent": true},
+    {"source": "/services/water-mitigation", "destination": "/hardwood-floor-drying", "permanent": true},
+    {"source": "/services/mold-remediation", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
+    {"source": "/services/appliance-leak-water-damage", "destination": "/appliance-leak-water-damage", "permanent": true},
+    {"source": "/services/burst-pipe-water-damage", "destination": "/burst-pipe-water-damage", "permanent": true},
+    {"source": "/services/hardwood-floor-drying", "destination": "/hardwood-floor-drying", "permanent": true},
+    {"source": "/services/ac-drain-line-overflow-cleanup", "destination": "/", "permanent": true},
+    {"source": "/services/ceiling-water-damage", "destination": "/", "permanent": true},
+    {"source": "/services/flooded-basement-cleanup", "destination": "/", "permanent": true},
+    {"source": "/services/roof-leak-water-damage", "destination": "/", "permanent": true},
+    {"source": "/services/sewage-backup-cleanup", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
+    {"source": "/services/slab-leak-water-damage", "destination": "/jenks", "permanent": true},
+    {"source": "/services/smoke-soot-damage-cleanup", "destination": "/", "permanent": true},
+    {"source": "/services/water-heater-leak-cleanup", "destination": "/appliance-leak-water-damage", "permanent": true},
+    {"source": "/crawl-space-mold-removal", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
+    {"source": "/drying-dehumidification", "destination": "/hardwood-floor-drying", "permanent": true},
+    {"source": "/water-damage-inspection", "destination": "/contact", "permanent": true},
+    {"source": "/flooded-basement-cleanup", "destination": "/", "permanent": true},
+    {"source": "/sewage-backup-cleanup", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
+    {"source": "/roof-leak-water-damage", "destination": "/", "permanent": true},
+    {"source": "/ac-drain-line-overflow-cleanup", "destination": "/", "permanent": true},
+    {"source": "/ceiling-water-damage", "destination": "/", "permanent": true},
+    {"source": "/slab-leak-water-damage", "destination": "/jenks", "permanent": true},
+    {"source": "/smoke-soot-damage-cleanup", "destination": "/", "permanent": true},
+    {"source": "/water-heater-leak-cleanup", "destination": "/appliance-leak-water-damage", "permanent": true}
+  ]
 }

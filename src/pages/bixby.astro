@@ -1,0 +1,111 @@
+---
+import Base from '../layouts/Base.astro';
+import PageBody from '../components/PageBody.astro';
+import data from '../data/pages.json';
+const blocks = data.bixby;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Hardwood Floor Water Damage Repair in Bixby, OK",
+        "serviceType": "Hardwood floor water damage repair and drying",
+        "description": "Moisture testing, drying and repair of water damaged hardwood floors in Bixby, Oklahoma 74008.",
+        "areaServed": {
+          "@type": "City",
+          "name": "Bixby, OK"
+        },
+        "url": "https://www.tulsawaterdamagerepair.com/bixby",
+        "provider": {
+          "@type": "Organization",
+          "name": "Tulsa Water Damage Repair",
+          "telephone": "+1-918-395-9320",
+          "url": "https://www.tulsawaterdamagerepair.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.tulsawaterdamagerepair.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Service Areas",
+            "item": "https://www.tulsawaterdamagerepair.com/service-areas"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Bixby",
+            "item": "https://www.tulsawaterdamagerepair.com/bixby"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.tulsawaterdamagerepair.com/#business",
+    "name": "Tulsa Water Damage Repair",
+    "url": "https://www.tulsawaterdamagerepair.com/",
+    "telephone": "+1-918-395-9320",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 S 129th E Ave",
+      "addressLocality": "Tulsa",
+      "addressRegion": "OK",
+      "postalCode": "74108",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "areaServed": [
+      "Tulsa, OK",
+      "Owasso, OK",
+      "Bixby, OK",
+      "Broken Arrow, OK",
+      "Jenks, OK"
+    ]
+  }
+];
+const inserts = [
+  {
+    "afterText": "“We have walnut floors and we’ve noticed some cupping.” Do not sand it yet. A floor sanded while damp can crown after it dries.",
+    "src": "/images/bixby-cupped-wide-plank-floor.webp",
+    "alt": "Cupped wide plank hardwood floor in a Bixby home"
+  },
+  {
+    "afterText": "See how hardwood floor drying [/hardwood-floor-drying] works.",
+    "src": "/images/bixby-hardwood-floor-drying-mats.webp",
+    "alt": "Hardwood floor drying mats set up in a Bixby home"
+  }
+];
+---
+<Base
+  title="Hardwood Floor Water Damage Repair Bixby, OK | 24/7 Drying"
+  description="Wet or cupped wood floor in Bixby? Water extraction, moisture testing and drying to save your hardwood. Call 24/7: (918) 395-9320."
+  canonical="https://www.tulsawaterdamagerepair.com/bixby"
+  ogImage="/images/bixby-hardwood-floor-moisture-check.webp"
+  schema={schema}
+>
+  <PageBody blocks={blocks} active={["/", "/hardwood-floor-drying", "/burst-pipe-water-damage", "/appliance-leak-water-damage", "/service-areas", "/owasso", "/bixby", "/jenks", "/broken-arrow", "/blog/wood-floor-water-damage-problems", "/contact", "/about-us"]} heroImage="/images/bixby-hardwood-floor-moisture-check.webp" heroAlt="Checking moisture in a water damaged hardwood floor in Bixby, OK" inserts={inserts} breadcrumb={[{"name": "Home", "href": "/"}, {"name": "Service Areas", "href": "/service-areas"}, {"name": "Bixby"}]} />
+</Base>

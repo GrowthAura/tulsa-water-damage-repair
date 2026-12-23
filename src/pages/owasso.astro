@@ -1,0 +1,115 @@
+---
+import Base from '../layouts/Base.astro';
+import PageBody from '../components/PageBody.astro';
+import data from '../data/pages.json';
+const blocks = data.owasso;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Hardwood Floor Water Damage Repair in Owasso",
+        "serviceType": "Hardwood floor water damage repair and drying",
+        "description": "Water removal, moisture testing and drying for water damaged wood floors in Owasso, ZIP 74055.",
+        "url": "https://www.tulsawaterdamagerepair.com/owasso",
+        "areaServed": {
+          "@type": "City",
+          "name": "Owasso",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Oklahoma"
+          }
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "Tulsa Water Damage Repair",
+          "telephone": "+1-918-395-9320",
+          "url": "https://www.tulsawaterdamagerepair.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.tulsawaterdamagerepair.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Service Areas",
+            "item": "https://www.tulsawaterdamagerepair.com/service-areas"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Owasso",
+            "item": "https://www.tulsawaterdamagerepair.com/owasso"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.tulsawaterdamagerepair.com/#business",
+    "name": "Tulsa Water Damage Repair",
+    "url": "https://www.tulsawaterdamagerepair.com/",
+    "telephone": "+1-918-395-9320",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 S 129th E Ave",
+      "addressLocality": "Tulsa",
+      "addressRegion": "OK",
+      "postalCode": "74108",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "areaServed": [
+      "Tulsa, OK",
+      "Owasso, OK",
+      "Bixby, OK",
+      "Broken Arrow, OK",
+      "Jenks, OK"
+    ]
+  }
+];
+const inserts = [
+  {
+    "afterText": "Concrete takes in water slowly and gives it back slowly. A floor can look finished while the slab is still wet, and new boards laid on it can cup all over again. That is why the slab is tested before anything goes back down.",
+    "src": "/images/owasso-floor-moisture-reading.webp",
+    "alt": "Moisture meter reading on a wet hardwood floor"
+  },
+  {
+    "afterText": "You see the readings and approve a written plan before work starts. Where boards can stay, the work is hardwood floor drying [/hardwood-floor-drying] with mats that pull moisture up through the wood.",
+    "src": "/images/owasso-hardwood-floor-drying.webp",
+    "alt": "Hardwood floor drying with mats in Owasso, OK"
+  }
+];
+---
+<Base
+  title="Hardwood Floor Water Damage Repair in Owasso, OK | 24/7"
+  description="Water damaged hardwood floor in Owasso? We check the slab and subfloor, then tell you if it can be saved. 24/7: (918) 395-9320."
+  canonical="https://www.tulsawaterdamagerepair.com/owasso"
+  ogImage="/images/owasso-water-damaged-hardwood-floor.webp"
+  schema={schema}
+>
+  <PageBody blocks={blocks} active={["/", "/hardwood-floor-drying", "/burst-pipe-water-damage", "/appliance-leak-water-damage", "/service-areas", "/owasso", "/bixby", "/jenks", "/broken-arrow", "/blog/wood-floor-water-damage-problems", "/contact", "/about-us"]} heroImage="/images/owasso-water-damaged-hardwood-floor.webp" heroAlt="Water damaged hardwood floor in an Owasso home" inserts={inserts} breadcrumb={[{"name": "Home", "href": "/"}, {"name": "Service Areas", "href": "/service-areas"}, {"name": "Owasso"}]} />
+</Base>

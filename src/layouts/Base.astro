@@ -1,101 +1,100 @@
 ---
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
 import '../styles/global.css';
-
-interface Props {
-  title: string;
-  description: string;
-  canonicalPath: string;
-  ogImage?: string;
-  schema?: Record<string, unknown> | Record<string, unknown>[];
-}
-
-const {
-  title,
-  description,
-  canonicalPath,
-  ogImage = '/images/hero-home.webp',
-  schema,
-} = Astro.props;
-
-const SITE_URL = 'https://www.tulsawaterdamagerepair.com';
-const canonical = SITE_URL + canonicalPath;
-const schemaJson = schema ? JSON.stringify(schema) : null;
+const { title, description, canonical, schema, ogImage } = Astro.props;
+const path = Astro.url.pathname;
 ---
-
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href={canonical} />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={SITE_URL + ogImage} />
-    <meta property="og:site_name" content="Tulsa Water Damage Repair" />
-    <meta property="og:locale" content="en_US" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={SITE_URL + ogImage} />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" href="/favicon-512x512.png" type="image/png" sizes="512x512" />
-    <link rel="apple-touch-icon" href="/favicon-512x512.png" />
-    <link rel="preload" href="/fonts/inter-800-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/inter-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <meta name="geo.region" content="US-OK" />
-    <meta name="geo.placename" content="Tulsa, Oklahoma" />
-    <meta name="geo.position" content="36.098823;-95.865032" />
-    <meta name="ICBM" content="36.098823, -95.865032" />
-    {schemaJson && <script type="application/ld+json" set:html={schemaJson} />}
-  </head>
-  <body>
-    <Header />
-    <main>
-      <slot />
-    </main>
-    <Footer />
-    <a class="floating-call" href="tel:+19183959320" aria-label="Call (918) 395-9320 now">
-      <span class="dot" aria-hidden="true"></span> Call (918) 395-9320 · 24/7
-    </a>
-    <script>
-      // Scroll reveal — safe progressive enhancement. Content is visible by
-      // default; JS only hides .reveal elements when IntersectionObserver
-      // exists, and a 1200ms timer reveals everything regardless. No JS =
-      // everything visible. Hero never uses .reveal.
-      (function () {
-        try {
-          if (!('IntersectionObserver' in window)) return;
-          var els = document.querySelectorAll('.reveal');
-          if (!els.length) return;
-          document.documentElement.classList.add('reveal-on');
-          var io = new IntersectionObserver(
-            function (entries) {
-              entries.forEach(function (e) {
-                if (e.isIntersecting) {
-                  e.target.classList.add('is-in');
-                  io.unobserve(e.target);
-                }
-              });
-            },
-            { threshold: 0, rootMargin: '0px 0px -40px 0px' }
-          );
-          els.forEach(function (el) { io.observe(el); });
-          setTimeout(function () {
-            els.forEach(function (el) { el.classList.add('is-in'); });
-          }, 1200);
-        } catch (err) {
-          document.querySelectorAll('.reveal').forEach(function (el) {
-            el.classList.add('is-in');
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={canonical} />
+  {ogImage && <meta property="og:image" content={new URL(ogImage, canonical).href} />}
+  {ogImage && <meta name="twitter:card" content="summary_large_image" />}
+  {ogImage && <meta name="twitter:image" content={new URL(ogImage, canonical).href} />}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38"><rect x="2" y="2" width="36" height="36" rx="9" fill="#54331f"/><path d="M8 26c4-7 8-7 12 0s8 7 12 0" fill="none" stroke="#d98a4b" stroke-width="3" stroke-linecap="round"/><path d="M8 17h24M8 11h24" stroke="#ead9c2" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+        <span class="brand-text">Tulsa Water Damage Repair</span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="/" aria-current={path === '/' ? 'page' : undefined}>Home</a>
+        <a href="/hardwood-floor-drying" aria-current={path === '/hardwood-floor-drying' ? 'page' : undefined}>Drying</a>
+        <a href="/burst-pipe-water-damage" aria-current={path === '/burst-pipe-water-damage' ? 'page' : undefined}>Burst Pipe</a>
+        <a href="/appliance-leak-water-damage" aria-current={path === '/appliance-leak-water-damage' ? 'page' : undefined}>Appliance</a>
+        <a href="/service-areas" aria-current={path === '/service-areas' ? 'page' : undefined}>Areas</a>
+        <a href="/blog/wood-floor-water-damage-problems" aria-current={path.startsWith('/blog') ? 'page' : undefined}>Blog</a>
+        <a href="/about-us" aria-current={path === '/about-us' ? 'page' : undefined}>About</a>
+        <a href="/contact" aria-current={path === '/contact' ? 'page' : undefined}>Contact</a>
+      </nav>
+      <a class="header-call" href="tel:+19183959320">(918) 395-9320</a>
+    </div>
+  </header>
+  <main>
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">Tulsa Water Damage Repair</p>
+        <p>400 S 129th E Ave, Tulsa, OK 74108</p>
+        <p><a href="tel:+19183959320">(918) 395-9320</a></p>
+      </div>
+      <nav aria-label="Services">
+        <a href="/hardwood-floor-drying">Hardwood Floor Drying</a>
+        <a href="/burst-pipe-water-damage">Burst Pipe Water Damage</a>
+        <a href="/appliance-leak-water-damage">Appliance Leak Water Damage</a>
+        <a href="/blog/wood-floor-water-damage-problems">Wood Floor Problems</a>
+      </nav>
+      <nav aria-label="Service areas">
+        <a href="/service-areas">Service Areas</a>
+        <a href="/owasso">Owasso</a>
+        <a href="/bixby">Bixby</a>
+        <a href="/broken-arrow">Broken Arrow</a>
+        <a href="/jenks">Jenks</a>
+      </nav>
+      <nav aria-label="Company">
+        <a href="/">Home</a>
+        <a href="/about-us">About Us</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap footer-base">© 2026 Tulsa Water Damage Repair</div>
+  </footer>
+  <a class="mobile-call" href="tel:+19183959320">(918) 395-9320</a>
+  <script is:inline>
+    (function(){
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduced && window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+        document.querySelectorAll('.hero-media').forEach(function(el){
+          el.addEventListener('mousemove', function(e){
+            var r = el.getBoundingClientRect();
+            var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+            el.style.transform = 'perspective(1100px) rotateY(' + (x*9) + 'deg) rotateX(' + (-y*9) + 'deg) translateY(-4px)';
           });
-        }
-      })();
-    </script>
-  </body>
+          el.addEventListener('mouseleave', function(){ el.style.transform = ''; });
+        });
+      }
+      if (!reduced && 'IntersectionObserver' in window) {
+        var els = document.querySelectorAll('.section .wrap > h2, .faq-item, .problem-item, .body-media, .table-wrap, .process-list li');
+        els.forEach(function(el){ el.classList.add('reveal'); });
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+        }, {threshold: .12});
+        els.forEach(function(el){ io.observe(el); });
+      }
+    })();
+  </script>
+</body>
 </html>

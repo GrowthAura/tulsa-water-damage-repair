@@ -1,14 +1,7 @@
 {
-  "name": "tulsa-water-damage-repair-astro",
-  "version": "1.0.0",
-  "private": true,
+  "name": "tulsa-hardwood-new-site",
   "type": "module",
-  "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
-  },
-  "dependencies": {
-    "astro": "^5.0.0"
-  }
+  "version": "1.0.0",
+  "scripts": { "build": "astro build", "preview": "astro preview" },
+  "dependencies": { "astro": "^5.18.2" }
 }
