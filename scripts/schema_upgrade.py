@@ -1,6 +1,6 @@
 import json, re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE = "https://www.tulsawaterdamagerepair.com"
+SITE = "https://tulsawaterdamagerepair.com"
 BIZ = SITE + "/#business"
 WEB = SITE + "/#website"
 CITIES = ["Tulsa", "Owasso", "Bixby", "Broken Arrow", "Jenks"]

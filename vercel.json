@@ -5,36 +5,501 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "redirects": [
-    {"source": "/services", "destination": "/", "permanent": true},
-    {"source": "/commercial", "destination": "/", "permanent": true},
-    {"source": "/services/commercial-water-damage", "destination": "/", "permanent": true},
-    {"source": "/services/flood-damage-restoration", "destination": "/", "permanent": true},
-    {"source": "/services/emergency-water-damage-restoration", "destination": "/", "permanent": true},
-    {"source": "/services/storm-damage-repair", "destination": "/", "permanent": true},
-    {"source": "/services/fire-damage-restoration", "destination": "/", "permanent": true},
-    {"source": "/services/water-mitigation", "destination": "/hardwood-floor-drying", "permanent": true},
-    {"source": "/services/mold-remediation", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
-    {"source": "/services/appliance-leak-water-damage", "destination": "/appliance-leak-water-damage", "permanent": true},
-    {"source": "/services/burst-pipe-water-damage", "destination": "/burst-pipe-water-damage", "permanent": true},
-    {"source": "/services/hardwood-floor-drying", "destination": "/hardwood-floor-drying", "permanent": true},
-    {"source": "/services/ac-drain-line-overflow-cleanup", "destination": "/", "permanent": true},
-    {"source": "/services/ceiling-water-damage", "destination": "/", "permanent": true},
-    {"source": "/services/flooded-basement-cleanup", "destination": "/", "permanent": true},
-    {"source": "/services/roof-leak-water-damage", "destination": "/", "permanent": true},
-    {"source": "/services/sewage-backup-cleanup", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
-    {"source": "/services/slab-leak-water-damage", "destination": "/jenks", "permanent": true},
-    {"source": "/services/smoke-soot-damage-cleanup", "destination": "/", "permanent": true},
-    {"source": "/services/water-heater-leak-cleanup", "destination": "/appliance-leak-water-damage", "permanent": true},
-    {"source": "/crawl-space-mold-removal", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
-    {"source": "/drying-dehumidification", "destination": "/hardwood-floor-drying", "permanent": true},
-    {"source": "/water-damage-inspection", "destination": "/contact", "permanent": true},
-    {"source": "/flooded-basement-cleanup", "destination": "/", "permanent": true},
-    {"source": "/sewage-backup-cleanup", "destination": "/blog/wood-floor-water-damage-problems", "permanent": true},
-    {"source": "/roof-leak-water-damage", "destination": "/", "permanent": true},
-    {"source": "/ac-drain-line-overflow-cleanup", "destination": "/", "permanent": true},
-    {"source": "/ceiling-water-damage", "destination": "/", "permanent": true},
-    {"source": "/slab-leak-water-damage", "destination": "/jenks", "permanent": true},
-    {"source": "/smoke-soot-damage-cleanup", "destination": "/", "permanent": true},
-    {"source": "/water-heater-leak-cleanup", "destination": "/appliance-leak-water-damage", "permanent": true}
+    {
+      "source": "/services",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/commercial-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/flood-damage-restoration",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/emergency-water-damage-restoration",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/storm-damage-repair",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/fire-damage-restoration",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/water-mitigation",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/services/mold-remediation",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/services/appliance-leak-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/appliance-leak-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/services/burst-pipe-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/burst-pipe-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/services/hardwood-floor-drying",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/services/ac-drain-line-overflow-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/ceiling-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooded-basement-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-leak-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/sewage-backup-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/services/slab-leak-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/jenks",
+      "permanent": true
+    },
+    {
+      "source": "/services/smoke-soot-damage-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services/water-heater-leak-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/appliance-leak-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/crawl-space-mold-removal",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/drying-dehumidification",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-inspection",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/contact",
+      "permanent": true
+    },
+    {
+      "source": "/flooded-basement-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/sewage-backup-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/roof-leak-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/ac-drain-line-overflow-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/ceiling-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/slab-leak-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/jenks",
+      "permanent": true
+    },
+    {
+      "source": "/smoke-soot-damage-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/water-heater-leak-cleanup",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/appliance-leak-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/commercial-water-damage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/flood-damage-restoration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/emergency-water-damage-restoration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/storm-damage-repair",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/fire-damage-restoration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/water-mitigation",
+      "destination": "/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/services/mold-remediation",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/services/appliance-leak-water-damage",
+      "destination": "/appliance-leak-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/services/burst-pipe-water-damage",
+      "destination": "/burst-pipe-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/services/hardwood-floor-drying",
+      "destination": "/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/services/ac-drain-line-overflow-cleanup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/ceiling-water-damage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooded-basement-cleanup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-leak-water-damage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/sewage-backup-cleanup",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/services/slab-leak-water-damage",
+      "destination": "/jenks",
+      "permanent": true
+    },
+    {
+      "source": "/services/smoke-soot-damage-cleanup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/water-heater-leak-cleanup",
+      "destination": "/appliance-leak-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/crawl-space-mold-removal",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/drying-dehumidification",
+      "destination": "/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/water-damage-inspection",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/flooded-basement-cleanup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sewage-backup-cleanup",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/roof-leak-water-damage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ac-drain-line-overflow-cleanup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ceiling-water-damage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/slab-leak-water-damage",
+      "destination": "/jenks",
+      "permanent": true
+    },
+    {
+      "source": "/smoke-soot-damage-cleanup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/water-heater-leak-cleanup",
+      "destination": "/appliance-leak-water-damage",
+      "permanent": true
+    }
   ]
 }

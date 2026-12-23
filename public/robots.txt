@@ -55,5 +55,5 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://www.tulsawaterdamagerepair.com/sitemap.xml
-Sitemap: https://www.tulsawaterdamagerepair.com/sitemap_index.xml
+Sitemap: https://tulsawaterdamagerepair.com/sitemap.xml
+Sitemap: https://tulsawaterdamagerepair.com/sitemap_index.xml
