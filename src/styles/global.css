@@ -261,3 +261,13 @@ main{counter-reset:prob}
 .problem-num::before{content:counter(prob);width:44px;height:44px;border-radius:50%;background:linear-gradient(180deg,var(--copper-2),var(--copper));color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px rgba(180,90,40,.35)}
 
 a[href^="tel:"]{text-decoration:none}
+
+/* Call button pop */
+.call-btn,.header-call,.mobile-call{position:relative;isolation:isolate}
+.call-btn{font-size:23px;padding:19px 42px;box-shadow:0 18px 38px rgba(180,90,40,.5),0 4px 10px rgba(84,51,31,.25),inset 0 1px 0 rgba(255,255,255,.45);animation:callPulse 2.2s ease-in-out infinite;transition:transform .25s ease,box-shadow .25s ease}
+.call-btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 24px 48px rgba(180,90,40,.55),0 6px 14px rgba(84,51,31,.3),inset 0 1px 0 rgba(255,255,255,.5)}
+.header-call{box-shadow:0 10px 24px rgba(180,90,40,.45),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .25s ease,box-shadow .25s ease}
+.header-call:hover{transform:translateY(-2px) scale(1.04)}
+.mobile-call{box-shadow:0 20px 42px rgba(180,90,40,.55),inset 0 1px 0 rgba(255,255,255,.45);animation:callPulse 2.2s ease-in-out infinite}
+@keyframes callPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@media (prefers-reduced-motion:reduce){.call-btn,.mobile-call{animation:none}}
