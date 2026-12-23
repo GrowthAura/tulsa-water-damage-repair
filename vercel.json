@@ -347,6 +347,28 @@
       "permanent": true
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/services",
       "destination": "/",
       "permanent": true
