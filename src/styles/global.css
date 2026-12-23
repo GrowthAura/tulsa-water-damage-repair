@@ -259,3 +259,5 @@ main{counter-reset:prob}
 .problem-item{counter-increment:prob}
 .problem-num{display:flex;align-items:flex-start;justify-content:center;background:none;width:auto;flex:0 0 46px}
 .problem-num::before{content:counter(prob);width:44px;height:44px;border-radius:50%;background:linear-gradient(180deg,var(--copper-2),var(--copper));color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px rgba(180,90,40,.35)}
+
+a[href^="tel:"]{text-decoration:none}
