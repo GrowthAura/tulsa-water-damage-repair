@@ -6,112 +6,382 @@ const blocks = data.home;
 const schema = [
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Hardwood Floor Water Damage Repair",
-    "serviceType": "Hardwood floor water damage repair and drying",
-    "url": "https://www.tulsawaterdamagerepair.com/",
-    "areaServed": [
-      "Tulsa, OK",
-      "Owasso, OK",
-      "Bixby, OK",
-      "Broken Arrow, OK",
-      "Jenks, OK"
-    ],
-    "provider": {
-      "@type": "Organization",
-      "name": "Tulsa Water Damage Repair",
-      "telephone": "+1-918-395-9320",
-      "url": "https://www.tulsawaterdamagerepair.com/"
-    }
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "@id": "https://www.tulsawaterdamagerepair.com/#business",
-    "name": "Tulsa Water Damage Repair",
-    "url": "https://www.tulsawaterdamagerepair.com/",
-    "telephone": "+1-918-395-9320",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "400 S 129th E Ave",
-      "addressLocality": "Tulsa",
-      "addressRegion": "OK",
-      "postalCode": "74108",
-      "addressCountry": "US"
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "23:59"
-    },
-    "areaServed": [
-      "Tulsa, OK",
-      "Owasso, OK",
-      "Bixby, OK",
-      "Broken Arrow, OK",
-      "Jenks, OK"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "Who repairs water damaged hardwood floors in Tulsa?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Tulsa Water Damage Repair dries and repairs wet wood floors in Tulsa and nearby cities, 24 hours a day. Call (918) 395-9320."
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://www.tulsawaterdamagerepair.com/#business",
+        "name": "Tulsa Water Damage Repair",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "telephone": "+1-918-395-9320",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://www.tulsawaterdamagerepair.com/#logo",
+          "url": "https://www.tulsawaterdamagerepair.com/favicon.svg",
+          "contentUrl": "https://www.tulsawaterdamagerepair.com/favicon.svg"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://www.tulsawaterdamagerepair.com/#business-image",
+          "url": "https://www.tulsawaterdamagerepair.com/images/branded-van.jpg",
+          "contentUrl": "https://www.tulsawaterdamagerepair.com/images/branded-van.jpg"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "400 S 129th E Ave",
+          "addressLocality": "Tulsa",
+          "addressRegion": "OK",
+          "postalCode": "74108",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 36.155058,
+          "longitude": -95.833388
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=400+S+129th+E+Ave%2C+Tulsa%2C+OK+74108",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-918-395-9320",
+            "contactType": "customer service",
+            "areaServed": "US-OK",
+            "availableLanguage": "en"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-918-395-9320",
+            "contactType": "emergency",
+            "areaServed": "US-OK",
+            "availableLanguage": "en"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Tulsa",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Owasso",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Bixby",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Broken Arrow",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Jenks",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          }
+        ],
+        "knowsAbout": [
+          "Hardwood floor water damage repair",
+          "Wood floor drying",
+          "Subfloor moisture testing",
+          "Water extraction",
+          "Burst pipe water cleanup",
+          "Appliance leak cleanup"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Water damage services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair",
+                "url": "https://www.tulsawaterdamagerepair.com/",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wet Hardwood Floor Drying",
+                "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Burst Pipe Water Damage Cleanup",
+                "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Appliance Leak Water Damage Cleanup",
+                "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/owasso",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Owasso",
+                "url": "https://www.tulsawaterdamagerepair.com/owasso",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/bixby",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Bixby",
+                "url": "https://www.tulsawaterdamagerepair.com/bixby",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/jenks",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Jenks",
+                "url": "https://www.tulsawaterdamagerepair.com/jenks",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Broken Arrow",
+                "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            }
+          ]
         }
       },
       {
-        "@type": "Question",
-        "name": "Will cupped wood floors go flat again?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Mild cupping sometimes does, once the moisture is gone. Severe cupping may need sanding after the floor is fully dry."
+        "@type": "WebSite",
+        "@id": "https://www.tulsawaterdamagerepair.com/#website",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "name": "Tulsa Water Damage Repair",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#business"
         }
       },
       {
-        "@type": "Question",
-        "name": "Do floor drying mats work on every wood floor?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. They help most on solid wood over a wood subfloor. They can’t rescue swollen laminate, and floors glued to a slab are harder to dry."
+        "@type": "ImageObject",
+        "@id": "https://www.tulsawaterdamagerepair.com/#primaryimage",
+        "url": "https://www.tulsawaterdamagerepair.com/images/home-hero-moisture-meter.jpg",
+        "contentUrl": "https://www.tulsawaterdamagerepair.com/images/home-hero-moisture-meter.jpg"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.tulsawaterdamagerepair.com/#webpage",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "name": "Hardwood Floor Water Damage Repair Tulsa, OK | 24/7",
+        "description": "Cupped or buckled wood floor? 24/7 hardwood floor water damage repair and drying in Tulsa, Owasso, Bixby, Broken Arrow and Jenks. Call (918) 395-9320.",
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#website"
+        },
+        "about": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#service"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#primaryimage"
+        },
+        "dateModified": "2026-12-23",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "h1",
+            ".hero-intro"
+          ]
         }
       },
       {
-        "@type": "Question",
-        "name": "Can mold grow under a wood floor?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. The EPA advises drying water damaged areas within 24 to 48 hours to prevent mold growth."
+        "@type": "Service",
+        "@id": "https://www.tulsawaterdamagerepair.com/#service",
+        "name": "Hardwood Floor Water Damage Repair",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "provider": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#business"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Tulsa",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Owasso",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Bixby",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Broken Arrow",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Jenks",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          }
+        ],
+        "mainEntityOfPage": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#webpage"
+        },
+        "serviceType": "Hardwood floor water damage repair and drying",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.tulsawaterdamagerepair.com/",
+          "itemOffered": {
+            "@id": "https://www.tulsawaterdamagerepair.com/#service"
+          }
         }
       },
       {
-        "@type": "Question",
-        "name": "Do I call a plumber or a floor company first?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "If water is still coming and you can’t stop it at a valve, call a plumber. Once it stops, have the floor checked right away, without waiting for the plumbing repair to be finished."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are the original floors in a 1920s Tulsa home worth saving?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Often they are. Solid hardwood can usually be refinished, and new boards are hard to match to old ones. Get moisture readings before anyone tears it out."
-        }
+        "@type": "FAQPage",
+        "@id": "https://www.tulsawaterdamagerepair.com/#faq",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "isPartOf": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who repairs water damaged hardwood floors in Tulsa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tulsa Water Damage Repair dries and repairs wet wood floors in Tulsa and nearby cities, 24 hours a day. Call (918) 395-9320."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will cupped wood floors go flat again?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mild cupping sometimes does, once the moisture is gone. Severe cupping may need sanding after the floor is fully dry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do floor drying mats work on every wood floor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. They help most on solid wood over a wood subfloor. They can’t rescue swollen laminate, and floors glued to a slab are harder to dry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can mold grow under a wood floor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The EPA advises drying water damaged areas within 24 to 48 hours to prevent mold growth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I call a plumber or a floor company first?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If water is still coming and you can’t stop it at a valve, call a plumber. Once it stops, have the floor checked right away, without waiting for the plumbing repair to be finished."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the original floors in a 1920s Tulsa home worth saving?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often they are. Solid hardwood can usually be refinished, and new boards are hard to match to old ones. Get moisture readings before anyone tears it out."
+            }
+          }
+        ]
       }
     ]
   }

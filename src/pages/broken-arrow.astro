@@ -8,24 +8,267 @@ const schema = [
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Service",
-        "name": "Hardwood Floor Water Damage Repair in Broken Arrow, OK",
-        "serviceType": "Hardwood floor water damage repair and drying",
-        "description": "Water extraction, moisture testing, drying and repair of water damaged hardwood floors in Broken Arrow, Oklahoma.",
-        "areaServed": {
-          "@type": "City",
-          "name": "Broken Arrow, OK"
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://www.tulsawaterdamagerepair.com/#business",
+        "name": "Tulsa Water Damage Repair",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "telephone": "+1-918-395-9320",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://www.tulsawaterdamagerepair.com/#logo",
+          "url": "https://www.tulsawaterdamagerepair.com/favicon.svg",
+          "contentUrl": "https://www.tulsawaterdamagerepair.com/favicon.svg"
         },
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://www.tulsawaterdamagerepair.com/#business-image",
+          "url": "https://www.tulsawaterdamagerepair.com/images/branded-van.jpg",
+          "contentUrl": "https://www.tulsawaterdamagerepair.com/images/branded-van.jpg"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "400 S 129th E Ave",
+          "addressLocality": "Tulsa",
+          "addressRegion": "OK",
+          "postalCode": "74108",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 36.155058,
+          "longitude": -95.833388
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=400+S+129th+E+Ave%2C+Tulsa%2C+OK+74108",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-918-395-9320",
+            "contactType": "customer service",
+            "areaServed": "US-OK",
+            "availableLanguage": "en"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-918-395-9320",
+            "contactType": "emergency",
+            "areaServed": "US-OK",
+            "availableLanguage": "en"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Tulsa",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Owasso",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Bixby",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Broken Arrow",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Jenks",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          }
+        ],
+        "knowsAbout": [
+          "Hardwood floor water damage repair",
+          "Wood floor drying",
+          "Subfloor moisture testing",
+          "Water extraction",
+          "Burst pipe water cleanup",
+          "Appliance leak cleanup"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Water damage services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair",
+                "url": "https://www.tulsawaterdamagerepair.com/",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wet Hardwood Floor Drying",
+                "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Burst Pipe Water Damage Cleanup",
+                "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Appliance Leak Water Damage Cleanup",
+                "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/owasso",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Owasso",
+                "url": "https://www.tulsawaterdamagerepair.com/owasso",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/bixby",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Bixby",
+                "url": "https://www.tulsawaterdamagerepair.com/bixby",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/jenks",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Jenks",
+                "url": "https://www.tulsawaterdamagerepair.com/jenks",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Broken Arrow",
+                "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.tulsawaterdamagerepair.com/#website",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "name": "Tulsa Water Damage Repair",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#business"
+        }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#primaryimage",
+        "url": "https://www.tulsawaterdamagerepair.com/images/broken-arrow-hardwood-floor-drying.webp",
+        "contentUrl": "https://www.tulsawaterdamagerepair.com/images/broken-arrow-hardwood-floor-drying.webp"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#webpage",
         "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
-        "provider": {
-          "@type": "Organization",
-          "name": "Tulsa Water Damage Repair",
-          "telephone": "+1-918-395-9320",
-          "url": "https://www.tulsawaterdamagerepair.com/"
+        "name": "Hardwood Floor Water Damage Repair Broken Arrow, OK | 24/7",
+        "description": "Wood floor wet from a pipe or water heater leak in Broken Arrow? Water extraction and hardwood drying. Call 24/7: (918) 395-9320.",
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#website"
+        },
+        "about": {
+          "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#service"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#primaryimage"
+        },
+        "dateModified": "2026-12-23",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "h1",
+            ".hero-intro"
+          ]
+        },
+        "breadcrumb": {
+          "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#breadcrumb"
         }
       },
       {
         "@type": "BreadcrumbList",
+        "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -46,44 +289,38 @@ const schema = [
             "item": "https://www.tulsawaterdamagerepair.com/broken-arrow"
           }
         ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#service",
+        "name": "Hardwood Floor Water Damage Repair in Broken Arrow, OK",
+        "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+        "provider": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#business"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Broken Arrow",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          }
+        ],
+        "mainEntityOfPage": {
+          "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#webpage"
+        },
+        "serviceType": "Hardwood floor water damage repair and drying",
+        "description": "Water extraction, moisture testing, drying and repair of water damaged hardwood floors in Broken Arrow, Oklahoma.",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+          "itemOffered": {
+            "@id": "https://www.tulsawaterdamagerepair.com/broken-arrow#service"
+          }
+        }
       }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "@id": "https://www.tulsawaterdamagerepair.com/#business",
-    "name": "Tulsa Water Damage Repair",
-    "url": "https://www.tulsawaterdamagerepair.com/",
-    "telephone": "+1-918-395-9320",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "400 S 129th E Ave",
-      "addressLocality": "Tulsa",
-      "addressRegion": "OK",
-      "postalCode": "74108",
-      "addressCountry": "US"
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "23:59"
-    },
-    "areaServed": [
-      "Tulsa, OK",
-      "Owasso, OK",
-      "Bixby, OK",
-      "Broken Arrow, OK",
-      "Jenks, OK"
     ]
   }
 ];

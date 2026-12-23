@@ -271,3 +271,189 @@ a[href^="tel:"]{text-decoration:none}
 .mobile-call{box-shadow:0 20px 42px rgba(180,90,40,.55),inset 0 1px 0 rgba(255,255,255,.45);animation:callPulse 2.2s ease-in-out infinite}
 @keyframes callPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
 @media (prefers-reduced-motion:reduce){.call-btn,.mobile-call{animation:none}}
+
+html,body{overflow-x:clip}
+
+/* ===== BRAND POLISH ROUND (owner: sections end level, text wide, font bada, brand feel) ===== */
+:root{
+  --shadow-soft:0 18px 44px rgba(84,51,31,.11);
+  --shadow-lift:0 28px 60px rgba(84,51,31,.18);
+  --radius-card:22px;
+}
+body{font-size:21px;line-height:1.72;letter-spacing:.002em}
+.wrap{max-width:1300px;padding:0 36px}
+p{margin-bottom:1.12em}
+
+/* Typography scale — one scale, every page type */
+.hero h1{font-size:clamp(44px,4.8vw,68px);line-height:1.07;letter-spacing:-.018em;max-width:1060px;margin-bottom:.46em}
+h2{font-size:clamp(34px,3.8vw,48px);line-height:1.13;letter-spacing:-.014em;margin-bottom:.6em}
+h2::after{width:88px;height:5px;border-radius:3px;margin-top:18px;box-shadow:0 4px 12px rgba(180,90,40,.35)}
+h3{font-size:clamp(24px,2.6vw,30px);line-height:1.22;margin:1.5em 0 .5em}
+.hero-intro{font-size:22px;line-height:1.66;max-width:37em}
+.section .wrap>p{font-size:21px;line-height:1.72}
+.section .wrap>p,.section .wrap>h3,.section .wrap>ul,.section .wrap>ol{max-width:980px}
+.section-cta p{font-size:21.5px}
+
+/* Header — taller, prouder brand */
+.header-in{min-height:86px;gap:24px}
+.brand{font-size:24px;gap:14px}
+.brand-mark svg{width:44px;height:44px}
+.main-nav{gap:16px}
+.main-nav a{font-size:15.5px;padding:9px 3px}
+.header-call{font-size:17.5px;padding:14px 26px}
+
+/* Hero — grander */
+.hero{padding:90px 0 100px}
+.hero-grid{grid-template-columns:.95fr 1.05fr;gap:62px}
+.hero-grid-single{grid-template-columns:minmax(0,900px)}
+.hero-media{border-radius:30px}
+.breadcrumb{font-size:16px;margin-bottom:22px}
+.call-btn{font-size:24px;padding:20px 46px;margin-top:18px}
+
+/* Sections — generous rhythm, alternating warm bands */
+.section{padding:94px 0;background:linear-gradient(180deg,#fffdf8,#fffaf1)}
+.section-alt{background:linear-gradient(180deg,#f7ecd8,#fbf3e3 55%,#f6e9d2);box-shadow:inset 0 1px 0 #e8d7ba,inset 0 -1px 0 #e8d7ba}
+.section-cta{padding:100px 0}
+
+/* Cards — soft depth, copper accent edge */
+.check-list{gap:16px;max-width:1140px;margin:24px 0 34px}
+.check-list li{border-radius:18px;padding:19px 22px 19px 54px;box-shadow:var(--shadow-soft);border-top:3px solid rgba(217,138,75,.55)}
+.check-list li::before{left:21px;top:30px;width:18px;height:10px}
+.check-list li:hover{box-shadow:var(--shadow-lift)}
+.process-list{max-width:1020px;margin:30px 0 36px}
+.process-list li{border-radius:20px;padding:22px 26px 22px 92px;margin-bottom:16px;box-shadow:var(--shadow-soft);border-left:4px solid rgba(217,138,75,.6)}
+.process-list li::before{left:22px;width:50px;height:50px;font-size:21px;box-shadow:0 12px 26px rgba(180,90,40,.38)}
+.process-list li:hover{box-shadow:var(--shadow-lift)}
+.faq-list{gap:22px;margin-top:32px}
+.faq-item{border-radius:var(--radius-card);border-left-width:6px;padding:32px 34px;box-shadow:var(--shadow-soft)}
+.faq-item h3{font-size:25px;margin-bottom:.45em}
+.faq-item:hover{box-shadow:var(--shadow-lift)}
+.problem-grid{gap:22px;margin-top:32px}
+.problem-item{border-radius:var(--radius-card);padding:30px 32px;gap:20px;box-shadow:var(--shadow-soft);border-top:3px solid rgba(217,138,75,.55)}
+.problem-item h3{font-size:24px}
+.problem-item:hover{box-shadow:var(--shadow-lift)}
+.problem-num{flex-basis:52px}
+.problem-num::before{width:50px;height:50px;font-size:20px}
+
+/* Tables — premium */
+.table-wrap{margin:32px 0 40px;border-radius:24px;box-shadow:var(--shadow-lift)}
+table{font-size:18.5px;line-height:1.55}
+thead th{padding:20px 24px;font-size:19px;letter-spacing:.03em}
+tbody th,tbody td{padding:18px 24px}
+tbody tr{transition:background .15s ease}
+tbody tr:hover{background:#f7ead3}
+
+/* Media + form */
+.body-media{max-width:1060px;margin:38px 0 46px;border-radius:28px}
+.callback-form{max-width:960px;border-radius:26px;padding:38px;gap:22px;box-shadow:var(--shadow-lift)}
+.callback-form label{font-size:17.5px}
+.callback-form input{font-size:18px;padding:15px 17px;border-radius:14px}
+.callback-form button{font-size:20px;padding:17px 38px}
+.form-sent{max-width:960px;padding:22px 26px;border-radius:18px}
+
+/* Footer — rich walnut, roomier */
+.site-footer{padding:76px 0 118px}
+.footer-grid{gap:44px}
+.footer-brand{font-size:33px}
+.site-footer p{font-size:19px}
+.site-footer nav{gap:15px}
+.site-footer nav a{font-size:17.5px}
+.footer-base{margin-top:44px;padding-top:26px;font-size:16.5px}
+
+@media (max-width:900px){
+  .hero{padding:64px 0 72px}
+  .section{padding:72px 0}
+}
+@media (max-width:640px){
+  body{font-size:19px;line-height:1.68}
+  .wrap{padding:0 22px}
+  .header-in{min-height:70px;gap:12px}
+  .brand{font-size:18px;max-width:185px}
+  .brand-mark svg{width:36px;height:36px}
+  .main-nav a{font-size:13.5px;padding:8px 3px}
+  .hero{padding:52px 0 62px}
+  .hero h1{font-size:40px;line-height:1.1}
+  .hero-intro{font-size:19.5px;line-height:1.62}
+  .call-btn{font-size:21px;padding:17px 34px}
+  .section{padding:62px 0}
+  .section-cta{padding:66px 0}
+  h2{font-size:33px}
+  h2::after{width:72px;margin-top:14px}
+  h3{font-size:24px}
+  .section .wrap>p{font-size:19px}
+  .section-cta p{font-size:19.5px}
+  .check-list li{padding:16px 18px 16px 48px}
+  .check-list li::before{left:18px;top:26px}
+  .process-list li{padding:18px 18px 18px 76px}
+  .process-list li::before{left:16px;width:44px;height:44px;font-size:19px}
+  .faq-item{padding:26px 24px}
+  .faq-item h3{font-size:23px}
+  .problem-item{padding:24px 22px}
+  .problem-item h3{font-size:22px}
+  .problem-num{flex-basis:46px}
+  .problem-num::before{width:44px;height:44px}
+  table{font-size:15px}
+  thead th{font-size:15.5px;padding:15px 13px}
+  tbody th,tbody td{padding:14px 13px}
+  .body-media{margin:30px 0 38px;border-radius:22px}
+  .callback-form{padding:28px 22px}
+  .site-footer{padding:60px 0 118px}
+  .footer-brand{font-size:28px}
+  .mobile-call{font-size:21px;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  .call-btn,.mobile-call{animation:none}
+}
+
+/* ===== BRAND ROUND FIXES: cascade-safe responsive, sticky call, AA contrast, tap targets, grand header/footer ===== */
+/* AA contrast: darker copper links + call gradient (white on #c46a30 = 3.85 large-text AA, on #a34e20 = 5.73) */
+a{color:#9c4a1f}
+.hero-intro a,.section-cta a,.breadcrumb a{color:#9c4a1f}
+.breadcrumb{color:#7a5a38}
+.call-btn,.mobile-call,.callback-form button{background:linear-gradient(180deg,#c46a30,#a34e20)}
+.section-cta a.call-btn{color:#fff}
+/* Grand header */
+.site-header{border-bottom:3px solid transparent;border-image:linear-gradient(90deg,var(--walnut),var(--copper),var(--copper-2),var(--walnut)) 1;box-shadow:0 16px 42px rgba(84,51,31,.14)}
+.brand-mark svg{filter:drop-shadow(0 6px 14px rgba(84,51,31,.35))}
+.brand{padding:8px 0}
+/* Headings extra pyaari: serif weight, balance, copper diamond ornament (no words) */
+.hero h1,h2{font-weight:680;text-wrap:balance}
+h2::before{content:"";display:block;width:11px;height:11px;background:linear-gradient(135deg,var(--copper-2),var(--copper));transform:rotate(45deg);border-radius:2px;margin-bottom:18px;box-shadow:0 4px 10px rgba(180,90,40,.4)}
+.section-cta h2::before{margin-bottom:18px}
+/* Tap targets >= 48px */
+.main-nav a{padding:14px 5px}
+.site-footer nav a{padding:11px 0}
+.breadcrumb a{display:inline-block;padding:10px 3px}
+.footer-brand{letter-spacing:.01em}
+/* Grand footer */
+.site-footer{border-top:4px solid var(--copper-2);background:radial-gradient(900px 420px at 88% -10%,rgba(217,138,75,.28),transparent 60%),linear-gradient(155deg,#452a16,#54331f 55%,#6d4429 130%)}
+/* Smooth 3D, no layout shift: transform/opacity only, gentler pulse */
+@keyframes callPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}
+.reveal.in{animation-duration:.65s}
+.problem-item h3{font-size:25px}
+/* Sticky mobile call bar: restore fixed (pop layer's position:relative broke it) */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .faq-list{grid-template-columns:1fr}
+  .problem-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .hero h1{font-size:39px}
+  .hero-grid{gap:34px}
+  .check-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .main-nav a{padding:15px 7px}
+  .mobile-call{position:fixed;left:18px;right:18px;bottom:14px;z-index:60}
+  .problem-item h3{font-size:23px}
+}
+@media (prefers-reduced-motion:reduce){
+  .call-btn,.mobile-call,.hero,.hero::after{animation:none}
+  .reveal.in{animation:none}
+}
+/* Sticky bar appears after hero (no double call button on first screen), transform/opacity only = no CLS */
+@media (max-width:640px){
+  .mobile-call{animation:none;opacity:0;pointer-events:none;transform:translateY(96px);transition:opacity .3s ease,transform .3s ease}
+  .mobile-call.show{opacity:1;pointer-events:auto;transform:none}
+}
+@media (prefers-reduced-motion:reduce){.mobile-call{transition:none}}

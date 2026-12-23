@@ -8,26 +8,267 @@ const schema = [
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Service",
-        "name": "Burst Pipe Water Damage Cleanup",
-        "serviceType": "Water damage cleanup after a burst pipe",
-        "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
-        "areaServed": [
-          "Tulsa, OK",
-          "Owasso, OK",
-          "Bixby, OK",
-          "Broken Arrow, OK",
-          "Jenks, OK"
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://www.tulsawaterdamagerepair.com/#business",
+        "name": "Tulsa Water Damage Repair",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "telephone": "+1-918-395-9320",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://www.tulsawaterdamagerepair.com/#logo",
+          "url": "https://www.tulsawaterdamagerepair.com/favicon.svg",
+          "contentUrl": "https://www.tulsawaterdamagerepair.com/favicon.svg"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://www.tulsawaterdamagerepair.com/#business-image",
+          "url": "https://www.tulsawaterdamagerepair.com/images/branded-van.jpg",
+          "contentUrl": "https://www.tulsawaterdamagerepair.com/images/branded-van.jpg"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "400 S 129th E Ave",
+          "addressLocality": "Tulsa",
+          "addressRegion": "OK",
+          "postalCode": "74108",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 36.155058,
+          "longitude": -95.833388
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=400+S+129th+E+Ave%2C+Tulsa%2C+OK+74108",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-918-395-9320",
+            "contactType": "customer service",
+            "areaServed": "US-OK",
+            "availableLanguage": "en"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-918-395-9320",
+            "contactType": "emergency",
+            "areaServed": "US-OK",
+            "availableLanguage": "en"
+          }
         ],
-        "provider": {
-          "@type": "Organization",
-          "name": "Tulsa Water Damage Repair",
-          "telephone": "+1-918-395-9320",
-          "url": "https://www.tulsawaterdamagerepair.com/"
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Tulsa",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Owasso",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Bixby",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Broken Arrow",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Jenks",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          }
+        ],
+        "knowsAbout": [
+          "Hardwood floor water damage repair",
+          "Wood floor drying",
+          "Subfloor moisture testing",
+          "Water extraction",
+          "Burst pipe water cleanup",
+          "Appliance leak cleanup"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Water damage services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair",
+                "url": "https://www.tulsawaterdamagerepair.com/",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wet Hardwood Floor Drying",
+                "url": "https://www.tulsawaterdamagerepair.com/hardwood-floor-drying",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Burst Pipe Water Damage Cleanup",
+                "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Appliance Leak Water Damage Cleanup",
+                "url": "https://www.tulsawaterdamagerepair.com/appliance-leak-water-damage",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/owasso",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Owasso",
+                "url": "https://www.tulsawaterdamagerepair.com/owasso",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/bixby",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Bixby",
+                "url": "https://www.tulsawaterdamagerepair.com/bixby",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/jenks",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Jenks",
+                "url": "https://www.tulsawaterdamagerepair.com/jenks",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hardwood Floor Water Damage Repair in Broken Arrow",
+                "url": "https://www.tulsawaterdamagerepair.com/broken-arrow",
+                "provider": {
+                  "@id": "https://www.tulsawaterdamagerepair.com/#business"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.tulsawaterdamagerepair.com/#website",
+        "url": "https://www.tulsawaterdamagerepair.com/",
+        "name": "Tulsa Water Damage Repair",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#business"
+        }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#primaryimage",
+        "url": "https://www.tulsawaterdamagerepair.com/images/burst-hero-extraction.jpg",
+        "contentUrl": "https://www.tulsawaterdamagerepair.com/images/burst-hero-extraction.jpg"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#webpage",
+        "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+        "name": "Burst Pipe Water Damage Cleanup in Tulsa, OK | 24/7",
+        "description": "Pipe burst in Tulsa? Shut off the water, then call (918) 395-9320. 24/7 water removal and drying for floors, walls and ceilings, with photos for your insurer.",
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#website"
+        },
+        "about": {
+          "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#service"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#primaryimage"
+        },
+        "dateModified": "2026-12-23",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "h1",
+            ".hero-intro"
+          ]
+        },
+        "breadcrumb": {
+          "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#breadcrumb"
         }
       },
       {
         "@type": "BreadcrumbList",
+        "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -38,93 +279,122 @@ const schema = [
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Burst Pipe Water Damage",
+            "name": "Burst Pipe Water Damage Cleanup",
             "item": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage"
           }
         ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "@id": "https://www.tulsawaterdamagerepair.com/#business",
-    "name": "Tulsa Water Damage Repair",
-    "url": "https://www.tulsawaterdamagerepair.com/",
-    "telephone": "+1-918-395-9320",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "400 S 129th E Ave",
-      "addressLocality": "Tulsa",
-      "addressRegion": "OK",
-      "postalCode": "74108",
-      "addressCountry": "US"
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "23:59"
-    },
-    "areaServed": [
-      "Tulsa, OK",
-      "Owasso, OK",
-      "Bixby, OK",
-      "Broken Arrow, OK",
-      "Jenks, OK"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+      },
       {
-        "@type": "Question",
-        "name": "How much does burst pipe water cleanup cost?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "It depends on how far the water traveled, what it soaked and how long it sat. Call for a quote."
+        "@type": "Service",
+        "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#service",
+        "name": "Burst Pipe Water Damage Cleanup",
+        "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+        "provider": {
+          "@id": "https://www.tulsawaterdamagerepair.com/#business"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Tulsa",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Owasso",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Bixby",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Broken Arrow",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Jenks",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Oklahoma"
+            }
+          }
+        ],
+        "mainEntityOfPage": {
+          "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#webpage"
+        },
+        "serviceType": "Water damage cleanup after a burst pipe",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+          "itemOffered": {
+            "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#service"
+          }
         }
       },
       {
-        "@type": "Question",
-        "name": "Can I clean up after a burst pipe myself?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Towels and a wet vac can handle a small spill on tile. Water inside walls, ceilings or under wood needs meters and drying equipment."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Will mold grow after a burst pipe?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "It can. The EPA advises drying water damaged areas within 24 to 48 hours."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Should I call a plumber or a water damage company first?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "If water is still running and you can’t stop it, get it shut off first. Once it stops, call us, even while you wait for the plumber."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you clean up burst pipes outside Tulsa?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, in Owasso, Bixby, Broken Arrow and Jenks as well."
-        }
+        "@type": "FAQPage",
+        "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#faq",
+        "url": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage",
+        "isPartOf": {
+          "@id": "https://www.tulsawaterdamagerepair.com/burst-pipe-water-damage#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does burst pipe water cleanup cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on how far the water traveled, what it soaked and how long it sat. Call for a quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I clean up after a burst pipe myself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Towels and a wet vac can handle a small spill on tile. Water inside walls, ceilings or under wood needs meters and drying equipment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will mold grow after a burst pipe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It can. The EPA advises drying water damaged areas within 24 to 48 hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I call a plumber or a water damage company first?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If water is still running and you can’t stop it, get it shut off first. Once it stops, call us, even while you wait for the plumber."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you clean up burst pipes outside Tulsa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, in Owasso, Bixby, Broken Arrow and Jenks as well."
+            }
+          }
+        ]
       }
     ]
   }

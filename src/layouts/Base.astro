@@ -94,6 +94,11 @@ const path = Astro.url.pathname;
         }, {threshold: .12});
         els.forEach(function(el){ io.observe(el); });
       }
+      var mc = document.querySelector('.mobile-call');
+      if (mc) {
+        var onScroll = function(){ mc.classList.toggle('show', window.scrollY > 520); };
+        window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+      }
     })();
   </script>
 </body>
