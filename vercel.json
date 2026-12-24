@@ -4,6 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/services",
@@ -347,6 +348,380 @@
       "permanent": true
     },
     {
+      "source": "/resources",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/first-24-hours-after-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/how-long-does-water-damage-take-to-dry",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/resources/how-to-file-water-damage-insurance-claim-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/how-to-prevent-frozen-pipes-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/burst-pipe-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/resources/mold-after-water-damage-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/oklahoma-water-damage-insurance-guide",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/signs-of-hidden-water-damage",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/water-damage-categories-and-classes-explained",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/water-damage-restoration-cost-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/water-damage-vs-flood-damage-insurance-oklahoma",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/bixby-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/bixby",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/broken-arrow-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/broken-arrow",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/brookside-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/catoosa-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/cherry-street-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/claremore-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/collinsville-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/coweta-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/east-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/glenpool-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/jenks-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/jenks",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/mannford-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/midtown-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/north-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/okmulgee-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/owasso-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/owasso",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sand-springs-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sapulpa-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/skiatook-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/south-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/verdigris-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/wagoner-ok",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/west-tulsa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.tulsawaterdamagerepair.com"
+        }
+      ],
+      "destination": "https://tulsawaterdamagerepair.com/service-areas",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -521,6 +896,176 @@
     {
       "source": "/water-heater-leak-cleanup",
       "destination": "/appliance-leak-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/first-24-hours-after-water-damage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/how-long-does-water-damage-take-to-dry",
+      "destination": "/hardwood-floor-drying",
+      "permanent": true
+    },
+    {
+      "source": "/resources/how-to-file-water-damage-insurance-claim-tulsa",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/how-to-prevent-frozen-pipes-tulsa",
+      "destination": "/burst-pipe-water-damage",
+      "permanent": true
+    },
+    {
+      "source": "/resources/mold-after-water-damage-tulsa",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/oklahoma-water-damage-insurance-guide",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/signs-of-hidden-water-damage",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/water-damage-categories-and-classes-explained",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/water-damage-restoration-cost-tulsa",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/resources/water-damage-vs-flood-damage-insurance-oklahoma",
+      "destination": "/blog/wood-floor-water-damage-problems",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/bixby-ok",
+      "destination": "/bixby",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/broken-arrow-ok",
+      "destination": "/broken-arrow",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/brookside-tulsa",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/catoosa-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/cherry-street-tulsa",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/claremore-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/collinsville-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/coweta-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/east-tulsa",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/glenpool-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/jenks-ok",
+      "destination": "/jenks",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/mannford-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/midtown-tulsa",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/north-tulsa",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/okmulgee-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/owasso-ok",
+      "destination": "/owasso",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sand-springs-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sapulpa-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/skiatook-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/south-tulsa",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/verdigris-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/wagoner-ok",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/west-tulsa",
+      "destination": "/service-areas",
       "permanent": true
     }
   ]
